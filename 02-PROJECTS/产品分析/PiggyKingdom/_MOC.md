@@ -18,6 +18,7 @@ Joy定稿专项：[[02-PROJECTS/产品分析/PiggyKingdom/活动/MergeJoy/完成
 |---|---|
 | [[02-PROJECTS/产品分析/PiggyKingdom/产品框架-2.7.3\|产品框架 2.7.3]] | 核心循环、首页和五页签、系统库存、经济与商业化、后续调研问题及来源边界 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/活动/RescueMission/开启前计数-2.7.3\|Rescue Mission未开启计数]] | 未开启不接收任务事件；新轮归零并重建任务，已后台开启但未点入口可以累计。原包ARMv7静态核对。 |
+| [[02-PROJECTS/产品分析/PiggyKingdom/活动/RescueMission/任务列表与付费任务-2.7.3\|Rescue Mission完整任务池与购买任务]] | 六套配置的37条七日／26条四阶段任务；购买type101虽有定义，六套weight均0，生成门禁拒绝。本轮未新采Piggy线上状态。 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/代码框架/活动配置与资源加载-2.7.3\|活动下发、缓存与跳关验证]] | 已取得实时成功响应：Joy关闭／Wonders开启。80→106后自动下载并进入Wonders棋盘；个人轮次105对位本地排期优先，窗口缓存77未等同实际场次。真机差异的服务端选择原因待证。 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/活动/PiggyPass/到期结算与弹窗-2.7.3\|Piggy Pass 到期弹窗]] | 未开启／零参与／免费或已购未领的数量与顺序；三种窗口原始资源拼图。代码及缓存资源已核，连续曝光待验证。 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/活动/Merge系列活动与历史清单\|Merge 系列活动与历史清单]] | 五个玩法入口、同玩法的换主题轮次及 2024–2026 年公开记录 |

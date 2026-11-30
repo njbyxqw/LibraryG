@@ -1,0 +1,52 @@
+{
+  "sample": "Piggy Kingdom 2.7.3 /203",
+  "inspection_date": "2026-11-27",
+  "source_scope": "six package-local configurations; native ARMv7 original build",
+  "sources": [
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig.json",
+      "sha256": "adbff319241b2ddc362cfd96bdf1a064bdd1d637b4f4ca7fd0c73f210ed97307"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig_1.json",
+      "sha256": "e97a0645c0008f3a7ee415be3f97da8c35ebd9aac3f3bac562b5a384a65bf8ee"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig_2.json",
+      "sha256": "926ccc967414da15d10dc36b29e7aa40eeb2b23bdea872ea19f954b240bb8a2a"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig_3.json",
+      "sha256": "9fa3a89eab003816a820e6f0b4f31acd639110ff2b58c1e599b7529922e1e40d"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig_4.json",
+      "sha256": "06244f765ce17f0eb7a6f9ae02d5512266620a5712557367a7a31b2cf4223c72"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/tasks-20261127/configs__local__rescueconfig_5.json",
+      "sha256": "044ff2ed9d1b3e60cffb1ef9118ecdb6ae070920ae9fd268e14615a94814d253"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__tasktypeconfig.json",
+      "sha256": "14c01fb8774f45c00fb20841e9b13842ab15d79d1ceb6eab20ea7ffd7258207f"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__language_english.json",
+      "sha256": "cc6727c60f3a9ec389547bb44d56e73b8e2f9ba10d20d038557ca3709236fca5"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/rescue/native-RescueDailyTask-IsTaskOpen-0x2CD5240.txt",
+      "sha256": "affa50161341d6914d261f6bc80e53ac722680db820fd9ec105513fe1f179621"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/PiggyKingdom/2.7.3/04-ReverseEngineering/Cpp2IL/DiffableCs/Game.Scripts/RescueConfig.cs",
+      "sha256": "f436875e81bc99afe38b0799175d7b84112416966d87cba936edcd24ad032ce9"
+    }
+  ],
+  "limitations": [
+    "本轮未新采Piggy运行状态",
+    "11/24历史AutoP选中RescueConfig_3不等于11/27仍被选中",
+    "weight非零仍需满足活动窗口／资格等门禁"
+  ]
+}

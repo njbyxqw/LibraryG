@@ -1,0 +1,166 @@
+{
+  "TF214day3": {
+    "evidence_id": "ev_a92877854443d8274c1edf08d837965900d713441d117009f1f54d0b0c18490f",
+    "subject": null,
+    "provider": {
+      "id": "adb",
+      "name": "Android Debug Bridge",
+      "version": "36.0.0-13206524"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "capture_adb_screen",
+    "parameters": {
+      "serial": "127.0.0.1:16416",
+      "output_directory": "D:/LibraryG/06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-day3"
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "client": {
+        "binary_path": "E:\\MuMuPlayer\\nx_main\\adb.exe",
+        "path_source": "environment",
+        "version": "36.0.0-13206524",
+        "installed_path": "E:\\MuMuPlayer\\nx_main\\adb.exe"
+      },
+      "serial": "127.0.0.1:16416",
+      "local_path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\rescue-day3\\screen.png",
+      "bytes": 1691057,
+      "sha256": "3af90224f21d1ec21b70572386e112212a14178c9f1a06c6d6f40a5143129985",
+      "width": 1080,
+      "height": 1920
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Artifact identity is unavailable for this observation.",
+      "The capture is one frame at read time; no recording or interaction occurred"
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  },
+  "TF214day5": {
+    "evidence_id": "ev_e4f99b2d3d2fdba698f06ac1ec219787cf7c4d4273e1b8644bc3423c399c7dbd",
+    "subject": null,
+    "provider": {
+      "id": "adb",
+      "name": "Android Debug Bridge",
+      "version": "36.0.0-13206524"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "capture_adb_screen",
+    "parameters": {
+      "serial": "127.0.0.1:16416",
+      "output_directory": "D:/LibraryG/06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-day5"
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "client": {
+        "binary_path": "E:\\MuMuPlayer\\nx_main\\adb.exe",
+        "path_source": "environment",
+        "version": "36.0.0-13206524",
+        "installed_path": "E:\\MuMuPlayer\\nx_main\\adb.exe"
+      },
+      "serial": "127.0.0.1:16416",
+      "local_path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\rescue-day5\\screen.png",
+      "bytes": 1675640,
+      "sha256": "45d146d6da0939d8a8ce34c435e813b8bb0e2bbb2014f4ce44c0555b212acaed",
+      "width": 1080,
+      "height": 1920
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Artifact identity is unavailable for this observation.",
+      "The capture is one frame at read time; no recording or interaction occurred"
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  },
+  "TF214homefinal": {
+    "evidence_id": "ev_1d839acdebacbd2c10e88dccd0a831e8611cc2405ef8ccbda53ad8b6487a1f31",
+    "subject": null,
+    "provider": {
+      "id": "adb",
+      "name": "Android Debug Bridge",
+      "version": "36.0.0-13206524"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "capture_adb_screen",
+    "parameters": {
+      "serial": "127.0.0.1:16416",
+      "output_directory": "D:/LibraryG/06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/home120-final"
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "client": {
+        "binary_path": "E:\\MuMuPlayer\\nx_main\\adb.exe",
+        "path_source": "environment",
+        "version": "36.0.0-13206524",
+        "installed_path": "E:\\MuMuPlayer\\nx_main\\adb.exe"
+      },
+      "serial": "127.0.0.1:16416",
+      "local_path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\home120-final\\screen.png",
+      "bytes": 1549374,
+      "sha256": "b6d325a9a99f7fe3b941665d96b4f6877aca9b2cc0a5e8c095e1511fbf795340",
+      "width": 1080,
+      "height": 1920
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Artifact identity is unavailable for this observation.",
+      "The capture is one frame at read time; no recording or interaction occurred"
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  },
+  "TF214rescueui": {
+    "evidence_id": "ev_ba297ad14b315e7038993cf8c9b1c1a0ba0c97910b07f642f2ed5c9c72578356",
+    "subject": null,
+    "provider": {
+      "id": "adb",
+      "name": "Android Debug Bridge",
+      "version": "36.0.0-13206524"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "capture_adb_screen",
+    "parameters": {
+      "serial": "127.0.0.1:16416",
+      "output_directory": "D:/LibraryG/06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-ui"
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "client": {
+        "binary_path": "E:\\MuMuPlayer\\nx_main\\adb.exe",
+        "path_source": "environment",
+        "version": "36.0.0-13206524",
+        "installed_path": "E:\\MuMuPlayer\\nx_main\\adb.exe"
+      },
+      "serial": "127.0.0.1:16416",
+      "local_path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\rescue-ui\\screen.png",
+      "bytes": 1186711,
+      "sha256": "fd16be119e4cf1bcb728ac859af86718efb8033296766ddb8ded086a93f8529c",
+      "width": 1080,
+      "height": 1920
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Artifact identity is unavailable for this observation.",
+      "The capture is one frame at read time; no recording or interaction occurred"
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  }
+}

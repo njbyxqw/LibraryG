@@ -1,0 +1,258 @@
+[
+  {
+    "config": "configs__local__rescueconfig",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 4,
+        "require": false
+      }
+    ]
+  },
+  {
+    "config": "configs__local__rescueconfig_1",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 4,
+        "require": false
+      }
+    ]
+  },
+  {
+    "config": "configs__local__rescueconfig_2",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 3,
+        "require": false
+      },
+      {
+        "id": 2,
+        "tasks": 1,
+        "require": false
+      }
+    ]
+  },
+  {
+    "config": "configs__local__rescueconfig_3",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 4,
+        "require": false
+      }
+    ]
+  },
+  {
+    "config": "configs__local__rescueconfig_4",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 3,
+        "require": false
+      },
+      {
+        "id": 2,
+        "tasks": 1,
+        "require": false
+      }
+    ]
+  },
+  {
+    "config": "configs__local__rescueconfig_5",
+    "purchase": {
+      "id": 30,
+      "type": 101,
+      "targetCounts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rewardStars": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight": 0,
+      "genPriority": 1,
+      "replaceType": 1
+    },
+    "normal_tasks_have_purchase": false,
+    "dailyPriorities": [
+      {
+        "id": -1,
+        "tasks": 1,
+        "require": true
+      },
+      {
+        "id": 1,
+        "tasks": 4,
+        "require": false
+      }
+    ]
+  }
+]

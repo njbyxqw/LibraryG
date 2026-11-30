@@ -1,0 +1,68 @@
+{
+  "version": "2.14.0 /21400",
+  "serial": "127.0.0.1:16416",
+  "android_user": 0,
+  "mumu_instance": 1,
+  "sources": [
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/home120-final/screen.png",
+      "report_asset": "level120-and-entry.png",
+      "sha256": "b6d325a9a99f7fe3b941665d96b4f6877aca9b2cc0a5e8c095e1511fbf795340",
+      "kind": "unmodified adb screenshot"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-day3/screen.png",
+      "report_asset": "day3-purchase.png",
+      "sha256": "3af90224f21d1ec21b70572386e112212a14178c9f1a06c6d6f40a5143129985",
+      "kind": "unmodified adb screenshot"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-day5/screen.png",
+      "report_asset": "day5-tasks.png",
+      "sha256": "45d146d6da0939d8a8ce34c435e813b8bb0e2bbb2014f4ce44c0555b212acaed",
+      "kind": "unmodified adb screenshot"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/rescue-guide3/screen.png",
+      "report_asset": "future-day-progress-guide.png",
+      "sha256": "78d15f5e4b9cf059c937ce037f363d9517c4e64fc1e535075dcbd05a2fbc7b78",
+      "kind": "unmodified adb screenshot"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/01-Decoded/libil2cpp.so",
+      "sha256": "8ddf8b79c051479526c9e37f13e3fd04c6ac0b72205a5f17c1f6a8b67e72ae17"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/01-Decoded/global-metadata.dat",
+      "sha256": "cf19b5516473fa2e575915cb890346624ec360db51a7ae5bb9c49650354732f8"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/decoded/InitConfig/RemoteCSV/Config/config_mission_list.csv",
+      "sha256": "719884c10db5a238d16cdb1aa13205f0b48fd719d9369e85fac59ae98940e217"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/decoded/InitConfig/RemoteCSV/Config/config_mission_list_dup.csv",
+      "sha256": "574957ea30010d40dc61a9caab5476e988dc1f3e1558f9f2cc0e9badeb498dd1"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/decoded/InitConfig/RemoteCSV/Config/config_server_activity_dup.csv",
+      "sha256": "b3d2f0bd3a544a2cd10e15ea5d6247e32983ec063370d909f3c6bed2500e6b67"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/04-ReverseEngineering/mission-native-ActionCollection-0x63dd534.txt",
+      "sha256": "0bb48f70909b964ea049f4a10772e15e09f245651d2406d62a69193ea30b2e4e"
+    },
+    {
+      "source": "06-PRODUCT-ASSETS/TileFamily/2.14.0/05-Runtime/20261127-level120/verified-home-final/screen.png",
+      "report_asset": "level120-home-after-restart.png",
+      "sha256": "564009ad455a91fff39fa210dacabb48dda67cf924c87135aa84547c0cb14b88",
+      "kind": "unmodified adb screenshot after cold restart"
+    }
+  ],
+  "metadata_evidence_id": "ev_a9940cfb5252833ffe3d6d2f95056ee3dcf4e63f0db5981aeb40469517a6cb32",
+  "limitations": [
+    "人工跳关样本；未实购",
+    "第6/7天来自已生成存档，未解锁曝光",
+    "Piggy为独立2.7.3静态样本"
+  ]
+}
