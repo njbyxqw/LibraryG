@@ -26,6 +26,8 @@ Merge Joy 的轮次可用来定位历史截图和素材。轮次 25、26、27 �
 
 喂养玩法另有 `mergefeed_title_4` 等文案键，缺少对应的英文文本和场景行。第四个主题的名字及上线情况未知。
 
+2026-12-01，用户反馈手机上已开启 **Chick Feast**。回查 2.7.3／203 英文表，`mergefeed_title_2` 为 `Chick Feast`，缺少喂养材料时提示 `Not enough corns.`。包内 `MergeFeedConfig` 和 `MergeFeedConfig_1` 均将场景 2 的地图、入口、棋子和界面资源编号设为 2。表内 `openRounds=[2]` 是旧包默认映射，手机本期轮次和配置版本待核。同日 MuMu「产品分析」实例运行 2.7.4／204，首页为 53 关，本地 AutoP 缓存为 `mergefeed_on="false"`、`mergefeed_start="{}"`、`mergefeed_config="null"`。本次仅核对落盘值；此前 106 关的实测记录属于 Merge Wonders。
+
 **Merge Progress**（`mergepass`，付费项显示为 Merge Pass）是随部分 Merge 玩法出现的双轨进度，**Merge Master** 是排行标题。默认排期未为两者列出独立 Merge 场次。[App Store 内购列表](https://apps.apple.com/us/app/piggy-kingdom-match-3-games/id1635337354)
 
 ## 找到的公开记录

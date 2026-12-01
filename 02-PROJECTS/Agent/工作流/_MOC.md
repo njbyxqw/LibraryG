@@ -56,6 +56,7 @@ source: "2026-09-03 用户确认的知识归属与 MOC 路由规则；由任务�
 | 对话无权限选项与 ADB 恢复 | [[02-PROJECTS/Agent/工作流/复盘-Piggy任务权限误判与ADB恢复-2026-11-20|Piggy 任务权限误判与 ADB 恢复复盘]] | review / 已纠正不适用的界面指引，恢复原因边界保留 |
 | LG 结构与 AI 读取稳定性 | [[02-PROJECTS/Agent/工作流/评估-LibraryG结构与AI读取稳定性-2026-08-10|LibraryG 结构与 AI 读取稳定性评估]] | report |
 | 近期工作复盘与建议（2026-11-10） | [[01-DAILY/summaries/近期工作复盘与建议-2026-11-10|Mac／Windows 工作复盘与设计建议]] | review / 建议未转为排期；Windows源日志可见至11-02 |
+| 近期任务梳理（2026-11-30） | [[01-DAILY/summaries/近期任务梳理-2026-11-30|TileScape、产品分析与 LG 接续点]] | review / Windows 业务记录至 11-27，Mac 至 11-25 |
 | 多项目协同阶段复盘 | [[02-PROJECTS/Agent/工作流/评估-多项目工作空间协同阶段复盘-2026-08-26|多项目工作空间协同阶段复盘]] | report |
 | 初始工作空间评估 | [[02-PROJECTS/Agent/工作流/评估-工作空间与工作流程现状-2026-08-05|工作空间与工作流程现状评估]] | report |
 | Obsidian 链接完整性审计 | [[02-PROJECTS/Agent/工作流/报告-Obsidian链接完整性审计-2026-08-10|Obsidian 链接完整性审计报告]] | report |
