@@ -1,0 +1,915 @@
+{
+  "source": "TileScape feat-merge@ced8af586 / Assets/Game/MergeTwo/Res/Joy, 2026-11-30",
+  "slots": [
+    {
+      "id": "joy_border",
+      "group": "棋盘与面板",
+      "width": 761,
+      "height": 1018,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        761,
+        1016
+      ],
+      "target_bbox_alpha128": [
+        8,
+        0,
+        753,
+        1004
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_box_1",
+      "group": "奖励链 B",
+      "width": 117,
+      "height": 112,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        117,
+        112
+      ],
+      "target_bbox_alpha128": [
+        7,
+        3,
+        110,
+        98
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_box_2",
+      "group": "奖励链 B",
+      "width": 122,
+      "height": 122,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        122,
+        122
+      ],
+      "target_bbox_alpha128": [
+        7,
+        2,
+        115,
+        109
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_box_3",
+      "group": "奖励链 B",
+      "width": 125,
+      "height": 134,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        125,
+        134
+      ],
+      "target_bbox_alpha128": [
+        7,
+        2,
+        118,
+        121
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_box_4",
+      "group": "奖励链 B",
+      "width": 132,
+      "height": 153,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        132,
+        153
+      ],
+      "target_bbox_alpha128": [
+        7,
+        2,
+        125,
+        140
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_box_5",
+      "group": "奖励链 B",
+      "width": 136,
+      "height": 162,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        136,
+        162
+      ],
+      "target_bbox_alpha128": [
+        7,
+        4,
+        129,
+        149
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_bp",
+      "group": "界面与场景",
+      "width": 149,
+      "height": 143,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        148,
+        143
+      ],
+      "target_bbox_alpha128": [
+        1,
+        1,
+        148,
+        143
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_bubble",
+      "group": "界面与场景",
+      "width": 237,
+      "height": 231,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        235,
+        231
+      ],
+      "target_bbox_alpha128": [
+        23,
+        2,
+        214,
+        193
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_candle",
+      "group": "界面与场景",
+      "width": 120,
+      "height": 207,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        120,
+        207
+      ],
+      "target_bbox_alpha128": [
+        0,
+        1,
+        119,
+        207
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_close",
+      "group": "界面与场景",
+      "width": 204,
+      "height": 208,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        204,
+        207
+      ],
+      "target_bbox_alpha128": [
+        6,
+        3,
+        198,
+        198
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_coin_1",
+      "group": "奖励链 A",
+      "width": 105,
+      "height": 114,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        105,
+        114
+      ],
+      "target_bbox_alpha128": [
+        6,
+        3,
+        98,
+        106
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_coin_2",
+      "group": "奖励链 A",
+      "width": 132,
+      "height": 125,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        2,
+        132,
+        125
+      ],
+      "target_bbox_alpha128": [
+        5,
+        8,
+        124,
+        117
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_coin_3",
+      "group": "奖励链 A",
+      "width": 131,
+      "height": 138,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        131,
+        138
+      ],
+      "target_bbox_alpha128": [
+        8,
+        2,
+        124,
+        125
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_coin_4",
+      "group": "奖励链 A",
+      "width": 134,
+      "height": 145,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        2,
+        134,
+        145
+      ],
+      "target_bbox_alpha128": [
+        8,
+        2,
+        127,
+        136
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_coin_5",
+      "group": "奖励链 A",
+      "width": 152,
+      "height": 148,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        152,
+        148
+      ],
+      "target_bbox_alpha128": [
+        9,
+        2,
+        141,
+        139
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_cover",
+      "group": "覆盖物",
+      "width": 152,
+      "height": 150,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        150
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        152,
+        150
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_entry",
+      "group": "界面与场景",
+      "width": 132,
+      "height": 127,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        131,
+        124
+      ],
+      "target_bbox_alpha128": [
+        3,
+        2,
+        129,
+        121
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_floor",
+      "group": "棋盘与面板",
+      "width": 286,
+      "height": 286,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_floor_dark",
+      "group": "棋盘与面板",
+      "width": 143,
+      "height": 143,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_floor_light",
+      "group": "棋盘与面板",
+      "width": 143,
+      "height": 143,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_flower_left",
+      "group": "界面与场景",
+      "width": 175,
+      "height": 196,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        175,
+        196
+      ],
+      "target_bbox_alpha128": [
+        2,
+        1,
+        174,
+        195
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_flower_right",
+      "group": "界面与场景",
+      "width": 153,
+      "height": 185,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        153,
+        185
+      ],
+      "target_bbox_alpha128": [
+        1,
+        1,
+        151,
+        184
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_frame",
+      "group": "棋盘与面板",
+      "width": 57,
+      "height": 66,
+      "alpha": true,
+      "visible_bbox": [
+        1,
+        2,
+        57,
+        64
+      ],
+      "target_bbox_alpha128": [
+        5,
+        5,
+        52,
+        57
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_gift",
+      "group": "界面与场景",
+      "width": 133,
+      "height": 113,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        2,
+        131,
+        113
+      ],
+      "target_bbox_alpha128": [
+        4,
+        2,
+        129,
+        105
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_half",
+      "group": "覆盖物",
+      "width": 152,
+      "height": 67,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "target_bbox_alpha128": [
+        0,
+        4,
+        151,
+        67
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_header",
+      "group": "界面与场景",
+      "width": 985,
+      "height": 628,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        1,
+        985,
+        628
+      ],
+      "target_bbox_alpha128": [
+        0,
+        2,
+        984,
+        628
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_jug",
+      "group": "界面与场景",
+      "width": 215,
+      "height": 209,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        215,
+        209
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        215,
+        209
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_main_1",
+      "group": "主链",
+      "width": 229,
+      "height": 220,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        229,
+        219
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        225,
+        212
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_2",
+      "group": "主链",
+      "width": 286,
+      "height": 278,
+      "alpha": true,
+      "visible_bbox": [
+        1,
+        2,
+        284,
+        276
+      ],
+      "target_bbox_alpha128": [
+        3,
+        3,
+        262,
+        269
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_3",
+      "group": "主链",
+      "width": 312,
+      "height": 291,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        311,
+        291
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        287,
+        284
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_4",
+      "group": "主链",
+      "width": 300,
+      "height": 324,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        0,
+        296,
+        322
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        289,
+        318
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_5",
+      "group": "主链",
+      "width": 315,
+      "height": 339,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        313,
+        337
+      ],
+      "target_bbox_alpha128": [
+        2,
+        3,
+        313,
+        333
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_6",
+      "group": "主链",
+      "width": 341,
+      "height": 357,
+      "alpha": true,
+      "visible_bbox": [
+        1,
+        0,
+        339,
+        355
+      ],
+      "target_bbox_alpha128": [
+        3,
+        3,
+        319,
+        353
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_7",
+      "group": "主链",
+      "width": 349,
+      "height": 333,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        348,
+        331
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        346,
+        325
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_8",
+      "group": "主链",
+      "width": 352,
+      "height": 348,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        350,
+        346
+      ],
+      "target_bbox_alpha128": [
+        3,
+        2,
+        350,
+        342
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_9",
+      "group": "主链",
+      "width": 398,
+      "height": 375,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        398,
+        373
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        388,
+        368
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_10",
+      "group": "主链",
+      "width": 432,
+      "height": 418,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        430,
+        417
+      ],
+      "target_bbox_alpha128": [
+        3,
+        2,
+        422,
+        402
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_11",
+      "group": "主链",
+      "width": 438,
+      "height": 446,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        437,
+        444
+      ],
+      "target_bbox_alpha128": [
+        2,
+        2,
+        414,
+        440
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_main_12",
+      "group": "主链",
+      "width": 426,
+      "height": 446,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        424,
+        442
+      ],
+      "target_bbox_alpha128": [
+        3,
+        2,
+        406,
+        441
+      ],
+      "size_policy": "cell-fit"
+    },
+    {
+      "id": "joy_play",
+      "group": "界面与场景",
+      "width": 182,
+      "height": 198,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "size_policy": "fixed-canvas",
+      "importer": {
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 59, y: 68, z: 59, w: 65}"
+      }
+    },
+    {
+      "id": "joy_play_base",
+      "group": "界面与场景",
+      "width": 240,
+      "height": 255,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        238,
+        253
+      ],
+      "target_bbox_alpha128": [
+        8,
+        2,
+        232,
+        246
+      ],
+      "size_policy": "fixed-canvas",
+      "importer": {
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 79, y: 86, z: 79, w: 75}"
+      }
+    },
+    {
+      "id": "joy_sauce",
+      "group": "界面与场景",
+      "width": 163,
+      "height": 103,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        163,
+        103
+      ],
+      "target_bbox_alpha128": [
+        0,
+        1,
+        163,
+        102
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_table",
+      "group": "界面与场景",
+      "width": 1024,
+      "height": 270,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        1024,
+        270
+      ],
+      "target_bbox_alpha128": [
+        10,
+        15,
+        1014,
+        250
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_title",
+      "group": "界面与场景",
+      "width": 806,
+      "height": 239,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        806,
+        239
+      ],
+      "target_bbox_alpha128": [
+        7,
+        4,
+        799,
+        229
+      ],
+      "size_policy": "fixed-canvas"
+    },
+    {
+      "id": "joy_turkey",
+      "group": "界面与场景",
+      "width": 396,
+      "height": 305,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        396,
+        305
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        395,
+        305
+      ],
+      "size_policy": "fixed-canvas"
+    }
+  ]
+}

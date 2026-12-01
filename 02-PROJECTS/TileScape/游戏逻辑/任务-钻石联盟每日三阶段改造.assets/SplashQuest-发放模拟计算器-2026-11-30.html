@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Splash Quest · 发放模拟计算器</title>
+  <style>
+    :root {color-scheme:light;--ink:#192a3d;--dim:#526477;--hair:#dce4ec;--bg:#f3f5f8;--blue:#194a99;--light:#eef4ff;--white:#fff;--mint:#18735d;--red:#a13b37;--curve:14px;font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:var(--bg);line-height:1.55}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(1.85rem,4vw,2.65rem);line-height:1.24;letter-spacing:-.055em}
+    h2{font-size:1.38rem;letter-spacing:-.035em}
+    h3{font-size:1rem}
+    button,input,select{font:inherit;color:inherit}
+    button,summary,select{cursor:pointer}
+    button{border:1px solid var(--hair);background:var(--white);border-radius:8px;padding:6px 12px;min-height:36px;font-size:.88rem;font-weight:600}
+    button:hover,summary:hover{color:var(--blue)}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #5998ed;outline-offset:2px}
+    a{color:var(--blue);text-underline-offset:3px}
+    [hidden]{display:none!important}
+    .frame{width:min(1240px,calc(100% - 48px));margin:0 auto}
+    .mast{background:#152c46;color:#f4f7fb;border-bottom:3px solid #568dea}
+    .mast-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.09em;font-size:.8rem;color:#b9d4ff;margin-bottom:5px}
+    .logo{display:inline-block;width:11px;height:11px;background:#80b4ff;transform:rotate(45deg);border-radius:2px;box-shadow:3px -3px 0 #4469a0}
+    .mast-meta{display:grid;justify-items:end;gap:4px;font-size:.86rem;color:#cbdbef}
+    .mast-meta a{color:white}
+    main{padding:22px 0 50px;display:grid;gap:18px}
+    .panel{background:var(--white);border:1px solid var(--hair);border-radius:var(--curve);min-width:0;overflow:hidden}
+    .heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:17px 20px 13px}
+    .sub,.note{font-size:.86rem;color:var(--dim)}
+    .note{padding:9px 20px 14px}
+    .actions,.switch,.inline{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+    .switch{gap:2px;border-radius:9px;background:#edf1f6;padding:3px}
+    .switch button{background:transparent;border:0;color:var(--dim);min-height:28px;line-height:1.4;padding:4px 10px}
+    .switch button[aria-pressed="true"]{color:var(--blue);background:#fff;box-shadow:0 1px 3px #182e461c}
+    .table-wrap{overflow:auto;max-width:100%;padding:0 20px}
+    table{border-collapse:collapse;width:100%;font-size:.93rem;text-align:right}
+    th,td{padding:9px 12px;border-bottom:1px solid var(--hair);white-space:nowrap}
+    th:first-child,td:first-child{text-align:left}
+    th{font-size:.81rem;font-weight:600;color:var(--dim);background:#f5f7fa;border-top:1px solid var(--hair)}
+    tr:last-child td{border-bottom:0}
+    .result-head,.mean-cell{background:var(--light);color:var(--blue)}
+    .mean-cell{font-weight:760;font-size:1.06rem}
+    .primary-value{font-weight:700}
+    .below{display:block;font-size:.77rem;font-weight:450;line-height:1.4;color:var(--dim)}
+    .tier{display:inline-flex;align-items:center;gap:7px;font-weight:700}
+    .tier::before{content:"";display:inline-block;width:6px;height:15px;border-radius:2px;background:var(--tier-color)}
+    .data-table tr:hover td{background:#f9fbfe}
+    .data-table tr:hover .mean-cell{background:#e7f0ff}
+    .stage-total td{background:#f7f9fc;font-weight:650}
+    .scenario-choice{border:0;padding:0;color:var(--ink);background:transparent;text-align:left;min-height:auto;display:inline-flex;gap:8px;align-items:center}
+    .chevron{font-size:1rem;color:#7e8a99}
+    .scenario-row.selected td{background:#edf4ff}
+    .positive{color:var(--mint)}
+    .negative{color:var(--red)}
+    .delta{font-weight:700}
+    .muted{color:var(--dim)}
+    .group-line td{border-top:2px solid var(--hair)}
+    .details-pane{margin:8px 20px 18px;border:1px solid var(--hair);border-radius:10px;background:#f9fbfd;padding:14px;min-width:0}
+    .details-pane .table-wrap,.editor .table-wrap{padding:0}
+    .detail-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+    .distribution{display:flex;gap:8px 20px;flex-wrap:wrap;margin:8px 0;color:var(--dim);font-size:.87rem}
+    .distribution b{color:var(--ink)}
+    .extra{margin-top:10px}
+    .extra summary{font-size:.9rem;color:var(--blue);font-weight:600}
+    label{font-size:.88rem;font-weight:550}
+    input,select{line-height:1.4;background:#fff;border:1px solid #bac9d8;border-radius:6px;padding:6px 8px;font-size:.92rem}
+    input{width:100%}
+    select{min-height:34px}
+    input:disabled{opacity:.45;background:#ebeff4}
+    .scenario-form input[type=number]{width:78px}
+    .scenario-form input[type=text]{min-width:125px}
+    .scenario-form td,.editor td{text-align:left}
+    .form-footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .apply{background:var(--blue);border-color:var(--blue);color:white}
+    .apply:hover{background:#123c7e;color:white}
+    .soft{background:#f6f8fb}
+    .compact{padding:5px 10px;min-height:30px}
+    .panel-summary{padding:15px 20px;font-size:1rem;font-weight:700}
+    .custom-body{padding:0 20px 18px}
+    .custom-body .table-wrap{padding:10px 0 0}
+    .editor{width:min(1040px,calc(100vw - 24px));max-height:90vh;border:1px solid #acbfce;border-radius:16px;padding:22px;color:var(--ink);box-shadow:0 20px 65px #142b4940;overflow:auto}
+    .editor::backdrop{background:#152a40a0}
+    .editor input[type=number]{width:62px}
+    .editor input[type=text]{min-width:225px}
+    .editor .error,.custom-body .error{color:var(--red);font-size:.89rem;padding:7px 0}
+    .editor .sub{margin-bottom:12px}
+    .scroll-detail{max-height:300px;overflow:auto;margin-top:8px}
+    .scroll-detail th{position:sticky;top:0}
+    .status{font-size:.83rem;color:var(--dim)}
+    .quiet{font-size:.83rem;color:var(--dim);padding:0 3px}
+    @media(max-width:760px){
+      .frame{width:calc(100% - 20px)}
+      .mast-inner{padding:14px 4px;align-items:flex-start;gap:8px}
+      .mast-meta{font-size:.75rem}
+      main{padding-top:12px;gap:12px}
+      .heading{padding:12px;gap:8px}
+      .table-wrap{padding:0 10px}
+      .note{padding:8px 12px 12px}
+      .details-pane{margin:6px 10px 12px;padding:10px}
+      th,td{padding:7px 9px}
+      .editor{padding:13px}
+      .custom-body{padding:0 12px 12px}
+      .panel-summary{padding:12px}
+      .data-table th:first-child,.data-table td:first-child{position:sticky;left:0;background:#fff;z-index:1;border-right:1px solid #e6ebf0}
+      .data-table th:first-child{background:#f5f7fa}
+    }
+  </style>
+</head>
+<body>
+  <header class="mast"><div class="frame mast-inner">
+    <div><div class="brand"><span class="logo" aria-hidden="true"></span>SPLASH QUEST</div><h1>发放模拟计算器</h1></div>
+    <div class="mast-meta"><a href="https://docs.google.com/spreadsheets/d/1Leu5hOAWLqlFLgtOYXTCjaO0vbH3SKQxXSQgaYQVW7E/edit?gid=358959545#gid=358959545&amp;range=A4:K12" target="_blank" rel="noreferrer">查看 Stage 源表</a><span id="snapshot">2026-11-30 配置快照</span></div>
+  </div></header>
+  <main class="frame">
+    <section class="panel" aria-labelledby="config-title">
+      <div class="heading"><div><h2 id="config-title">配置与基础发放</h2><p class="sub">每阶段从 100 人开始，奖励单位为钻石。</p></div>
+        <div class="actions"><div id="config-mode" class="switch" aria-label="配置视图"></div><button type="button" id="open-config">编辑试算配置</button></div>
+      </div>
+      <div id="config-view" class="table-wrap"></div>
+      <p class="note">配置下限按人数上限分奖。首轮均值按零扣钻全通计算。发放上限按可达的最少结算人数计算。</p>
+    </section>
+    <section class="panel" aria-labelledby="cases-title">
+      <div class="heading"><div><h2 id="cases-title">典型情景</h2><p class="sub">三档使用相同的消费和失败条件，均按最终完成三个阶段计算。</p></div>
+        <div id="metric-mode" class="switch" aria-label="情景比较指标"></div>
+      </div>
+      <div class="table-wrap" id="case-table"></div>
+      <div class="note row-note"><span id="metric-note"></span> 点击情景可看各阶段明细。</div>
+      <div id="case-detail" class="details-pane" hidden></div>
+    </section>
+    <details class="panel" id="custom-panel"><summary class="panel-summary">自定义情景</summary>
+      <form id="custom-form" class="custom-body">
+        <p class="sub">按关填实际扣钻，逗号分隔。单个数计入首关，留空按零。失败轮输入会在每次失败时重复使用。</p>
+        <div class="table-wrap" id="custom-inputs"></div>
+        <p class="error" id="custom-error" role="alert"></p>
+        <div class="form-footer"><button type="submit" class="apply">计算自定义情景</button><span class="status" id="custom-status" role="status"></span></div>
+      </form>
+    </details>
+    <div class="inline"><button type="button" id="copy" class="compact">复制当前对照表</button><span id="copy-status" class="status" role="status"></span></div>
+  </main>
+  <dialog id="config-dialog" class="editor" aria-labelledby="edit-title">
+    <form id="config-form"><div class="detail-bar"><h2 id="edit-title">编辑试算配置</h2><button type="button" id="close-editor" aria-label="关闭配置编辑">关闭</button></div>
+      <p class="sub">修改后重新计算所有情景。改动仅在本页生效，刷新可恢复快照。</p>
+      <div id="editor-table" class="table-wrap"></div>
+      <p class="error" id="edit-error" role="alert"></p>
+      <div class="form-footer"><button type="submit" class="apply">应用并重新计算</button><button id="restore" type="button" class="soft">恢复快照</button></div>
+    </form>
+  </dialog>
+  <script id="simulation-engine">
+    const Simulation = (() => {
+      const groups = [
+        {name: '少发', color: '#826128', stages: [
+          [20, 5, 20, [.15, .125, .1, .075, .075]],
+          [14, 4, 14, [.15, .125, .1, .075, .075, .05, .05]],
+          [14, 7, 14, [.15, .125, .125, .1, .1, .1, .075, .075, .075, .075]]
+        ]},
+        {name: '正常', color: '#08665e', stages: [
+          [14, 4, 14, [.125, .1, .075, .075, .05]],
+          [11, 4, 11, [.125, .1, .075, .075, .05, .05, .025]],
+          [11, 7, 11, [.125, .125, .125, .1, .1, .1, .075, .075, .075, .05]]
+        ]},
+        {name: '多发', color: '#4e5294', stages: [
+          [11, 3, 11, [.1, .075, .075, .05, .05]],
+          [9, 4, 9, [.1, .075, .075, .05, .05, .025, .025]],
+          [9, 6, 9, [.1, .1, .1, .075, .075, .075, .05, .05, .05, .05]]
+        ]}
+      ];
+      const levels = [5, 7, 10];
+      const pools = [5000, 10000, 20000];
+      const f = Math.fround;
+
+      function defaults() {
+        return groups.map(({name, color, stages}) => ({name, color, stages: stages.map(([max, min, initial, coef], i) => ({
+          max, min, initial, coef: [...coef], levels: levels[i], pool: pools[i], players: 100, adjust: 1
+        }))}));
+      }
+
+      function roundEven(value) {
+        const lower = Math.floor(value);
+        return value - lower === .5 ? lower + Math.abs(lower % 2) : Math.round(value);
+      }
+
+      function lowerUpper(config, state, first) {
+        const center = !first && state.balance > 200
+          ? Math.max(config.min, Math.min(config.max, state.expected - config.adjust))
+          : state.expected;
+        return [Math.max(config.min, center - 1), Math.min(config.max, center + 1)];
+      }
+
+      function baseEliminations(config, expected) {
+        const ratio = f(Math.pow(f(1 / f(expected / config.players)), f(1 / config.levels)));
+        const drop = f(1 - f(1 / ratio));
+        const counts = [];
+        let remaining = config.players - expected;
+        for (let i = 0; i < config.levels - 1; i++) {
+          const count = roundEven(f(f(f(1 / f(Math.pow(ratio, i))) * drop) * config.players));
+          counts.push(count);
+          remaining -= count;
+        }
+        counts.push(Math.max(0, remaining));
+        return counts;
+      }
+
+      function configuredCap(config) {
+        const [low, high] = lowerUpper(config, {expected: config.initial, balance: 0}, true);
+        const highestDraw = Math.max(low, high - 1);
+        let fewest = config.players;
+        for (let expected = config.min; expected <= highestDraw; expected++) {
+          const baseLeft = baseEliminations(config, expected).reduce((left, count) => left - count, config.players);
+          const extraLimit = Math.min(config.levels, expected - config.min);
+          fewest = Math.min(fewest, Math.max(1, baseLeft - extraLimit));
+        }
+        return Math.ceil(config.pool / fewest);
+      }
+
+      function resolveRun(config, expected, startingBalance, spend, isFailure, trace = false) {
+        const base = baseEliminations(config, expected);
+        const share = people => f(f(config.pool) / people);
+        let left = config.players;
+        let extraCount = 0;
+        let total = 0;
+        let balance = startingBalance;
+        const steps = [];
+
+        for (let i = 0; i < spend.length; i++) {
+          const input = spend[i] + (i === 0 ? startingBalance : 0);
+          const contribution = f(f(input) * f(config.coef[i]));
+          const budget = f(contribution + balance);
+          const projected = expected - extraCount;
+          const threshold = projected > config.min ? f(share(projected - 1) - share(projected)) : null;
+          const extra = threshold !== null && budget > threshold ? 1 : 0;
+          const playerFail = isFailure && i === spend.length - 1 ? 1 : 0;
+          extraCount += extra;
+          left = Math.max(1, left - base[i] - extra - playerFail);
+          total = f(total + contribution);
+          balance = roundEven(f(f(total - share(expected - extraCount)) + share(expected)));
+          if (trace) steps.push({level: i + 1, paid: spend[i], coefficient: config.coef[i],
+            budget, threshold, extra, left, balance});
+        }
+
+        return {left, balance, reward: isFailure ? 0 : Math.ceil(config.pool / left), steps};
+      }
+
+      function addWeight(map, key, weight) {
+        map.set(key, (map.get(key) || 0) + weight);
+      }
+
+      function stats(dist) {
+        const entries = [...dist].sort(([a], [b]) => a - b);
+        const total = entries.reduce((sum, [, p]) => sum + p, 0);
+        const quantile = target => {
+          let mass = 0;
+          for (const [value, probability] of entries) {
+            mass += probability / total;
+            if (mass + 1e-12 >= target) return value;
+          }
+          return entries.at(-1)[0];
+        };
+        return {entries: entries.map(([v, p]) => [v, p / total]), min: entries[0][0], max: entries.at(-1)[0],
+          avg: entries.reduce((sum, [v, p]) => sum + v * p / total, 0), p50: quantile(.5), p90: quantile(.9)};
+      }
+
+      function simulateStage(config, scenario) {
+        let states = new Map([[`${config.initial}:0`, 1]]);
+        const rewards = new Map();
+        const people = new Map();
+        const failureSpend = scenario.failSpend.slice(0, scenario.failureLevel);
+        let representative = null;
+        for (let attempt = 0; attempt <= scenario.retries; attempt++) {
+          const final = attempt === scenario.retries;
+          const next = new Map();
+          const finalStarts = new Map();
+          for (const [key, probability] of states) {
+            const [expected, balance] = key.split(':').map(Number);
+            const [low, high] = lowerUpper(config, {expected, balance}, attempt === 0);
+            const end = Math.max(low + 1, high);
+            for (let drawn = low; drawn < end; drawn++) {
+              const mass = probability / (end - low);
+              const run = resolveRun(config, drawn, balance, final ? scenario.clearSpend : failureSpend, !final);
+              if (final) {
+                addWeight(rewards, run.reward, mass);
+                addWeight(people, run.left, mass);
+                addWeight(finalStarts, `${drawn}:${balance}`, mass);
+              } else {
+                addWeight(next, `${drawn}:${run.balance}`, mass);
+              }
+            }
+          }
+          if (next.size > 50000) throw new Error('该情景的重报分支过多，请减少重报次数或调整扣钻输入。');
+          if (final) {
+            const [key, probability] = [...finalStarts].reduce((a, b) => b[1] > a[1] ? b : a);
+            const [expected, balance] = key.split(':').map(Number);
+            representative = {expected, balance, probability, ...resolveRun(config, expected, balance, scenario.clearSpend, false, true)};
+          }
+          states = next;
+        }
+        const sum = inputs => inputs.reduce((total, paid) => total + paid, 0);
+        return {rewards, payout: stats(rewards), people: stats(people), representative,
+          cost: scenario.retries * sum(failureSpend) + sum(scenario.clearSpend), cap: configuredCap(config)};
+      }
+
+      function combine(left, right) {
+        const combinations = new Map();
+        for (const [a, p] of left) {
+          for (const [b, q] of right) addWeight(combinations, a + b, p * q);
+        }
+        return combinations;
+      }
+
+      function emptyScenario() {
+        return levels.map(level => ({retries: 0, failureLevel: 1,
+          failSpend: Array(level).fill(0), clearSpend: Array(level).fill(0)}));
+      }
+
+      function study(tiers, scenario) {
+        const baseline = emptyScenario();
+        return tiers.map(tier => {
+          const stages = tier.stages.map((config, i) => simulateStage(config, scenario[i]));
+          const dist = stages.reduce((draw, stage) => combine(draw, stage.rewards), new Map([[0, 1]]));
+          const payout = stats(dist);
+          const cap = stages.reduce((sum, s) => sum + s.cap, 0);
+          const cost = stages.reduce((sum, s) => sum + s.cost, 0);
+          const base = tier.stages.reduce((sum, config, i) => sum + simulateStage(config, baseline[i]).payout.avg, 0);
+          const capProbability = payout.entries.reduce((mass, [reward, p]) => reward >= cap ? mass + p : mass, 0);
+          return {...tier, stages, payout, cap, cost, base, capProbability, net: payout.avg - cost};
+        });
+      }
+
+      return {defaults, levels, emptyScenario, study, roundEven, resolveRun};
+    })();
+  </script>
+<script id="simulation-ui">
+"use strict";
+const el = id => document.getElementById(id);
+const labels = ['第一阶段','第二阶段','第三阶段'];
+const format = new Intl.NumberFormat('zh-CN', {maximumFractionDigits:1});
+const fmt = value => format.format(Math.abs(value) < 0.000001 ? 0 : value);
+const signed = value => (value > 0.000001 ? '+' : '') + fmt(value);
+const percent = value => value > 0 && value < 0.0001 ? '小于 0.01%' : new Intl.NumberFormat('zh-CN', {style:'percent',maximumFractionDigits:2}).format(value);
+const range = (a,b) => a === b ? fmt(a) : fmt(a) + '–' + fmt(b);
+const metrics = {
+  avg:{title:'平均总奖', help:'表中数值为总奖的概率加权均值。', get:r=>r.payout.avg},
+  net:{title:'平均净发放', help:'净发放等于总奖减去所有轮次的实扣钻石。', get:r=>r.net},
+  p90:{title:'P90', help:'至少 90% 的完赛结果不超过对应的总奖。', get:r=>r.payout.p90},
+  max:{title:'情景最高', help:'只计当前情景和扣钻条件下可达的最高总奖。', get:r=>r.payout.max}
+};
+function preset(id,title,description,configure) {
+  const scenario = Simulation.emptyScenario();
+  if (configure) scenario.forEach(configure);
+  return {id,title,description,scenario};
+}
+const builtins = [
+  preset('free','首轮全通','全程零扣钻'),
+  preset('first','首关复活一次','每阶段首关扣 900',s=>{s.clearSpend[0]=900;}),
+  preset('last','末关复活一次','每阶段末关扣 900',s=>{s.clearSpend[s.clearSpend.length-1]=900;}),
+  preset('twice','首关复活两次','每阶段首关合计扣 2,800',s=>{s.clearSpend[0]=2800;}),
+  preset('retry5','零消费重报','每阶段首关失败 5 次后通关',s=>{s.retries=5;}),
+  preset('retry10','连续零消费重报','每阶段首关失败 10 次后通关',s=>{s.retries=10;}),
+  preset('paid-retry','付费后重报','每阶段首关扣 900 后失败，重复 3 次，再零消费通关',s=>{s.retries=3;s.failSpend[0]=900;})
+];
+let configs = Simulation.defaults();
+let cases = [];
+let customCase = null;
+let view = 'tiers';
+let metric = 'avg';
+let selected = null;
+let detailTier = 1;
+let traceStage = 0;
+
+function choose(group,options,current) {
+  const holder = el(group);
+  holder.replaceChildren();
+  for (const [key,label] of options) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = label;
+    button.dataset.key = key;
+    button.setAttribute('aria-pressed',String(key === current));
+    holder.append(button);
+  }
+}
+function tierLabel(config) {
+  return '<span class="tier" style="--tier-color:' + config.color + '">' + config.name + '档</span>';
+}
+function cell(text,cls='') {
+  return '<td' + (cls ? ' class="' + cls + '"' : '') + '>' + text + '</td>';
+}
+function table(headers,rows,cls='') {
+  return '<table class="' + cls + '"><thead><tr>' + headers.map(h=>'<th scope="col">' + h + '</th>').join('') +
+    '</tr></thead><tbody>' + rows.join('') + '</tbody></table>';
+}
+function calculate(config,custom) {
+  return (custom ? [...builtins,custom] : builtins).map(item=>({...item,results:Simulation.study(config,item.scenario)}));
+}
+function lowerBound(stage) { return Math.ceil(stage.pool / stage.max); }
+function renderOverview() {
+  choose('config-mode',[['tiers','按档位'],['stages','逐阶段']],view);
+  const base = cases[0].results;
+  const rows = [];
+  let heads;
+  if (view === 'tiers') {
+    const shared = configs[0].stages;
+    heads = ['档位', ...shared.map((s,i)=>labels[i] + '<small class="below">' + s.levels + ' 关 · 奖池 ' + fmt(s.pool) + '</small>'),
+      '配置下限','首轮均值','发放上限'];
+    configs.forEach((tier,t)=>{
+      const result=base[t];
+      const fields=tier.stages.map(s=>cell(range(s.min,s.max) + ' 人<small class="below">初始期望 ' + s.initial + '</small>'));
+      rows.push('<tr>' + cell(tierLabel(tier)) + fields.join('') +
+        cell(fmt(tier.stages.reduce((sum,s)=>sum+lowerBound(s),0))) +
+        cell(fmt(result.payout.avg),'mean-cell') + cell(fmt(result.cap),'primary-value') + '</tr>');
+    });
+  } else {
+    heads=['档位／阶段','关数／奖池','人数下限–上限','初始期望','逐关补偿系数','配置下限','首轮均值','发放上限'];
+    configs.forEach((tier,t)=>{
+      tier.stages.forEach((s,i)=>{
+        const coeff='<details><summary>' + s.coef[0] + ' … ' + s.coef.at(-1) + '</summary><small>' + s.coef.join(' · ') + '</small></details>';
+        rows.push('<tr' + (i===0?' class="group-line"':'') + '>' + cell(tierLabel(tier) + ' · ' + labels[i]) +
+          cell(s.levels + '／' + fmt(s.pool)) + cell(range(s.min,s.max)) + cell(s.initial) + cell(coeff) +
+          cell(fmt(lowerBound(s))) + cell(fmt(base[t].stages[i].payout.avg),'mean-cell') + cell(fmt(base[t].stages[i].cap)) + '</tr>');
+      });
+    });
+  }
+  el('config-view').innerHTML=table(heads,rows,'data-table');
+  el('snapshot').textContent=JSON.stringify(configs)===JSON.stringify(Simulation.defaults())?'2026-11-30 配置快照':'本地试算配置';
+}
+function metricValue(n) { return metric==='net' ? signed(n) : fmt(n); }
+function renderCases() {
+  choose('metric-mode',Object.entries(metrics).map(([key,v])=>[key,v.title]),metric);
+  el('metric-note').textContent=metrics[metric].help;
+  const rows=cases.map(item=>{
+    const values=item.results.map(metrics[metric].get);
+    const compared=values[2]-values[1];
+    const label='<button type="button" class="scenario-choice" data-case="' + item.id + '" aria-expanded="' + (selected===item.id) + '">' +
+      '<span class="chevron" aria-hidden="true">' + (selected===item.id?'▾':'▸') + '</span>' + item.title + '</button>';
+    return '<tr class="scenario-row' + (selected===item.id?' selected':'') + '">' +
+      cell(label + '<small class="below">' + item.description + '</small>') + cell(fmt(item.results[0].cost)) +
+      values.map(n=>cell(metricValue(n),metric==='net'&&n<0?'negative':'primary-value')).join('') +
+      cell(signed(compared),'delta ' + (compared<0?'negative':'positive')) + '</tr>';
+  });
+  el('case-table').innerHTML=table(['情景','累计扣钻','少发','正常','多发','多发 − 正常'],rows,'data-table');
+  renderDetail();
+}
+function renderDetail() {
+  const item=cases.find(row=>row.id===selected);
+  const pane=el('case-detail');
+  pane.hidden=!item;
+  if (!item) { pane.replaceChildren(); return; }
+  const r=item.results[detailTier];
+  const opts=configs.map((t,i)=>'<option value="' + i + '"' + (detailTier===i?' selected':'') + '>' + t.name + '档</option>').join('');
+  const stageRows=r.stages.map((s,i)=>'<tr>'+cell(labels[i])+cell(range(s.people.min,s.people.max))+cell(fmt(s.cost))+
+    cell(fmt(s.payout.avg),'mean-cell')+cell(range(s.payout.min,s.payout.max))+cell(fmt(s.payout.p90))+cell(signed(s.payout.avg-s.cost))+'</tr>');
+  const totalRow='<tr class="stage-total">'+cell('合计')+cell('—')+cell(fmt(r.cost))+cell(fmt(r.payout.avg),'mean-cell')+
+    cell(range(r.payout.min,r.payout.max))+cell(fmt(r.payout.p90))+cell(signed(r.net))+'</tr>';
+  const stagesOptions=labels.map((v,i)=>'<option value="'+i+'"'+(traceStage===i?' selected':'')+'>'+v+'</option>').join('');
+  pane.innerHTML='<div class="detail-bar"><h3>'+item.title+' · 阶段明细</h3><div class="inline"><label>查看档位 <select id="detail-tier">'+opts+'</select></label>' +
+    '<button class="compact" type="button" id="hide-detail">收起明细</button></div></div>' +
+    '<div class="table-wrap">'+table(['阶段','结算人数','扣钻','均值','最低–最高','P90','平均净发放'],[...stageRows,totalRow])+'</div>' +
+    '<div class="distribution"><span>配置上限 <b>'+fmt(r.cap)+'</b></span><span>本情景触顶概率 <b>'+percent(r.capProbability)+'</b></span></div>' +
+    '<details class="extra" id="trace-box"><summary>逐关人数与补偿</summary><label>查看阶段 <select id="trace-stage">'+stagesOptions+'</select></label><div id="trace-content"></div></details>' +
+    '<details class="extra" id="distribution-box"><summary>总奖概率分布</summary><div class="scroll-detail" id="dist-content"></div></details>';
+  el('trace-box').addEventListener('toggle',()=>{if(el('trace-box')?.open) renderTrace(r);});
+  el('distribution-box').addEventListener('toggle',()=>{
+    if(!el('distribution-box')?.open)return;
+    el('dist-content').innerHTML=table(['总奖','出现概率'],r.payout.entries.map(([n,p])=>'<tr>'+cell(fmt(n))+cell(percent(p))+'</tr>'));
+  });
+  el('trace-stage').addEventListener('change',e=>{traceStage=Number(e.target.value);renderTrace(r);});
+  el('detail-tier').addEventListener('change',e=>{detailTier=Number(e.target.value);renderDetail();el('detail-tier').focus();});
+  el('hide-detail').addEventListener('click',()=>{const id=selected;selected=null;renderCases();el('case-table').querySelector('[data-case="'+id+'"]').focus();});
+}
+function renderTrace(result) {
+  const branch=result.stages[traceStage].representative;
+  el('trace-content').innerHTML='<p class="sub">通关轮概率最高的开局分支（'+percent(branch.probability)+'），预计 '+branch.expected+' 人，带入余额 '+fmt(branch.balance)+'。</p>' +
+    '<div class="table-wrap">'+table(['关','实扣钻石','补偿系数','可用额度','淘汰门槛','额外淘汰','剩余人数'],branch.steps.map(s=>
+      '<tr>'+cell(s.level)+cell(fmt(s.paid))+cell(s.coefficient)+cell(fmt(s.budget))+cell(s.threshold===null?'已到人数下限':fmt(s.threshold))+cell(s.extra)+cell(s.left)+'</tr>'))+'</div>';
+}
+function render() {
+  renderOverview();
+  renderCases();
+  el('copy-status').textContent='';
+}
+function field(id, value, type, label, attributes='') {
+  return '<input id="'+id+'" type="'+type+'" aria-label="'+label+'" value="'+value+'" '+attributes+'>';
+}
+function renderEditor() {
+  const rows=configs.flatMap((t,ti)=>t.stages.map((s,si)=>{
+    const tag='edit-'+ti+'-'+si+'-';
+    const name=t.name+'档'+labels[si];
+    return '<tr>'+cell(name)+cell(fmt(s.pool))+['min','initial','max'].map((k,i)=>cell(field(tag+k,s[k],'number',name+['人数下限','初始期望','人数上限'][i],'min="1" max="99" required step="1"'))).join('')+
+      cell(field(tag+'coef',s.coef.join(','),'text',name+'补偿系数','required'))+'</tr>';
+  }));
+  el('editor-table').innerHTML=table(['档位／阶段','奖池','下限','初始期望','上限','逐关补偿系数'],rows);
+  el('edit-error').textContent='';
+}
+function readConfigs() {
+  return configs.map((t,ti)=>({...t,stages:t.stages.map((s,si)=>{
+    const value=k=>el('edit-'+ti+'-'+si+'-'+k).value.trim();
+    const [min,initial,max]=['min','initial','max'].map(k=>Number(value(k)));
+    const source=value('coef').replaceAll('，',',').split(',');
+    const coef=source.map(v=>Number(v.trim()));
+    const name=t.name+'档'+labels[si];
+    if (![min,initial,max].every(Number.isInteger)||min<1||min>initial||initial>max||max>=s.players) {
+      throw Error(name+'的人数需满足 1 ≤ 下限 ≤ 初始期望 ≤ 上限 < 100。');
+    }
+    if (coef.length!==s.levels||source.some(v=>!v.trim())||coef.some(v=>!Number.isFinite(v)||v<0||v>1)) {
+      throw Error(name+'需填 '+s.levels+' 个 0 至 1 的系数。');
+    }
+    return {...s,min,initial,max,coef};
+  })}));
+}
+function renderCustomInputs() {
+  const rows=Simulation.levels.map((n,i)=>{
+    const tag='scenario-'+i+'-';
+    return '<tr>'+cell(labels[i])+cell(field(tag+'retries',0,'number',labels[i]+'重报次数','min="0" max="100" required'))+
+      cell(field(tag+'failure',1,'number',labels[i]+'失败关位','min="1" max="'+n+'" required disabled'))+
+      cell(field(tag+'loss','','text',labels[i]+'失败轮扣钻','placeholder="0" disabled'))+
+      cell(field(tag+'win','','text',labels[i]+'通关轮扣钻','placeholder="0"'))+'</tr>';
+  });
+  el('custom-inputs').innerHTML=table(['阶段','重报次数','失败关位','每次失败轮扣钻','通关轮逐关扣钻'],rows,'scenario-form');
+  Simulation.levels.forEach((_,i)=>{
+    const tag='scenario-'+i+'-';
+    el(tag+'retries').addEventListener('input',()=>{
+      const disabled=Number(el(tag+'retries').value)===0;
+      el(tag+'failure').disabled=disabled;el(tag+'loss').disabled=disabled;
+    });
+  });
+}
+function amounts(text,n) {
+  const parts=text.trim()?text.replaceAll('，',',').split(','):[];
+  if(parts.length>n)throw Error('该轮最多可填 '+n+' 关的扣钻。');
+  const values=Array(n).fill(0);
+  parts.forEach((v,i)=>{
+    const str=v.trim(), parsed=Number(str);
+    if(!/^\d*$/.test(str)||!Number.isSafeInteger(parsed)||parsed>1000000) throw Error('每关扣钻需为 0 至 1,000,000 的整数。');
+    values[i]=parsed;
+  });
+  return values;
+}
+function readCustom() {
+  return Simulation.levels.map((n,i)=>{
+    const value=k=>el('scenario-'+i+'-'+k).value;
+    const retries=Number(value('retries')),failureLevel=retries?Number(value('failure')):1;
+    if(!Number.isInteger(retries)||retries<0||retries>100||!Number.isInteger(failureLevel)||failureLevel<1||failureLevel>n) throw Error(labels[i]+'的重报次数或失败关位无效。');
+    const failSpend=amounts(retries?value('loss'):'',n), clearSpend=amounts(value('win'),n);
+    if(failSpend.slice(failureLevel).some(Boolean)) throw Error(labels[i]+'的失败轮扣钻超过了失败关位。');
+    return {retries,failureLevel,failSpend,clearSpend};
+  });
+}
+function setConfig(candidate) {
+  const nextCases=calculate(candidate,customCase);
+  configs=candidate; cases=nextCases;
+  render();
+}
+el('config-mode').onclick=e=>{
+  const button=e.target.closest('[data-key]');
+  if(button){view=button.dataset.key;renderOverview();el('config-mode').querySelector('[aria-pressed="true"]').focus();}
+};
+el('metric-mode').onclick=e=>{
+  const button=e.target.closest('[data-key]');
+  if(button){metric=button.dataset.key;renderCases();el('metric-mode').querySelector('[aria-pressed="true"]').focus();}
+};
+el('case-table').onclick=e=>{
+  const button=e.target.closest('tr')?.querySelector('[data-case]');
+  if(!button)return;
+  const id=button.dataset.case;
+  selected=selected===id?null:id;
+  renderCases();
+  if(selected)el('case-detail').scrollIntoView({block:'nearest'});
+  el('case-table').querySelector('[data-case="'+id+'"]').focus({preventScroll:true});
+};
+el('open-config').onclick=()=>{renderEditor();el('config-dialog').showModal();};
+el('close-editor').onclick=()=>el('config-dialog').close();
+el('config-form').onsubmit=e=>{
+  e.preventDefault();
+  try{setConfig(readConfigs());el('config-dialog').close();}
+  catch(err){el('edit-error').textContent=err.message;}
+};
+el('restore').onclick=()=>{
+  try{setConfig(Simulation.defaults());el('config-dialog').close();}
+  catch(err){el('edit-error').textContent=err.message;}
+};
+el('custom-form').onsubmit=e=>{
+  e.preventDefault();
+  try{
+    const scenario=readCustom();
+    const next={id:'custom',title:'自定义情景',description:'各阶段重报 '+scenario.map(s=>s.retries).join('／')+' 次',scenario};
+    const result=Simulation.study(configs,scenario);
+    customCase=next;
+    cases=cases.filter(c=>c.id!=='custom').concat({...next,results:result});
+    selected='custom';
+    renderCases();el('custom-error').textContent='';el('custom-status').textContent='已加入上方情景对照表。';
+    el('case-detail').scrollIntoView({block:'nearest'});
+  }catch(err){el('custom-error').textContent=err.message;el('custom-status').textContent='';}
+};
+el('copy').onclick=async()=>{
+  const lines=['Splash Quest · '+el('snapshot').textContent,
+    ['档位','配置下限','首轮零消费均值','发放上限'].join('\t'),
+    ...configs.map((t,i)=>[t.name,t.stages.reduce((sum,s)=>sum+lowerBound(s),0),fmt(cases[0].results[i].payout.avg),cases[0].results[i].cap].join('\t')),
+    '',['情景', '消费', ...configs.map(t=>t.name+'档'+metrics[metric].title),'多发−正常'].join('\t'),
+    ...cases.map(c=>{const v=c.results.map(metrics[metric].get);return [c.title+' / '+c.description,c.results[0].cost,...v.map(fmt),signed(v[2]-v[1])].join('\t');})];
+  const text=lines.join('\n');
+  try{await navigator.clipboard.writeText(text);el('copy-status').textContent='已复制。';}
+  catch{
+    const box=document.createElement('textarea');box.value=text;box.style.cssText='position:fixed;left:-9999px';document.body.append(box);box.select();
+    const ok=document.execCommand('copy');box.remove();el('copy-status').textContent=ok?'已复制。':'浏览器限制了复制。';
+  }
+};
+cases=calculate(configs,customCase);
+renderCustomInputs();
+render();
+</script>
+</body>
+</html>

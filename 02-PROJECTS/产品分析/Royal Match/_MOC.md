@@ -14,14 +14,37 @@ aliases: [Royal Match 产品分析入口]
 
 | 主题 | 当前入口 |
 |---|---|
+| 全产品拆解与持续研究 | [[02-PROJECTS/产品分析/Royal Match/任务-38911产品拆解与续研|38911 任务主档、逐轮记录与下一项]] |
 | 产品资源与代码基线 | [[02-PROJECTS/产品分析/Royal Match/资源与逻辑分析总览-38911|资源与逻辑总览]] |
 | 系统、关卡与主场景 | [[02-PROJECTS/产品分析/Royal Match/系统活动关卡与主场景框架-38911|整体框架]] |
+| 前 20 关教学 | [[02-PROJECTS/产品分析/Royal Match/系统活动关卡与主场景框架-38911#前 20 关的新手教学与放手时点\|首次投放、输入限制与跳过条件]] · 第 7 关局前道具、第 8 关锤子唯一目标，以及草地、橱柜、弓箭、火炮和小丑帽 |
+| 第 11 关橱柜 | [[02-PROJECTS/产品分析/Royal Match/系统活动关卡与主场景框架-38911#第 11 关橱柜的受击与目标计数\|柜门、盘子、目标计数与四格清理]] · 各柜 1 扇门、10 只盘子，附可在普通初盘复核的一次邻消 |
+| 局内火箭音画 | [[02-PROJECTS/产品分析/Royal Match/游戏逻辑/火箭合成发射与TNT组合-38911\|合成、双向发射与 TNT 六线组合]] · 3 段音效、Prefab、动画与棋盘命中先后 |
+| 续步与退出 | [[02-PROJECTS/产品分析/Royal Match/系统活动关卡与主场景框架-38911#步数耗尽、退出与活动到期\|900 金币续步、损失提醒与活动结算]] · Lava Quest 与超级光球的双项提醒、最终失败和个人超时 |
+| 装修成长 | [[02-PROJECTS/产品分析/Royal Match/系统活动关卡与主场景框架-38911#首区装修、宝箱与第二区解锁\|Castle 完工、首箱入账和 Throne Room 解锁]] · 最后一项耗 2 星，点开首箱入账 250 金币与四种道具各 1 |
 | 弹窗 | [[02-PROJECTS/产品分析/Royal Match/系统拆解-弹窗框架-38911#模块与逐项检查顺序（39781）|39781模块与逐项优先级]] · [[02-PROJECTS/产品分析/Royal Match/系统拆解-弹窗框架-38911#39781代表性速览|登录／胜利／失败流程图]]；36项自动活动、35项领奖、30项开启介绍、24项进度基础排序及礼包/提醒，292类全量清单仍为38911 |
 | 弹窗可视化与说明 | [交互图](可视化/首页弹窗优先级-39781.html)：登录/胜利/失败默认检查链与让位规则分开；逐项查看同组继续或停止、后续继续模块与整组跳过，原始证据展开追溯；[[02-PROJECTS/产品分析/Royal Match/说明-Royal Match首页弹窗检查顺序|客户端固化的展示策略说明]]与交互图同口径，独立于证据底稿维护 |
 | 分辨率与横竖屏 | [[02-PROJECTS/产品分析/Royal Match/系统拆解-设备分辨率与横竖屏适配-38911|适配机制]] → [[02-PROJECTS/产品分析/Royal Match/参考/活动全屏界面适配实现参考-Ancient与Lava|Ancient与Lava实现参考方案及示意图]]：含六项核验及Ancient三画幅原资源模拟；39781 Android方向锁为空实现，Ancient ExtraTall无反向恢复；强制改尺寸与动画冲突待实测 |
 | 活动覆盖清单 | [[02-PROJECTS/产品分析/Royal Match/活动清单与简述-38911|活动清单]] |
 | 活动排期、礼包数值与AB | [[02-PROJECTS/产品分析/Royal Match/运营配置/排期与配置总览|运营配置总览]] → [[02-PROJECTS/产品分析/Royal Match/运营配置/礼包数值与商品目录|礼包与价格]] / [[02-PROJECTS/产品分析/Royal Match/运营配置/分层与AB实验|分层及AB]]；设备-1与历史备份分源，69份配置/43种正文、81个AB ID及完整选定附件 |
 | 活动逐项档案和队列 | [[02-PROJECTS/产品分析/Royal Match/活动/_MOC|活动 MOC]] |
+| Ladder Offer | [[02-PROJECTS/产品分析/Royal Match/运营配置/礼包数值与商品目录#38911 的免费领取、付费解锁与恢复\|首付门槛、后续免费项与恢复]] · 四份随包阶梯、商品键与历史欧元缓存 |
+| Daily Lightning Rush | [[02-PROJECTS/产品分析/Royal Match/活动/Daily Lightning Rush/逻辑与配置-38911|关内计分、胜利入账与阶段奖励]] · 含开局 10 基础分、难度倍率、关末两项折算和 38911 两段准入 |
+| Team Treasure | [[02-PROJECTS/产品分析/Royal Match/活动/Team Treasure/逻辑与配置-38911|三个团队箱、个人贡献、换队与到期]] · 含中途入队起始箱、前三名道具奖和六档门槛对照 |
+| Train Journey | [[02-PROJECTS/产品分析/Royal Match/活动/Train Journey/逻辑与配置-38911\|车票、三组伙伴与到期结算]] · 含双方合计门槛、Ocean Odyssey 实际发票键、九轨大奖与余票兑换 |
+| Puzzle Break | [[02-PROJECTS/产品分析/Royal Match/活动/Puzzle Break/逻辑与配置-38911\|拼块消耗、换盘与领箱]] · 五阶段先换盘、末盘自动补领、第五盘名称回退 |
+| Hidden Temple | [[02-PROJECTS/产品分析/Royal Match/活动/Hidden Temple/逻辑与配置-38911\|发斧、挖掘与换盘]] · 空格同扣斧、随包五盘先换盘、同版十盘缓存即时发奖分支 |
+| Ocean Odyssey | [[02-PROJECTS/产品分析/Royal Match/活动/Ocean Odyssey/逻辑与配置-38911\|船、首箱与棋盘恢复]] · 随包第 4／5 盘首奖、专用棋盘、设备历史配置和回主线攒船 |
+| Royal Pass | [[02-PROJECTS/产品分析/Royal Match/活动/Royal Pass/逻辑与配置-38911\|双轨、补领与 Bonus Bank]] · 含共用钥匙、购买回领、阶段门槛和 38911 分组换算 |
+| Weekly Pass | [[02-PROJECTS/产品分析/Royal Match/活动/Weekly Pass/逻辑与配置-38911\|七档奖励、存钱罐与月票刷新门控]] · 含分别计数的条件和同 ID 刷新分支 |
+| Royal World Cup | [[02-PROJECTS/产品分析/Royal Match/活动/Royal World Cup/逻辑与配置-38911\|选国家、晋级与领奖]] · 资格赛四档倍率、阶段最终榜和国家总榜 |
+| Sky Race | [[02-PROJECTS/产品分析/Royal Match/活动/Sky Race/逻辑与配置-38911\|达标、终榜与领奖]] · 默认 15 局终点，常规三名额与日赛单名额，含到期和奖包来源 |
+| Space Mission | [[02-PROJECTS/产品分析/Royal Match/活动/Space Mission/逻辑与配置-38911\|连胜清零、领箱与重开]] · 独立 3／5／7 连胜、当段输关、阶段奖及日赛重开门控 |
+| Balloon Rise | [[02-PROJECTS/产品分析/Royal Match/活动/Balloon Rise/逻辑与配置-38911\|收集、扣球与跨档]] · 39 关、十段、正进度扣球、末球清当前段与余量跨档 |
+| Pinata Party | [[02-PROJECTS/产品分析/Royal Match/活动/Pinata Party/逻辑与配置-38911\|攒糖、跨档与到期领奖]] · 第 39 关、四档基础发糖、领时扣糖和多档自动领 |
+| Magic Cauldron | [[02-PROJECTS/产品分析/Royal Match/活动/Magic Cauldron/逻辑与配置-38911\|摆药、阶段奖与到期]] · 第 39 关、摆满提交、配方匹配发奖、到期最后机会 |
+| Dragon Nest | [[02-PROJECTS/产品分析/Royal Match/活动/Dragon Nest/逻辑与配置-38911\|魔法球、伙伴共建与到期]] · 第 76 关、四槽共建、配方活动发球、到期补发与余球 |
+| Duke’s Treats | [[02-PROJECTS/产品分析/Royal Match/活动/Duke’s Treats/逻辑与配置-38911\|冷却、跳过及跨期]] · 达标即开始冷却、金币与减时分组、24 小时与换期 |
 | Book of Treasure | [[02-PROJECTS/产品分析/Royal Match/活动/Book of Treasure/逻辑与配置-38911|25阶段数值与分层]]：两套目标+43.17%、超级光球门槛与当前阶段档位保存；设备-1版本补取及时间对照 |
 | 新方法首例 | [[02-PROJECTS/产品分析/Royal Match/活动/Lava Quest/README|Lava Quest]] → [[02-PROJECTS/产品分析/Royal Match/活动/Lava Quest/逻辑与配置-38911|持续主文档]] |
 | Ancient Adventure | [[02-PROJECTS/产品分析/Royal Match/活动定位-Lava Quest与Ancient Adventure-38911#三、Ancient Adventure|持续主章节]]：10-27 配置与位域实读、连胜检查点、防重复领奖、教程种子和条件概率 |

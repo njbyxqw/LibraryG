@@ -1,0 +1,278 @@
+{
+  "theme": "圣诞邮局",
+  "style": "温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出",
+  "target": "/Users/dean/TileScape-worktrees/feat-merge/Assets/Game/MergeTwo/Res/Joy",
+  "target_slot_count": 45,
+  "scope": "subset",
+  "slots": [
+    {
+      "id": "joy_cover",
+      "width": 152,
+      "height": 150,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        150
+      ],
+      "group": "覆盖物",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "封闭的松绿方包裹，红绳十字绑扎，盖面宽大遮住下方棋子，四面贴近格边",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为覆盖物，画面主体：封闭的松绿方包裹，红绳十字绑扎，盖面宽大遮住下方棋子，四面贴近格边。匹配横纵比 152:150。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "Original Christmas postal workshop merge-game sprite. a CLOSED square parcel filling almost all of a square tile, a broad cuboid wrapped in pine-green kraft paper with rounded corners, a wide vermilion string crossing the lid and chunky warm cream paper folds. Viewed slightly from above, front face visible at bottom; strong silhouette, closed lid masks the hidden item from view. Sprite aspect about 1:1. High-quality miniature lacquered toy look, carved stylized forms, softly bevelled edges, warm upper-left light, near-orthographic 3/4 front view. Readable at tiny thumbnail size. Isolated PNG on a truly transparent background. Keep entire silhouette, center tightly, minimal transparent margin. No text, labels, letters, logo, ground plane, cast shadow or scenery.",
+      "file": "sprites/joy_cover.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        19,
+        0,
+        1222,
+        1254
+      ],
+      "visible_bounds": [
+        4,
+        0,
+        148,
+        150
+      ],
+      "warnings": [],
+      "sha256": "b31314e722469532585fe111b28cda4ed25321edf3147a1c584de42bd497a0e1"
+    },
+    {
+      "id": "joy_half",
+      "width": 152,
+      "height": 67,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "group": "覆盖物",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "同一松绿包裹撕开后的低矮前挡板，仅保留底部纸边和半截红绳，横向连贯，上沿不规则",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为覆盖物，画面主体：同一松绿包裹撕开后的低矮前挡板，仅保留底部纸边和半截红绳，横向连贯，上沿不规则。匹配横纵比 152:67。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "Original Christmas postal workshop merge-game sprite. ONLY a short wide front lip of an already opened forest-green kraft parcel, with a small torn vermilion twine segment. This low mask sits in front of a hidden item. Silhouette spans wide horizontally, width about 2.27 times height, flat bottom, gently ragged top edge. Front wall only, no lid, no back wall, no contents or isolated objects. Fill wide horizontal frame tightly. High-quality miniature lacquered toy look, carved stylized forms, softly bevelled edges, warm upper-left light, near-orthographic 3/4 front view. Readable at tiny thumbnail size. Isolated PNG on a truly transparent background. Keep entire silhouette, center tightly, minimal transparent margin. No text, labels, letters, logo, ground plane, cast shadow or scenery.",
+      "file": "sprites/joy_half.png",
+      "source_size": [
+        1890,
+        832
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        0,
+        39,
+        1890,
+        832
+      ],
+      "visible_bounds": [
+        0,
+        7,
+        152,
+        64
+      ],
+      "warnings": [],
+      "sha256": "e66ac201e9220259b62fc3f656bf2a8b380c66ad56a3bea785727b5c1ae677ab"
+    },
+    {
+      "id": "joy_header",
+      "width": 985,
+      "height": 628,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        0,
+        1,
+        985,
+        628
+      ],
+      "group": "界面与场景",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "积雪邮局窗景顶层，灯光落在边缘，中央及右上留空给独立标题、时间和按钮",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为界面与场景，画面主体：积雪邮局窗景顶层，灯光落在边缘，中央及右上留空给独立标题、时间和按钮。匹配横纵比 985:628。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "Revise this original Christmas postal workshop header to fit a live countdown exactly over its top center. Remove the large envelope, the red wax seal, the bow, and foliage from the ENTIRE CENTRAL HALF of the upper edge. Fill that whole zone with smooth uninterrupted dark pine-green material, including a fairly straight dark green top edge; a small light-colored countdown will appear there. Keep the little postal chalet on the far left, the subdued wood frame, rounded outer corners and tiny holly on the far right. Carry all bright accents into the far corners. Straight-on landscape transparent cutout, keep the same outer aspect ratio and unclipped silhouette. Absolutely no central decoration, lettering, badge, motif or UI.",
+      "original_prompt": "Original UI header backdrop layer for a Christmas postal workshop merge event. A single wide ornamental illustrated window surround, broad landscape (width to height 985:628), with gracefully rounded outer top corners and an opaque painted dusky pine-green interior. Small snow-capped post-office roof silhouettes and a warm glowing window toward the outer left edge, fine wooden molding around the outside, restrained holly at the far right. Large low-contrast open painted region across center and upper right beneath the independent title, progress and controls. Tactile hand-painted lacquered wood and folded paper, festive vermilion, pine green and warm ivory. Straight-on symmetrical shallow stage scenery, not a perspective view into a room. The decorative header as one self-contained sprite on truly transparent background outside its silhouette, intact outline with tight framing. No text, labels, buttons, coins, gifts, characters or game screen.",
+      "revision_reason": "主窗投放与Play的拼图显示，初版顶端信封和倒计时重叠，第二版清空中央装饰。",
+      "file": "sprites/joy_header.png",
+      "source_size": [
+        1572,
+        1001
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        0,
+        18,
+        1572,
+        973
+      ],
+      "visible_bounds": [
+        0,
+        15,
+        985,
+        613
+      ],
+      "warnings": [],
+      "sha256": "329501b0757b73fc5b54acb757230a76c44fde9050c356282c145eb6d98241ba"
+    },
+    {
+      "id": "joy_main_1",
+      "width": 229,
+      "height": 220,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        2,
+        2,
+        229,
+        219
+      ],
+      "group": "主链",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "圆形红色火漆印，中央压出一枝小松针，单一大轮廓",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为主链，画面主体：圆形红色火漆印，中央压出一枝小松针，单一大轮廓。匹配横纵比 229:220。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "Original Christmas postal workshop merge-game sprite. a SINGLE fat scarlet wax seal stamped with a simple carved evergreen sprig. Central round coin-like organic silhouette, one thick red object with one tactile stamped pine mark. Close crop. This is the level-one merge item. High-quality miniature lacquered toy look, carved stylized forms, softly bevelled edges, warm upper-left light, near-orthographic 3/4 front view. Readable at tiny thumbnail size. Isolated PNG on a truly transparent background. Keep entire silhouette, center tightly, minimal transparent margin. No text, labels, letters, logo, ground plane, cast shadow or scenery.",
+      "file": "sprites/joy_main_1.png",
+      "source_size": [
+        1254,
+        1254
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        17,
+        6,
+        1223,
+        1254
+      ],
+      "visible_bounds": [
+        10,
+        2,
+        220,
+        219
+      ],
+      "warnings": [],
+      "sha256": "257fca789351238e23e73df4dba968ba844ef8ce2dc5b90ad5816be000a9c99d"
+    },
+    {
+      "id": "joy_main_2",
+      "width": 286,
+      "height": 278,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        1,
+        2,
+        284,
+        276
+      ],
+      "group": "主链",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "象牙色对折信纸，正中用同款红色火漆封口，三角折页清晰",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为主链，画面主体：象牙色对折信纸，正中用同款红色火漆封口，三角折页清晰。匹配横纵比 286:278。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "New original Christmas postal workshop game inventory sprite. One closed fat ivory envelope viewed nearly front-on, a big green triangular flap, centered round vermilion evergreen wax seal. Single compact silhouette. Use the provided original seal only as a design reference to keep the wax-seal motif and material rendering consistent. Miniature tactile lacquered toy and thick paper style. Orthographic, softly bevelled edges, warm top-left light. Center in a near-square canvas with breathing room. Isolated single asset on real transparent background, no lettering, UI, table, backdrop or cast shadow.",
+      "reference_slot": "joy_main_1",
+      "file": "sprites/joy_main_2.png",
+      "source_size": [
+        1278,
+        1230
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        0,
+        0,
+        1256,
+        1206
+      ],
+      "visible_bounds": [
+        18,
+        3,
+        271,
+        271
+      ],
+      "warnings": [],
+      "sha256": "16009bdfa875fe6ac7150b1e0fd1dd51a23ec7634dc9094370192cda0eb1eeed"
+    },
+    {
+      "id": "joy_main_3",
+      "width": 312,
+      "height": 291,
+      "alpha": true,
+      "opaque": false,
+      "visible_bbox": [
+        2,
+        2,
+        311,
+        291
+      ],
+      "group": "主链",
+      "importer": {
+        "spriteMode": "1",
+        "alignment": "0",
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 0, y: 0, z: 0, w: 0}"
+      },
+      "subject": "三封同色信件错落成扇，由绿绳束起，顶封保留火漆",
+      "prompt": "圣诞邮局；温润的漆木玩具与厚纸，松绿、火漆红、暖象牙色。左上柔光，正面略俯视，大色面和圆角边缘。棋盘装饰使用低对比度，主物件的剪影突出。用途为主链，画面主体：三封同色信件错落成扇，由绿绳束起，顶封保留火漆。匹配横纵比 312:291。真实透明背景，主体完整，裁掉多余空白。以游戏缩略图大小辨识。文字和数字由界面单独排版。输出单张原创 PNG。",
+      "generation_prompt": "New original Christmas postal workshop game inventory sprite. A clearly stepped fan of three separate closed ivory letters, staggered fairly broadly so all three silhouettes are distinct. The top letter has a green flap carrying the evergreen vermilion wax seal. One forest-green string binds the stack. Bold three-point silhouette, simple large shapes. Use the provided original seal only as a design reference to keep the wax-seal motif and material rendering consistent. Miniature tactile lacquered toy and thick paper style. Orthographic, softly bevelled edges, warm top-left light. Center in a near-square canvas with breathing room. Isolated single asset on real transparent background, no lettering, UI, table, backdrop or cast shadow.",
+      "reference_slot": "joy_main_1",
+      "file": "sprites/joy_main_3.png",
+      "source_size": [
+        1309,
+        1201
+      ],
+      "fit": "visible-bounds",
+      "source_visible_bounds": [
+        0,
+        0,
+        1253,
+        1201
+      ],
+      "visible_bounds": [
+        18,
+        6,
+        303,
+        281
+      ],
+      "warnings": [],
+      "sha256": "44c0e2faab39e481298ed30f1e477517ad49be613ed3cd63cba463bb9fac870c"
+    }
+  ],
+  "generation_tool": "Codex built-in ImageGen"
+}

@@ -6,37 +6,8 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [
-    {
-      "query": "path:02-PROJECTS/TileScape  ",
-      "color": {
-        "a": 1,
-        "rgb": 5431497
-      }
-    },
-    {
-      "query": "path:02-PROJECTS/TileMatch  ",
-      "color": {
-        "a": 1,
-        "rgb": 13726196
-      }
-    },
-    {
-      "query": "path:02-PROJECTS/Agent  ",
-      "color": {
-        "a": 1,
-        "rgb": 3825650
-      }
-    },
-    {
-      "query": "path:03-KNOWLEDGE  ",
-      "color": {
-        "a": 1,
-        "rgb": 12723968
-      }
-    }
-  ],
-  "collapse-display": false,
+  "colorGroups": [],
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
@@ -46,6 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.39152393914945177,
+  "scale": 0.2670968378476748,
   "close": true
 }

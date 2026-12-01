@@ -1,0 +1,86 @@
+[
+  {
+    "id": "stocking_01",
+    "level": 1,
+    "name": "素红小袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE very simple short red felt Christmas stocking slightly leaning right, plainly sewn narrow opening (no white cuff), round toe curving left, tiny warm-cream heel patch. A single continuous boot-shaped piece of felt, no other item or greenery.",
+    "file": "sprites/stocking_01.png"
+  },
+  {
+    "id": "stocking_02",
+    "level": 2,
+    "name": "奶油翻边袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE upright and plump traditional crimson Christmas stocking, very wide plush rolled cream cuff and one loop, stubby left-pointing toe. Big contiguous blocks of color. Plain red body, distinctive cuff.",
+    "file": "sprites/stocking_02.png"
+  },
+  {
+    "id": "stocking_03",
+    "level": 3,
+    "name": "绿尖精灵袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE strongly hooked elf Christmas stocking, emerald green upturned pointy toe and triangular green folded cuff on ruby-red striped body, long curving lower contour; plump textile. No bells or jangling ornaments.",
+    "file": "sprites/stocking_03.png"
+  },
+  {
+    "id": "stocking_04",
+    "level": 4,
+    "name": "雪花针织袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE bulky rounded wine-red Christmas stocking, thick cable-knit outline with exactly one big ivory snowflake applique and fluffy cream cuff, rounded toe pointing left. Emphasize broad snowflake shape and plush thickness.",
+    "file": "sprites/stocking_04.png"
+  },
+  {
+    "id": "stocking_05",
+    "level": 5,
+    "name": "姜饼口袋袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE wide red holiday stocking with a large green external pocket, one unmistakable mini gingerbread person emerging halfway from that pocket and shaping the silhouette, two mitten arms. Keep sock foremost.",
+    "file": "sprites/stocking_05.png"
+  },
+  {
+    "id": "stocking_06",
+    "level": 6,
+    "name": "糖杖填充袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE stuffed emerald-and-red Christmas stocking with exactly three fat peppermint candy canes emerging at different angles, two shepherd hooks framing the top, distinctive fanned top. The red textile stocking dominates its lower half.",
+    "file": "sprites/stocking_06.png"
+  },
+  {
+    "id": "stocking_07",
+    "level": 7,
+    "name": "玩偶礼袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. ONE premium broad crimson stocking with green-edged cream cuff, stuffed with one tan toy teddy bear whose head and two round ears rise clearly above the cuff, plus one small folded ivory parcel. Strong bear-ear and stocking toe silhouette.",
+    "file": "sprites/stocking_07.png"
+  },
+  {
+    "id": "stocking_08",
+    "level": 8,
+    "name": "成对交叉礼袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. TWO full-size differently colored Christmas stockings, one red one emerald, crossed as a V and joined by a broad cream fabric ribbon at their cuffs. Both individual boot toes clearly visible facing opposite directions. A single linked inventory item.",
+    "file": "sprites/stocking_08.png"
+  },
+  {
+    "id": "stocking_09",
+    "level": 9,
+    "name": "三袜挂枝",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. One short arched evergreen bough carrying exactly THREE plump small stockings, red–cream–green, all hanging downward at staggered heights, each sock readable. Compact roughly square shape of bough and three stockings together.",
+    "file": "sprites/stocking_09.png"
+  },
+  {
+    "id": "stocking_10",
+    "level": 10,
+    "name": "四袜横架",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. One festive small A-frame freestanding wooden stocking rack in deep green and honey wood. Four red or cream Christmas stockings hung along its sturdy upper bar, two legs and triangular end supports. Compact, tightly arranged inventory item.",
+    "file": "sprites/stocking_10.png"
+  },
+  {
+    "id": "stocking_11",
+    "level": 11,
+    "name": "壁炉圣诞袜",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. One compact toy Christmas fireplace with softly rounded red brick arch, evergreen mantel, two oversized red and cream stockings draped from the mantel. Tiny cozy flame recessed below. Strong mantel, arch and sock toes, self-contained without room scene.",
+    "file": "sprites/stocking_11.png"
+  },
+  {
+    "id": "stocking_12",
+    "level": 12,
+    "name": "圣诞袜礼品壁炉",
+    "prompt": "One original polished Christmas merge-game inventory sprite for a 1×1 board cell. A charming handcrafted miniature in a unified premium casual puzzle-game style: clean sculpted 3D volumes, bold chunky silhouette, softly bevelled edges, warm light from upper left, gentle occlusion only where forms meet, shallow three-quarter view close to front and a little above. Festive cardinal red, creamy ivory, evergreen and warm golden accents. Material-appropriate highlights with restrained detail and rich color blocks readable at 64 px. Tight centered framing with a little breathing room around the ENTIRE intact silhouette. Isolated on genuine transparent alpha, no floor, background, cast shadow outside the object, snow vignette, badge, letters, numerals, UI border, caption or second variation. One magnificent tall Christmas stocking hearth centerpiece shaped like a small decorated mantel tower: scalloped cream mantel, tall emerald peak with a star, broad central crimson stocking and two smaller matching ones, chunky toy gifts snug at its feet. Crown silhouette and richly layered stockings on a single integrated object, compact and readable.",
+    "file": "sprites/stocking_12.png"
+  }
+]

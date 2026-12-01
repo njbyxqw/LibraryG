@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "date": "2026-11-05",
+  "date": "2026-11-30",
   "role": "LG canonical executable skill library; device discovery entries link here",
   "skills": [
     {
@@ -263,6 +263,34 @@
         "scripts/lanhu_unity.py": "b74095ac482105bd4e312b64a1d6cc94eeb4721f528e1bcbd49d76e83f80e8f6",
         "scripts/nested.py": "3fc0a9a747b08e8b058ba782403d7a82961d5991b70714547abfa24b0ca6ead1",
         "scripts/test_lanhu_unity.py": "ab748852ef83db1f20fe163d1e35fb698a8a02351477f4d8d2e5556b591a10a1"
+      }
+    },
+    {
+      "name": "merge-theme-art",
+      "repository": null,
+      "source_path": "merge-theme-art",
+      "source_ref": null,
+      "source_note": "Original local workflow, Joy 2.7.3 reference inventory and TileScape feat-merge@ced8af586 target geometry. Reference artwork is not distributed in this skill.",
+      "dependencies": [],
+      "environment": [
+        "Python 3.10+ and Pillow 9.1+",
+        "An image generator for new art",
+        "Optional Unity text prefab and sprite metadata for panel preview"
+      ],
+      "files_sha256": {
+        ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+        "SKILL.md": "ae709a85bdfd8ce98f627567ead14f86ba0b4992ab0fbe93177fdb36e46cba80",
+        "agents/openai.yaml": "37f40b476219032be3bd4f7a74edfbf7f50dae03324291bb45d8491052fbe067",
+        "references/art-direction.md": "2ef5d6bcc9e3fc892e06fdaf5996e46f5f3477b0d44afedc598f3c492e64ff41",
+        "references/christmas-post.json": "cd30bc065b8b86e374dd6cf8a90cf4c6cd3b9983051e3ecbcf71891b8878861f",
+        "references/target.md": "7cc5dde543846ec2838d2cea0e4b75011bd72202cc62292dd1f1a96fcd43b78c",
+        "references/ts-prototype-slots.json": "fb7ee5dc44fda377f2dcfb859000fbe6c5abbf178c02ee7ed86bea5cc9523c8e",
+        "references/二合主题基础清单.xlsx": "7bd771343c4fb2910113e27f00765c4523f4791cd6a42cc5a5820612444f5d16",
+        "scripts/pack.py": "521f5f575304954956c03125159311d0b61afcaf79d68b9ae4562cf529bbbdef",
+        "scripts/plan.py": "48991de62b6316842270ec662315b7a3f762d25aee34b30c6403b3071ce0fb68",
+        "scripts/preview_board.py": "c0b8f77c8c97f24bd092c7abf1c023fc61a5d1d4e7586d0fe824c8904228ca55",
+        "scripts/preview_ui.py": "05a013afc5eec42dcdbd35ff4a470b9459e704354b95a31fdce2417b47dd2ed3",
+        "scripts/reference.py": "523f0ba07fab7c5bdd65faa00605b5a6e0a3169e81e4624ac3dafcf027be8296"
       }
     }
   ],

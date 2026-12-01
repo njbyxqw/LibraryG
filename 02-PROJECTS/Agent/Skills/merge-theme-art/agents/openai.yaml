@@ -1,0 +1,4 @@
+interface:
+  display_name: "二合活动资源规范"
+  short_description: "梳理二合活动资源清单，核对尺寸、留白和画法，按需设计主题或出图"
+  default_prompt: "用 $merge-theme-art 梳理二合活动的基础清单与规格，标明严格要求，未定主题内容留空。"

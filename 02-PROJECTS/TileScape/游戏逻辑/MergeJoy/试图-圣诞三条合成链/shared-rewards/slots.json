@@ -1,0 +1,199 @@
+[
+  {
+    "id": "joy_coin_1",
+    "level": 1,
+    "name": "金色星币",
+    "prompt": "沿用 TS 现有素材。",
+    "file": "sprites/joy_coin_1.png",
+    "source": "TS source PNG",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_2.png"
+    ],
+    "size_px": [
+      256,
+      256
+    ],
+    "sha256": "50a9428675d5c2b611b7d427ab1f5fba8981b2e5488df43c3777ec96da9c7ef7",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "货币奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_coin_2",
+    "level": 2,
+    "name": "双枚星币",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. Two offset golden star-stamped coins arranged like a compact fan leaning together, with the front face seen almost straight on, gently tilted. Precisely replicate the reference star emblem, rounded double ring and saturated gold. Wide asymmetrical double disc silhouette. Clearly show only two coins.",
+    "file": "sprites/joy_coin_2.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_2.png"
+    ],
+    "size_px": [
+      1448,
+      1086
+    ],
+    "sha256": "5e9e4d46028b34ca325449bd25bb44a975d074c4fe2200007fa21419d1777004",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "货币奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_coin_3",
+    "level": 3,
+    "name": "单摞星币",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. A single short vertical stack of chunky gold coins, viewed in three-quarter perspective; an additional coin stands leaning against its lower-right front, showing the raised five-point star on its face. Strong compact stepped cylinder silhouette, just one stack. Copy reference rim and material.",
+    "file": "sprites/joy_coin_3.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_2.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "8a5edcf6d7f9908a766896a1b5ddc1e30417ce44817d4578a69eb13908066084",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "货币奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_coin_4",
+    "level": 4,
+    "name": "多摞星币",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. A LEVEL FOUR REWARD ICON: a full-bodied broad and impressively tall stepped pyramid of three large chunky gold coin stacks (medium stack on left, tall in the rear center and compact shorter stack on right), with a single large five-point star coin leaning in front. Both references show the target currency. Match the thick luminous rounded edges and raised five-point star on the single reference coin. The tiny pile reference teaches stacking, but make your new icon more upright and larger inside its square cell with a graphic stepped triangle silhouette, around 85% of the width and 80% of the height, and broad readable coin disks. Illustrated 3D-toon with simple smooth plastic-gold material and simple lighting gradients, minimal fine lines, no tiny coins. Foreground coin points slightly left. Clean silhouette, center of mass around canvas center.",
+    "file": "sprites/joy_coin_4.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_2.png",
+      "Assets/Module/Shop/UI/Res/Texture/Packer/Shop_Diamondpile1.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "157ea9c49fa7238f023b3346c68199c5fb3a6aad3820871f8b2788ac44d45785",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "货币奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_coin_5",
+    "level": 5,
+    "name": "满袋星币",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. A plump open dark teal cloth coin pouch, its gathered mouth packed with gold five-point-star coins. A few star coins spill at the front lip, brightest focal point. Gold colors match the reference icon. Behind them the deep teal gathered pouch has very simple fabric folds with a small plain ochre drawcord on one side. Wide pear silhouette. No wrapped gift, no bow, no rectangular box.",
+    "file": "sprites/joy_coin_5.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_2.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "e211a1d76ea21d4b557ca94bd4c4602e03bf51e6afecbebf0d562d8ac65848df",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "货币奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_box_1",
+    "level": 1,
+    "name": "星头魔法棒",
+    "prompt": "沿用 TS 现有素材。",
+    "file": "sprites/joy_box_1.png",
+    "source": "TS source PNG",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_15.png"
+    ],
+    "size_px": [
+      256,
+      256
+    ],
+    "sha256": "f2396d00af2639d74bd56dbe11fc73adfc443f0106dcd6b8f831504e4a0e6ce6",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "道具奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_box_2",
+    "level": 2,
+    "name": "护套魔法棒",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. One gold-star-topped purple-handled wand exactly like the reference, nestled in a short fitted lavender leather carrying sleeve; rounded violet handle tips and sleeve remain visible. Gold five-pointed chunky star dominates top left; sleeve wrap adds one prominent clamshell lip so silhouette looks broader than bare wand. Tilt upward to the right as in reference. No additional tools.",
+    "file": "sprites/joy_box_2.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_15.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "3714e778af290a2f45b50ccce1aac4984d783c077519026d97e5b00c03c0f8ee",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "道具奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_box_3",
+    "level": 3,
+    "name": "双件道具包",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. A compact royal purple tool belt pouch front view, open at top, with two recognizable game boosters peeking out: the gold star head of the purple-handled wand and the blue-and-red U-shaped magnet with flat silver ends from the two provided references. One clear soft-sided pouch silhouette, a simple foldover side strap, tools staying large enough to read. No kit box or tray.",
+    "file": "sprites/joy_box_3.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_15.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_13.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "c79714e680f4498a3324a3a47e4ffa6a484c6b5392e6a06dd14131fb35878bcf",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "道具奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_box_4",
+    "level": 4,
+    "name": "分格道具篮",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. An open-topped low, wide rigid lavender tool caddy with a thick arched carrying handle; deep plum inner compartments. A golden star wand, a red-blue horseshoe magnet and a bold four-color pinwheel (blue yellow red green) protrude from the caddy like a curated booster kit, silhouettes individually visible. Clean compact three-quarter angle, the lavender raised handle makes a very readable arch. Short wide trapezoidal base. Do not show a tall lid.",
+    "file": "sprites/joy_box_4.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_15.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_13.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_12.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "c843a840895d64849a5a8a728fc23df2fc1b3aa823190de338c58c5ad42c223a",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "道具奖励链",
+    "style_version": "v1"
+  },
+  {
+    "id": "joy_box_5",
+    "level": 5,
+    "name": "展开道具箱",
+    "prompt": "A SINGLE standalone polished whimsical mobile puzzle game reward sprite on completely transparent RGBA background. This is one gameplay icon viewed at 64px. Reference PNGs are the user-owned target game art, use these as the material, color and contour design anchor. Clean bold simple chunky 3D-toon style: strong local color blocks, top-left key, round bevels, crisp silhouette, naturally tapered shadow edges, compact near-square silhouette, minimal transparent padding (around 8%). Center of mass slightly below center. No letters, numbers, text, labels, framing, border, background, tile, backdrop, floor, glow, cast shadow outside silhouette, floating particles, Christmas objects, holly, festive ribbon, decorative bow. No other props beyond those specified. Return only this one isolated icon, never multiple panels. Premium OPEN stepped two-tier booster toolkit case in deep royal purple enamel, stout golden corner fittings and dark plum lining. Open upright lid behind a broad two-step tray creates a tiered silhouette. Four large familiar boosters are arranged visibly: gold star wand, red-blue magnet, four-colored pinwheel, upright red glove with golden cuff/crown emblem. Keep props chunky, readable, composition simple. The layered workstation case and gold lining feel like the largest reward in the chain. No coins, jewels, nested gifts, ribbon or text.",
+    "file": "sprites/joy_box_5.png",
+    "source": "imagegen",
+    "reference_paths": [
+      "Assets/Module/Item/Res/Item_15.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_13.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_12.png",
+      "Assets/Game/TileV2/Res/Game/Texture/TileUI/Common/Item_14.png"
+    ],
+    "size_px": [
+      1254,
+      1254
+    ],
+    "sha256": "877055694dc2c7ab62f2202846c86fd3c95252c053d60d22060ec30fb3bd9172",
+    "status": "圣诞试图共用 v1，后续换主题沿用",
+    "group": "道具奖励链",
+    "style_version": "v1"
+  }
+]

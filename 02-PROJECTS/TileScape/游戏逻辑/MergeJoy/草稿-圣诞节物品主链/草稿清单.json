@@ -1,0 +1,155 @@
+{
+  "theme": "圣诞节",
+  "scope": "圣诞节物品单主链草稿。现有 UI、覆盖物及共用奖励链沿用。",
+  "logical_canvas": [
+    480,
+    480
+  ],
+  "measurement": "Alpha ≥128 的主体长边及实色面积占逻辑画布的比例。用于静态校样。",
+  "slots": [
+    {
+      "level": 1,
+      "name": "薄荷圆糖",
+      "file": "棋子/01.png",
+      "slot": "joy_main_1",
+      "alpha128_long": 0.4062,
+      "alpha128_area": 0.1277,
+      "与上一级的联系": "糖果起点。",
+      "asset_source": "上版沿用，按本链校准体量",
+      "prompt": "Original polished hand-painted 3D cartoon mobile merge-game inventory sprite, Christmas Eve holiday set. Near-orthographic three-quarter front view from slightly above. Neutral-warm upper-left light, broad clean color planes, rounded bevels, dark contact edges, friendly chunky toy proportions. Economical shape and color language readable in a 64px game cell. One complete isolated object tightly framed with a comfortable transparent margin around the entire contour. Genuine transparent RGBA background, no UI tile, backdrop, base, floor or detached cast shadow. No text, logos or lettering. A single thick rounded unwrapped peppermint candy disc, bright ivory and deep cherry-red pinwheel of six broad alternating sections. Almost round front silhouette, slightly tilted to show one thick, softly beveled edge at lower right. Simple glossy hard candy, no wrapper, no ribbons or other objects.",
+      "sha256": "14d1193f3edb869ce31b3f41649e27b3a1c5a7712036f794606b2a71b7d9135d"
+    },
+    {
+      "level": 2,
+      "name": "拐杖糖",
+      "file": "棋子/02.png",
+      "slot": "joy_main_2",
+      "alpha128_long": 0.6521,
+      "alpha128_area": 0.1248,
+      "与上一级的联系": "沿用薄荷条纹，圆片换成钩形糖。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "One premium original hand-painted 3D-cartoon game sprite for a Christmas merge game. Bold compact shape, warm upper-left studio light, broad color planes, clean dark contact edges and rounded beveled forms. Readable at 64 px; a three-quarter view close to front and slightly above. Isolated single whole object centered, tightly framed but fully visible, TRANSPARENT RGBA pixels outside. No framing, border, external cast shadow, base tile, unrelated elements, text, human figure, animal, or face. One thick striped red-and-ivory Christmas candy cane angled slightly diagonally. Big unmistakably OPEN broad C-shaped hooked top and sturdy straight shaft with rounded ends. Candy cane has only alternating wide diagonal bands of crimson and cream. Open space inside the curved hook makes a distinct J-like silhouette. Satin candy sheen. No bow, leaves, wrapping or secondary objects.",
+      "sha256": "f1ab7432e9b8d442d7cab9bc0e7688d1b62d19610a61a471e8f230aa8b5ecc35"
+    },
+    {
+      "level": 3,
+      "name": "糖果玩具袜",
+      "file": "棋子/03.png",
+      "slot": "joy_main_3",
+      "alpha128_long": 0.6354,
+      "alpha128_area": 0.2257,
+      "与上一级的联系": "糖杖装进礼袜，袜口露出第二件小礼物。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "One premium original hand-painted 3D-cartoon game sprite for a Christmas merge game. Bold compact shape, warm upper-left studio light, broad color planes, clean dark contact edges and rounded beveled forms. Readable at 64 px; a three-quarter view close to front and slightly above. Isolated single whole object centered, tightly framed but fully visible, TRANSPARENT RGBA pixels outside. No framing, border, external cast shadow, base tile, unrelated elements, text, human figure, animal, or face. A single plump deep red velvet Christmas stocking, iconic chunky boot silhouette, wide ivory folded cuff, toe pointing right, hanging loop at back. Poking out of the cuff and seated physically inside this stocking are exactly two treats: a small red-and-cream candy cane with visible open hook and the rounded royal-blue-and-honey-gold wooden body plus short wooden peg of a small striped wooden spinning top toy. Keep contents discrete, leg and toe visible, broad red body dominant. No added ornament.",
+      "sha256": "d102165e928b1ee4e51a666fb11752b201f37bd3a6d37f104d8051a284c5c3fa"
+    },
+    {
+      "level": 4,
+      "name": "彩漆木陀螺",
+      "file": "棋子/04.png",
+      "slot": "joy_main_4",
+      "alpha128_long": 0.6792,
+      "alpha128_area": 0.2331,
+      "与上一级的联系": "袜口的木陀螺成为主角。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "One premium original hand-painted 3D-cartoon game sprite for a Christmas merge game. Bold compact shape, warm upper-left studio light, broad color planes, clean dark contact edges and rounded beveled forms. Readable at 64 px; a three-quarter view close to front and slightly above. Isolated single whole object centered, tightly framed but fully visible, TRANSPARENT RGBA pixels outside. No framing, border, external cast shadow, base tile, unrelated elements, text, human figure, animal, or face. One friendly old-fashioned wooden spinning TOP toy: broad glossy royal blue, honey-wood and warm-gold striped round belly, clearly conical underside coming to one short spinning point, one short honey-colored turned wooden peg upright. Strong solid, low and round-bellied silhouette, tilted by fifteen degrees. Few simple colored horizontal rings wrapping around the conical wooden form. No string, ribbon, platform, text or additional object.",
+      "sha256": "4a4c7dded5c78839def0097537c013ed08d6da7c732b9a0b7f1dcfc3f4ecf353"
+    },
+    {
+      "level": 5,
+      "name": "发条小火车",
+      "file": "棋子/05.png",
+      "slot": "joy_main_5",
+      "alpha128_long": 0.6937,
+      "alpha128_area": 0.3071,
+      "与上一级的联系": "从简单旋转的木玩具到带轮轴与发条的玩具。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "One premium original hand-painted 3D-cartoon game sprite for a Christmas merge game. Bold compact shape, warm upper-left studio light, broad color planes, clean dark contact edges and rounded beveled forms. Readable at 64 px; a three-quarter view close to front and slightly above. Isolated single whole object centered, tightly framed but fully visible, TRANSPARENT RGBA pixels outside. No framing, border, external cast shadow, base tile, unrelated elements, text, human figure, animal, or face. A charming serious-looking little vintage wooden wind-up STEAM LOCOMOTIVE toy. Squat wide cream cylindrical boiler with thick red bands and a large plain round front, rich crimson smokestack and short roof, one deep teal cab, chunky royal-blue wheels, and one prominent broad golden brass winding key sticking out of its side. Three-quarter view facing left shows front and the key on the side. One compact connected engine with no trailer, tracks, ground, smoke, driver, figures or face. Toy design relies on strong primary geometric forms.",
+      "sha256": "eebcfc6460126de33c09219f10da412fcc5126621b137586ff102716d66e426c"
+    },
+    {
+      "level": 6,
+      "name": "玩具礼盒",
+      "file": "棋子/06.png",
+      "slot": "joy_main_6",
+      "alpha128_long": 0.7188,
+      "alpha128_area": 0.3549,
+      "与上一级的联系": "小火车装入可开合的礼盒。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "Production-quality original isolated sprite for a cozy Christmas gift merge mobile game. Hand-painted sculpted 3D cartoon with generous broad local color blocks, smooth bevels, gentle warm upper-left light, crisp material-specific highlights and dark contact seams. Charming tactile toy-like proportions, no microtexture. Near-orthographic three-quarter front view, slightly above looking down. One visually solid coherent item with big silhouette readily identifiable at 64 pixels. Center the ENTIRE intact item with narrow margins on truly transparent RGBA background. No detached ground shadow, ambient backdrop, floor, sticker outline, icon frame, typography, digits or logo. Objects only, no human or animal figures and no face. A visibly OPEN DEEP TEAL SIX-SIDED rigid paper Christmas gift box. Inside the soft ivory lining sits one little cardinal-red wooden toy steam locomotive, substantially visible boiler and wheels sticking out above the low front wall. The lifted scarlet box lid with ONE narrow gold edge trim is propped behind and to one side, visually distinct from the train. A broad angular teal box front makes the main silhouette and the red lid reads as an open lid. Just one toy inside, no ribbon, no greenery and no loose extras.",
+      "sha256": "daf088467dca04938bb261fc20da992f611bf74d199ee4f5d75e92d5f4961777"
+    },
+    {
+      "level": 7,
+      "name": "圣诞礼篮",
+      "file": "棋子/07.png",
+      "slot": "joy_main_7",
+      "alpha128_long": 0.7292,
+      "alpha128_area": 0.3907,
+      "与上一级的联系": "单份礼盒组成便于提走的礼篮。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "Production-quality original isolated sprite for a cozy Christmas gift merge mobile game. Hand-painted sculpted 3D cartoon with generous broad local color blocks, smooth bevels, gentle warm upper-left light, crisp material-specific highlights and dark contact seams. Charming tactile toy-like proportions, no microtexture. Near-orthographic three-quarter front view, slightly above looking down. One visually solid coherent item with big silhouette readily identifiable at 64 pixels. Center the ENTIRE intact item with narrow margins on truly transparent RGBA background. No detached ground shadow, ambient backdrop, floor, sticker outline, icon frame, typography, digits or logo. Objects only, no human or animal figures and no face. A single broad rounded honey-gold woven wicker Christmas gift hamper. A thick SHORT arched wicker handle closely hugs the tops of two substantial closed parcels: a deep teal square rigid-paper gift box with crimson band and a cranberry-red wrapped present with an ivory band. A single tastefully placed pine sprig on one side. Compact silhouette with warm woven bands visible at thumbnail size, one connected unit, generous basket body. Knitted or fabric wrapping is not needed. No toy engine and no loose objects beside the basket.",
+      "sha256": "62a3ef8b93394f02fb5758543be94c91bd6fc42912b27053c8126ed32a2d2fbd"
+    },
+    {
+      "level": 8,
+      "name": "双轮送礼车",
+      "file": "棋子/08.png",
+      "slot": "joy_main_8",
+      "alpha128_long": 0.8292,
+      "alpha128_area": 0.3804,
+      "与上一级的联系": "礼篮装上双轮手推车，开始运送。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "Revise this ORIGINAL Christmas delivery handcart inventory object so it clearly reads as the upgrade after a packed gift hamper on a square tile. Keep its oak/cranberry wooden sides, forest green spoked wheels, the same polished hand-painted 3D toy finish and warm top-left light. Make its silhouette tall and compact instead of low and horizontal: the solid silhouette is nearly square, height at least 85% of width. Shorten handles dramatically, just short pegs. Stack a large upright square cream parcel and a smaller dark green parcel, with a strip of red ribbon, above the cart sides, alongside a small wicker hamper. Cargo visibly high, wide wheels and deeper body, front three-quarter angle. Read as one full cart, with strong readable mass and no decorative clutter. True transparent background, keep entire shape, no floor, backdrop, people or animals.",
+      "sha256": "e91f9260b210a00b5ee989ce53292ec251c397ec935fef29c3c22215cf4a37fe"
+    },
+    {
+      "level": 9,
+      "name": "满载礼橇",
+      "file": "棋子/09.png",
+      "slot": "joy_main_9",
+      "alpha128_long": 0.8583,
+      "alpha128_area": 0.4319,
+      "与上一级的联系": "从手推近送到满载礼物的圣诞雪橇。",
+      "asset_source": "上版沿用，按本链校准体量",
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a cozy Christmas Eve mobile puzzle event. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A generous, chunky, broad-sided cranberry red and polished wood Christmas delivery sleigh on two curved honey-gold runners. Its main mass is a single bulging evergreen cloth sack and just two large simple wrapped parcels peeking out. Fill the cargo space in solid blocks of color; keep it compact, one connected silhouette. Three-quarter side view, clearly an entire loaded sleigh. No human, animals, traces, loose trailing string or backdrop.",
+      "sha256": "adef69147e9acafa43a6c730f4aeef788e6b51729a54cea7abf41ca11969f20a"
+    },
+    {
+      "level": 10,
+      "name": "礼物圣诞树",
+      "file": "棋子/10.png",
+      "slot": "joy_main_10",
+      "alpha128_long": 0.9458,
+      "alpha128_area": 0.4073,
+      "与上一级的联系": "礼物送达，摆到装饰好的圣诞树下。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "Original polished stylized hand-painted three-dimensional cartoon collectible for a Christmas mobile merge puzzle board. Slight three-quarter near-front view with a little top plane visible. Rich restrained evergreen green, holly red, warm ivory and honey-gold. Neutral warm light from upper left; clear rounded bevels, bold readable color masses, clean edges and subtle contact darkening. Whole intact object, optically balanced, clear foreground silhouette at 64 px. Real transparent RGBA all around the isolated object, no external floor, no floating shadow, no text. NO people, faces, character figures, living animals or animal-shaped toys. A single broad FULL Christmas tree as the bold object, distinct conical masses of pine covered in a modest number of big scarlet and gold baubles and a gold star; clustered firmly at its base are THREE large delivered presents, including an emerald box with broad red band, a warm cream package and a small wicker hamper. The parcels firmly anchor a broad shape with the tree. Warm cheerful daytime colors, very few tiny details, outline approximately 0.9 times as wide as tall. Do not add a sleigh, house or other scenery.",
+      "sha256": "2688232658a79642c8676a042f1121d8bd691edf08ce85629d0431257fab16c1"
+    },
+    {
+      "level": 11,
+      "name": "圣诞礼品橱窗",
+      "file": "棋子/11.png",
+      "slot": "joy_main_11",
+      "alpha128_long": 0.8729,
+      "alpha128_area": 0.574,
+      "与上一级的联系": "玩具和树共同组成完整的礼品橱窗。",
+      "asset_source": "本轮 ImageGen 绘制",
+      "prompt": "Original polished stylized hand-painted three-dimensional cartoon collectible for a Christmas mobile merge puzzle board. Slight three-quarter near-front view with a little top plane visible. Rich restrained evergreen green, holly red, warm ivory and honey-gold. Neutral warm light from upper left; clear rounded bevels, bold readable color masses, clean edges and subtle contact darkening. Whole intact object, optically balanced, clear foreground silhouette at 64 px. Real transparent RGBA all around the isolated object, no external floor, no floating shadow, no text. NO people, faces, character figures, living animals or animal-shaped toys. A complete polished freestanding Christmas toyshop DISPLAY WINDOW as one richly filled widget. Broad, slightly arched dark teal wooden display-case frame with thick rounded crimson sill; its warm ivory-lit display contains one large, beautifully readable red wooden toy locomotive with large teal wheels on the foreground shelf and a small decorated green Christmas tree behind it to the side, one cream parcel at its foot. The grand near-front window facade itself dominates, rich dark teal sides and curved top, warm cream display niche. The panes should be clear and do not cover the toy with strong reflections. It should read immediately as a rectangular gift shop display window, not a whole shop, house, stall, chimney, stage or snow globe. One or two large internal focal forms instead of many small things. Nothing outside the window frame.",
+      "sha256": "124d1a053ceb6f60541b85e8aec111313c3a12cdfd17ef6c7f9830ca43d0baf4"
+    },
+    {
+      "level": 12,
+      "name": "圣诞市集",
+      "file": "棋子/12.png",
+      "slot": "joy_main_12",
+      "alpha128_long": 0.9208,
+      "alpha128_area": 0.6142,
+      "与上一级的联系": "从一扇橱窗扩展到整处节日市集。",
+      "asset_source": "上版沿用，按本链校准体量",
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a vibrant Christmas holiday mobile puzzle event in daylight. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A complete cheerful CHRISTMAS DAY outdoor village holiday-market square as a compact original toy diorama for a max-level collectible. Open-air DAYTIME public celebration. Three distinct close-knit masses: a generous jaunty timber Christmas market chalet with a striking red-and-ivory striped awning and gifts on the counter, a full emerald Christmas tree behind the other side with gold star and bold colored ornaments, and a few large colorful packages at the foot of the tree. A small broad snowy cobblestone plaza physically unites the scene. Facades and plaza fully occupy a roughly square, broad silhouette in shallow 3/4 view. Bright joyful day colors. A clear, finished public Christmas scene, legible even at tiny resolution; no tiny busy crowd, NO fireplace, NO armchairs, NO moon or night, no standalone home interior, no text.",
+      "sha256": "bfabccac08146d8d17eaf0ec82bf043fe6711b152a97b5377f7abd0dcbeabff4"
+    }
+  ]
+}

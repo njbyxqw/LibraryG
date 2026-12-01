@@ -1,0 +1,132 @@
+{
+  "theme": "圣诞节",
+  "scope": "单条主链草稿，已有圣诞界面、遮盖与固定 TS 奖励链沿用。",
+  "logical_canvas": [
+    480,
+    480
+  ],
+  "measurement": "Alpha ≥128 的主体长边及实色面积占逻辑画布的比例。用于静态校样。",
+  "slots": [
+    {
+      "level": 1,
+      "name": "薄荷糖",
+      "file": "棋子/01.png",
+      "slot": "joy_main_1",
+      "alpha128_long": 0.4646,
+      "alpha128_area": 0.1663,
+      "prompt": "Original polished hand-painted 3D cartoon mobile merge-game inventory sprite, Christmas Eve holiday set. Near-orthographic three-quarter front view from slightly above. Neutral-warm upper-left light, broad clean color planes, rounded bevels, dark contact edges, friendly chunky toy proportions. Economical shape and color language readable in a 64px game cell. One complete isolated object tightly framed with a comfortable transparent margin around the entire contour. Genuine transparent RGBA background, no UI tile, backdrop, base, floor or detached cast shadow. No text, logos or lettering. A single thick rounded unwrapped peppermint candy disc, bright ivory and deep cherry-red pinwheel of six broad alternating sections. Almost round front silhouette, slightly tilted to show one thick, softly beveled edge at lower right. Simple glossy hard candy, no wrapper, no ribbons or other objects.",
+      "sha256": "afb9c642a963ec7a4d37115da194c65b68e6f6be592181fdba9f609c3eb710b4"
+    },
+    {
+      "level": 2,
+      "name": "姜饼人",
+      "file": "棋子/02.png",
+      "slot": "joy_main_2",
+      "alpha128_long": 0.55,
+      "alpha128_area": 0.1718,
+      "prompt": "Original polished hand-painted 3D cartoon mobile merge-game inventory sprite, Christmas Eve holiday set. Near-orthographic three-quarter front view from slightly above. Neutral-warm upper-left light, broad clean color planes, rounded bevels, dark contact edges, friendly chunky toy proportions. Economical shape and color language readable in a 64px game cell. One complete isolated object tightly framed with a comfortable transparent margin around the entire contour. Genuine transparent RGBA background, no UI tile, backdrop, base, floor or detached cast shadow. No text, logos or lettering. One plump golden-brown gingerbread person cookie. Clearly recognizable five-lobed shape, short spread arms and two broad legs. Simple ivory icing smile and cuffs, two small icing buttons; gently toasted thick cookie edge. No props, loose crumbs or holiday accessories.",
+      "sha256": "a0302bfb8cb386cc821a6cde6e7a5244c5038f98d408bf97318147269d72929b"
+    },
+    {
+      "level": 3,
+      "name": "圣诞铜铃",
+      "file": "棋子/03.png",
+      "slot": "joy_main_3",
+      "alpha128_long": 0.6229,
+      "alpha128_area": 0.2042,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a vibrant Christmas holiday mobile puzzle event in daylight. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. One gently flared Christmas bell cast in warm honey-gold brass, suspended from a short evergreen fabric tie with loose ends folded close to the bell. One clapper and a broad clear bell lip, slight leftward tilt, simple classic silhouette, no loop of multiple bells, no ribbon wreath. This is an understated early-level Christmas ornament.",
+      "sha256": "b9550cdf2529eeff77f09f0dcb11e08926fe32fd43b06d94d23173310ed3cfb7"
+    },
+    {
+      "level": 4,
+      "name": "圣诞袜",
+      "file": "棋子/04.png",
+      "slot": "joy_main_4",
+      "alpha128_long": 0.6833,
+      "alpha128_area": 0.2263,
+      "prompt": "Original polished hand-painted 3D cartoon mobile merge-game inventory sprite, Christmas Eve holiday set. Near-orthographic three-quarter front view from slightly above. Neutral-warm upper-left light, broad clean color planes, rounded bevels, dark contact edges, friendly chunky toy proportions. Economical shape and color language readable in a 64px game cell. One complete isolated object tightly framed with a comfortable transparent margin around the entire contour. Genuine transparent RGBA background, no UI tile, backdrop, base, floor or detached cast shadow. No text, logos or lettering. A single classic deep-red Christmas stocking, facing right. Thick ivory turned-down wool cuff, plump rounded toe and heel shape. Gentle folds in soft scarlet felt, very sparse knit detail with no allover pattern, tiny red hanger loop. Empty, no gifts, no appliques, no ornaments, no other objects. Big bold L-shaped silhouette.",
+      "sha256": "2699c25025c6dd8c6745b13b87b95b8439717d9cd51e78e9c9f4194304d800ff"
+    },
+    {
+      "level": 5,
+      "name": "铃饰花环",
+      "file": "棋子/05.png",
+      "slot": "joy_main_5",
+      "alpha128_long": 0.6979,
+      "alpha128_area": 0.3042,
+      "prompt": "Original polished hand-painted 3D cartoon mobile merge-game inventory sprite, Christmas Eve holiday set. Near-orthographic three-quarter front view from slightly above. Neutral-warm upper-left light, broad clean color planes, rounded bevels, dark contact edges, friendly chunky toy proportions. Economical shape and color language readable in a 64px game cell. One complete isolated object tightly framed with a comfortable transparent margin around the entire contour. Genuine transparent RGBA background, no UI tile, backdrop, base, floor or detached cast shadow. No text, logos or lettering. A thick and nearly circular, dense evergreen Christmas wreath with a modest clear hole in the middle. Thick simplified fir frond clusters arranged in a compact layered ring. Three small clusters of bright-red holly berries; exactly one little matte gold bell tied at six o’clock. No bow, ribbon tails, lights, candy, gifts or other objects. Clean, continuous substantial silhouette.",
+      "sha256": "213a0c00e34e59260aa27db60532f25d421455e1e68fa6f227d6d3c83ebcaffb"
+    },
+    {
+      "level": 6,
+      "name": "胡桃夹子",
+      "file": "棋子/06.png",
+      "slot": "joy_main_6",
+      "alpha128_long": 0.8063,
+      "alpha128_area": 0.2804,
+      "prompt": "Original polished hand-painted 3D cartoon merge-game inventory sprite for a Christmas holiday set. One instantly recognizable collectible wooden nutcracker soldier, full body from the tall navy-blue shako with gold trim to broad chunky navy boots. Plump compact classic nutcracker proportions: broad square head with creamy-white moustache, red military jacket with restrained gold buttons, short sturdy legs. Make the whole figure broad and weighty inside a nearly square composition; keep character upright with a slightly proud stance. No weapon, stick, presents, separate base, stage or extra objects. Near orthographic three-quarter front view slightly above; friendly cheerful face, clean toy-like wooden carving, broad rounded bevels and sparse paint marks. Warm neutral studio light from upper left, broad simple color planes, readable at 64px. Fully contained, genuine transparent background with clear margin, no detached shadows, text or letters.",
+      "sha256": "7033325b7f97aa4504d46756c978975a4cb4f5edd1b4ecd7d639ac13a223e991"
+    },
+    {
+      "level": 7,
+      "name": "玩具木马",
+      "file": "棋子/07.png",
+      "slot": "joy_main_7",
+      "alpha128_long": 0.7812,
+      "alpha128_area": 0.3526,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a cozy Christmas Eve mobile puzzle event. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A handsome wooden rocking horse toy, one cohesive broad silhouette, warm honey-brown walnut body, cream mane, red saddle and solid teal-green curved rocker at its feet. Shallow three-quarter side view showing its face, curved rockers and silhouette. Short chunky legs so the body fills the square. No rider, bells, ribbons, pedestal or other toys.",
+      "sha256": "df29715417ca98bf769eba8fbe042581c674d38bd544bdc0678c6527cf30a2c6"
+    },
+    {
+      "level": 8,
+      "name": "红鼻驯鹿",
+      "file": "棋子/08.png",
+      "slot": "joy_main_8",
+      "alpha128_long": 0.8083,
+      "alpha128_area": 0.3244,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a vibrant Christmas holiday mobile puzzle event in daylight. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A cheerful full-body red-nosed Christmas reindeer poised to pull a sleigh. Compact sturdy chestnut body and large broad muzzle, short stout legs, cream chest, two simple short branching antlers, red nose, one muted evergreen harness strap. Balanced 3/4 pose facing to the left. Keep antlers close to head and legs close to body, readable plump animal mass at tiny sizes. Isolated living reindeer, no sleigh, no presents, no Santa.",
+      "sha256": "1dfba5cb18b16f7b0dd17f1615e7a481d5b68b84e88c6c504b2616dfc7a78699"
+    },
+    {
+      "level": 9,
+      "name": "满载礼橇",
+      "file": "棋子/09.png",
+      "slot": "joy_main_9",
+      "alpha128_long": 0.8583,
+      "alpha128_area": 0.4319,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a cozy Christmas Eve mobile puzzle event. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A generous, chunky, broad-sided cranberry red and polished wood Christmas delivery sleigh on two curved honey-gold runners. Its main mass is a single bulging evergreen cloth sack and just two large simple wrapped parcels peeking out. Fill the cargo space in solid blocks of color; keep it compact, one connected silhouette. Three-quarter side view, clearly an entire loaded sleigh. No human, animals, traces, loose trailing string or backdrop.",
+      "sha256": "adef69147e9acafa43a6c730f4aeef788e6b51729a54cea7abf41ca11969f20a"
+    },
+    {
+      "level": 10,
+      "name": "圣诞老人",
+      "file": "棋子/10.png",
+      "slot": "joy_main_10",
+      "alpha128_long": 0.875,
+      "alpha128_area": 0.4824,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a vibrant Christmas holiday mobile puzzle event in daylight. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A whole round welcoming Santa Claus figure in rich crimson and ivory fur, thick dark boots, broad white beard, holding a single bulky green sack at his side and raising a mitten in greeting. Wide friendly graphic silhouette, one confident red dominant body, a visible face and red cap, stylized chunky toy proportions, grounded pose with feet close; no helper, no reindeer, no extra gifts or surrounding room.",
+      "sha256": "39731e29dc64c470fd2c8ed7b7ab1f5fece565d2ad677c0cc9e8eac8f0119b54"
+    },
+    {
+      "level": 11,
+      "name": "圣诞树",
+      "file": "棋子/11.png",
+      "slot": "joy_main_11",
+      "alpha128_long": 0.9437,
+      "alpha128_area": 0.4109,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a cozy Christmas Eve mobile puzzle event. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A whole grand decorated evergreen Christmas tree standing alone. Bold broad tiered deep spruce masses, a small golden star, a few large red and ivory ornaments and very simple warm gold lights. The canopy is FULL and almost as broad as it is tall, with short stubby trunk and a small wide copper tree collar. One coherent triangular silhouette, clear layers of branches. No presents, room, figures or ornaments detached from the tree.",
+      "sha256": "a11969d79b44266ae242dcc033b882d905862254bd54cbe2b752c93f1d4c2def"
+    },
+    {
+      "level": 12,
+      "name": "圣诞庆典广场",
+      "file": "棋子/12.png",
+      "slot": "joy_main_12",
+      "alpha128_long": 0.9167,
+      "alpha128_area": 0.6088,
+      "prompt": "One original isolated collectible merge-game sprite, a polished stylized hand-painted 3D cartoon miniature, designed for a vibrant Christmas holiday mobile puzzle event in daylight. Shallow near front-facing three-quarter view looking a little down. Neutral warm key light from upper left; broad beautifully shaped local-color planes, bevelled edges and subtle dark contact seams. Distinct, chunky form and clear silhouette for a 64px board square. Gentle material-specific highlights; avoid photorealism, thin white sticker outlines and noisy microtexture. Entire intact object, centered, tightly framed on real transparent RGBA outside the subject. No detached cast shadow, scenery, background, frame, text, numbers, or panel. A complete cheerful CHRISTMAS DAY outdoor village holiday-market square as a compact original toy diorama for a max-level collectible. Open-air DAYTIME public celebration. Three distinct close-knit masses: a generous jaunty timber Christmas market chalet with a striking red-and-ivory striped awning and gifts on the counter, a full emerald Christmas tree behind the other side with gold star and bold colored ornaments, and a few large colorful packages at the foot of the tree. A small broad snowy cobblestone plaza physically unites the scene. Facades and plaza fully occupy a roughly square, broad silhouette in shallow 3/4 view. Bright joyful day colors. A clear, finished public Christmas scene, legible even at tiny resolution; no tiny busy crowd, NO fireplace, NO armchairs, NO moon or night, no standalone home interior, no text.",
+      "sha256": "01866f376bb7bfa49a05820eca06a2d55ee0c1bc1dde02dab5a61f55f5250383"
+    }
+  ],
+  "制作方式": "内置 ImageGen 绘制原件；在同一逻辑画布中按阶段协调体量。"
+}

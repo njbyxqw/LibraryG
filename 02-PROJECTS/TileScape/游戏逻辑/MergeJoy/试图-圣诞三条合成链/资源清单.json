@@ -1,0 +1,571 @@
+{
+  "theme": "圣诞",
+  "main_chains": {
+    "stocking": [
+      {
+        "name": "素红小袜",
+        "level": 1,
+        "file": "chains/stocking/sprites/stocking_01.png",
+        "prototype_slot": "joy_main_1",
+        "width": 381,
+        "height": 452,
+        "sha256": "ccd9d2eba006d1d11b1f097fdd9f2609138190c64d9e2f74d66f741798e18bd6"
+      },
+      {
+        "name": "奶油翻边袜",
+        "level": 2,
+        "file": "chains/stocking/sprites/stocking_02.png",
+        "prototype_slot": "joy_main_2",
+        "width": 386,
+        "height": 452,
+        "sha256": "578f2fedc53b2d132b2b41c47525e446883fb68e3a13c8332e31c2d8fa71103f"
+      },
+      {
+        "name": "绿尖精灵袜",
+        "level": 3,
+        "file": "chains/stocking/sprites/stocking_03.png",
+        "prototype_slot": "joy_main_3",
+        "width": 376,
+        "height": 452,
+        "sha256": "66f9b56c1fa7384658c0926880b915af775b90c58f702d482b26132d661b57c3"
+      },
+      {
+        "name": "雪花针织袜",
+        "level": 4,
+        "file": "chains/stocking/sprites/stocking_04.png",
+        "prototype_slot": "joy_main_4",
+        "width": 404,
+        "height": 452,
+        "sha256": "30184673bfa9ad01e46730cf6a11a5b77b8a7e7e9da194e60d76bf37794c339f"
+      },
+      {
+        "name": "姜饼口袋袜",
+        "level": 5,
+        "file": "chains/stocking/sprites/stocking_05.png",
+        "prototype_slot": "joy_main_5",
+        "width": 359,
+        "height": 452,
+        "sha256": "7a7bf8bd5e421aa7108f878df349359eec25988ad4f06b3b51bc1cf8b0603c45"
+      },
+      {
+        "name": "糖杖填充袜",
+        "level": 6,
+        "file": "chains/stocking/sprites/stocking_06.png",
+        "prototype_slot": "joy_main_6",
+        "width": 364,
+        "height": 452,
+        "sha256": "94aeeb262e8f9f8d90b4d09e9a0541d9937b8b3d57bccf2c3d0cb69b5af42d34"
+      },
+      {
+        "name": "玩偶礼袜",
+        "level": 7,
+        "file": "chains/stocking/sprites/stocking_07.png",
+        "prototype_slot": "joy_main_7",
+        "width": 338,
+        "height": 452,
+        "sha256": "a2f947400a7574e25b3b48e31857c3936c87529c3a47281a6c66630f98df27a6"
+      },
+      {
+        "name": "成对交叉礼袜",
+        "level": 8,
+        "file": "chains/stocking/sprites/stocking_08.png",
+        "prototype_slot": "joy_main_8",
+        "width": 452,
+        "height": 406,
+        "sha256": "8726f25cd4a0ade9e8796eeaeaa53f7c826037b065d7d7878f03350b11dc676c"
+      },
+      {
+        "name": "三袜挂枝",
+        "level": 9,
+        "file": "chains/stocking/sprites/stocking_09.png",
+        "prototype_slot": "joy_main_9",
+        "width": 452,
+        "height": 414,
+        "sha256": "d46fdc93c385428019ee278d33ea78c18f291dd0e63d6f8dc32d06503736f0ab"
+      },
+      {
+        "name": "四袜横架",
+        "level": 10,
+        "file": "chains/stocking/sprites/stocking_10.png",
+        "prototype_slot": "joy_main_10",
+        "width": 452,
+        "height": 413,
+        "sha256": "c2dc6294e23dd1c9c9c626d96e0c9ae5377e937a91aa5e579ca5534375d09764"
+      },
+      {
+        "name": "壁炉圣诞袜",
+        "level": 11,
+        "file": "chains/stocking/sprites/stocking_11.png",
+        "prototype_slot": "joy_main_11",
+        "width": 432,
+        "height": 452,
+        "sha256": "9901438e9fcd5de0277c61ae0211d4809d7e1d650e0787c59bff2fb5d4122f13"
+      },
+      {
+        "name": "圣诞袜礼品壁炉",
+        "level": 12,
+        "file": "chains/stocking/sprites/stocking_12.png",
+        "prototype_slot": "joy_main_12",
+        "width": 354,
+        "height": 452,
+        "sha256": "95b53d36b269b438bc0e7c89a4faf714f90d8cbdab83cacf14958a133dba3c33"
+      }
+    ],
+    "candy": [
+      {
+        "name": "薄荷圆糖",
+        "level": 1,
+        "file": "chains/candy/sprites/candy_01.png",
+        "prototype_slot": "joy_main_1",
+        "width": 452,
+        "height": 439,
+        "sha256": "4429b05d90e54f4311bfd6c2c368fe332533cb071db35fa353ae04b577193570"
+      },
+      {
+        "name": "彩纸包糖",
+        "level": 2,
+        "file": "chains/candy/sprites/candy_02.png",
+        "prototype_slot": "joy_main_2",
+        "width": 452,
+        "height": 223,
+        "sha256": "b3a723145edf5dc6de80458624f8c528a7ebaae6f1b73a413f2b1e4a48410919"
+      },
+      {
+        "name": "条纹糖杖",
+        "level": 3,
+        "file": "chains/candy/sprites/candy_03.png",
+        "prototype_slot": "joy_main_3",
+        "width": 377,
+        "height": 452,
+        "sha256": "6160ef4e27f46fc4c82b873facebd1954dc70291ad7daf21acfffdc64d5f4b5e"
+      },
+      {
+        "name": "旋纹棒糖",
+        "level": 4,
+        "file": "chains/candy/sprites/candy_04.png",
+        "prototype_slot": "joy_main_4",
+        "width": 361,
+        "height": 452,
+        "sha256": "d073b2133791f3afecf84e00389246d107d6ccee9e080ef873d685e1eae9f92d"
+      },
+      {
+        "name": "星形棒糖",
+        "level": 5,
+        "file": "chains/candy/sprites/candy_05.png",
+        "prototype_slot": "joy_main_5",
+        "width": 319,
+        "height": 452,
+        "sha256": "69d8f852137a3d2fc7f6c58e87a227251156bc071e7d79e0d45a0567d7900137"
+      },
+      {
+        "name": "圣诞树棒糖",
+        "level": 6,
+        "file": "chains/candy/sprites/candy_06.png",
+        "prototype_slot": "joy_main_6",
+        "width": 299,
+        "height": 452,
+        "sha256": "e470e5d1542474a60f9b8e450eca3c0e7487b8f8ffb99a4e662e6ec6811eb4df"
+      },
+      {
+        "name": "双杖爱心糖",
+        "level": 7,
+        "file": "chains/candy/sprites/candy_07.png",
+        "prototype_slot": "joy_main_7",
+        "width": 449,
+        "height": 452,
+        "sha256": "1c318c1591300dca295b3c3ce97641fd92fcc8aaba450fc912168c7e4dd3daea"
+      },
+      {
+        "name": "薄荷糖串",
+        "level": 8,
+        "file": "chains/candy/sprites/candy_08.png",
+        "prototype_slot": "joy_main_8",
+        "width": 452,
+        "height": 284,
+        "sha256": "ebc15e06d8ed187368cf12a8238f79de276aec687293c6c9b7a9067dd54fd2fe"
+      },
+      {
+        "name": "小糖锥",
+        "level": 9,
+        "file": "chains/candy/sprites/candy_09.png",
+        "prototype_slot": "joy_main_9",
+        "width": 269,
+        "height": 452,
+        "sha256": "37f5a9d489239c7aee634c1ce789dc1dc06f0a5c3f01636b8c22e8dbeee1422c"
+      },
+      {
+        "name": "糖果花束",
+        "level": 10,
+        "file": "chains/candy/sprites/candy_10.png",
+        "prototype_slot": "joy_main_10",
+        "width": 365,
+        "height": 452,
+        "sha256": "214946b45a72e412c690f1e0a238f62ddcea4a45f0248aa441ef193f2bd16253"
+      },
+      {
+        "name": "圣诞糖果小屋",
+        "level": 11,
+        "file": "chains/candy/sprites/candy_11.png",
+        "prototype_slot": "joy_main_11",
+        "width": 446,
+        "height": 452,
+        "sha256": "2577cc38a1933770297cb5c58c653655cf148df3763e9391ec3e7958641a77b5"
+      },
+      {
+        "name": "糖果节庆城堡",
+        "level": 12,
+        "file": "chains/candy/sprites/candy_12.png",
+        "prototype_slot": "joy_main_12",
+        "width": 431,
+        "height": 452,
+        "sha256": "7260fed2ba3d85239da1d4d8f32d14a1f826dffad9e126e7b53606a5ca508d8f"
+      }
+    ],
+    "bell": [
+      {
+        "name": "金色串铃",
+        "level": 1,
+        "file": "chains/bell/sprites/bell_01.png",
+        "prototype_slot": "joy_main_1",
+        "width": 367,
+        "height": 460,
+        "sha256": "0ce2853ddbf5686fbdb2a1bc1064db591a7922744d0b9dbe4352316faa882c11"
+      },
+      {
+        "name": "红柄手铃",
+        "level": 2,
+        "file": "chains/bell/sprites/bell_02.png",
+        "prototype_slot": "joy_main_2",
+        "width": 285,
+        "height": 460,
+        "sha256": "a501398ea316d02f1702fa267f9b051fc9e0d184d47f95ed0ea16e740334fe47"
+      },
+      {
+        "name": "双响铃结",
+        "level": 3,
+        "file": "chains/bell/sprites/bell_03.png",
+        "prototype_slot": "joy_main_3",
+        "width": 460,
+        "height": 407,
+        "sha256": "01dd18460191586dfc16a644c2eac993b03cff52b686553c0c3d277bc78aa8d2"
+      },
+      {
+        "name": "三铃皮带",
+        "level": 4,
+        "file": "chains/bell/sprites/bell_04.png",
+        "prototype_slot": "joy_main_4",
+        "width": 460,
+        "height": 406,
+        "sha256": "1c69ce56d429f5e6b168d9c1fa3e4547cc58407674fc76e11e9805385c21d66f"
+      },
+      {
+        "name": "立架桌铃",
+        "level": 5,
+        "file": "chains/bell/sprites/bell_05.png",
+        "prototype_slot": "joy_main_5",
+        "width": 412,
+        "height": 460,
+        "sha256": "4e171914f3ec1a0a14c6904ac422343285ce200c73f0c6a2d2479af5aa437545"
+      },
+      {
+        "name": "摇铃环",
+        "level": 6,
+        "file": "chains/bell/sprites/bell_06.png",
+        "prototype_slot": "joy_main_6",
+        "width": 460,
+        "height": 435,
+        "sha256": "339659ad20a1330c6c1b102268fa57fb3c5d51c4fd4eb872fc62307c7654cdcf"
+      },
+      {
+        "name": "横梁吊钟",
+        "level": 7,
+        "file": "chains/bell/sprites/bell_07.png",
+        "prototype_slot": "joy_main_7",
+        "width": 460,
+        "height": 456,
+        "sha256": "e0e720a13dd3c6aeae8c72bb8d147a7b3bbafc3c46d51113b5bd40130fca4911"
+      },
+      {
+        "name": "层叠风铃",
+        "level": 8,
+        "file": "chains/bell/sprites/bell_08.png",
+        "prototype_slot": "joy_main_8",
+        "width": 244,
+        "height": 460,
+        "sha256": "453c139e3c8fd8b4efd6845f0f4b915a6422db68212d1144c20ef815e9cae5de"
+      },
+      {
+        "name": "拱门排钟",
+        "level": 9,
+        "file": "chains/bell/sprites/bell_09.png",
+        "prototype_slot": "joy_main_9",
+        "width": 460,
+        "height": 421,
+        "sha256": "f0183634cd61b364860d6b2c67747ea1d3fa1442a7ebb7288e75a04d41ca2861"
+      },
+      {
+        "name": "雪顶钟亭",
+        "level": 10,
+        "file": "chains/bell/sprites/bell_10.png",
+        "prototype_slot": "joy_main_10",
+        "width": 408,
+        "height": 460,
+        "sha256": "a020d860e1295bed5a8d7b58ac8aa6e97ce678a23d347e2049b53912ba8e2461"
+      },
+      {
+        "name": "圣诞报时座钟",
+        "level": 11,
+        "file": "chains/bell/sprites/bell_11.png",
+        "prototype_slot": "joy_main_11",
+        "width": 451,
+        "height": 460,
+        "sha256": "b908c1f732c612500d6c3e391834564e133882d5e0be9a1275b6a1fde39adb1c"
+      },
+      {
+        "name": "圣诞颂钟楼",
+        "level": 12,
+        "file": "chains/bell/sprites/bell_12.png",
+        "prototype_slot": "joy_main_12",
+        "width": 453,
+        "height": 460,
+        "sha256": "3c5e9a46be5490c51f4ad39813789f8ee9e65aa7d6285c87d187ec5b634394cc"
+      }
+    ]
+  },
+  "shared_rewards": [
+    {
+      "id": "joy_box_1",
+      "file": "shared-rewards/sprites/joy_box_1.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "f2396d00af2639d74bd56dbe11fc73adfc443f0106dcd6b8f831504e4a0e6ce6"
+    },
+    {
+      "id": "joy_box_2",
+      "file": "shared-rewards/sprites/joy_box_2.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3714e778af290a2f45b50ccce1aac4984d783c077519026d97e5b00c03c0f8ee"
+    },
+    {
+      "id": "joy_box_3",
+      "file": "shared-rewards/sprites/joy_box_3.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c79714e680f4498a3324a3a47e4ffa6a484c6b5392e6a06dd14131fb35878bcf"
+    },
+    {
+      "id": "joy_box_4",
+      "file": "shared-rewards/sprites/joy_box_4.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c843a840895d64849a5a8a728fc23df2fc1b3aa823190de338c58c5ad42c223a"
+    },
+    {
+      "id": "joy_box_5",
+      "file": "shared-rewards/sprites/joy_box_5.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "877055694dc2c7ab62f2202846c86fd3c95252c053d60d22060ec30fb3bd9172"
+    },
+    {
+      "id": "joy_coin_1",
+      "file": "shared-rewards/sprites/joy_coin_1.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "50a9428675d5c2b611b7d427ab1f5fba8981b2e5488df43c3777ec96da9c7ef7"
+    },
+    {
+      "id": "joy_coin_2",
+      "file": "shared-rewards/sprites/joy_coin_2.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "5e9e4d46028b34ca325449bd25bb44a975d074c4fe2200007fa21419d1777004"
+    },
+    {
+      "id": "joy_coin_3",
+      "file": "shared-rewards/sprites/joy_coin_3.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "8a5edcf6d7f9908a766896a1b5ddc1e30417ce44817d4578a69eb13908066084"
+    },
+    {
+      "id": "joy_coin_4",
+      "file": "shared-rewards/sprites/joy_coin_4.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "157ea9c49fa7238f023b3346c68199c5fb3a6aad3820871f8b2788ac44d45785"
+    },
+    {
+      "id": "joy_coin_5",
+      "file": "shared-rewards/sprites/joy_coin_5.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e211a1d76ea21d4b557ca94bd4c4602e03bf51e6afecbebf0d562d8ac65848df"
+    }
+  ],
+  "shared_ui": [
+    {
+      "id": "joy_border",
+      "file": "shared-ui/sprites/joy_border.png",
+      "width": 761,
+      "height": 1018,
+      "sha256": "47ea060cbe3db8b094223535ede742a1bd0853c6d04dbda10b647ab52b1d9c32"
+    },
+    {
+      "id": "joy_bp",
+      "file": "shared-ui/sprites/joy_bp.png",
+      "width": 149,
+      "height": 143,
+      "sha256": "9fcfc6c8d1d67a2dc8530a4dde3eea1a6862ce3ae508116ba1e8b0e66339770e"
+    },
+    {
+      "id": "joy_bubble",
+      "file": "shared-ui/sprites/joy_bubble.png",
+      "width": 237,
+      "height": 231,
+      "sha256": "bf8bff1691e6788f1ad50d05603e379659f94eba7d1ea92236d889535992f3d7"
+    },
+    {
+      "id": "joy_candle",
+      "file": "shared-ui/sprites/joy_candle.png",
+      "width": 120,
+      "height": 207,
+      "sha256": "a4f30e7c780ca6feb58849e1c927bcda960a4cb32d2df2bab7b0efc2a8fe91cc"
+    },
+    {
+      "id": "joy_close",
+      "file": "shared-ui/sprites/joy_close.png",
+      "width": 204,
+      "height": 208,
+      "sha256": "3ff3a0d5bbe6a20cc4a7ddbbcacf7ca805307a0efe9466f83b700e618b5ddd07"
+    },
+    {
+      "id": "joy_cover",
+      "file": "shared-ui/sprites/joy_cover.png",
+      "width": 152,
+      "height": 150,
+      "sha256": "04e16801025f652b26d5858a5912a20396115463df2dbc9d68ab40659dbdbca1"
+    },
+    {
+      "id": "joy_entry",
+      "file": "shared-ui/sprites/joy_entry.png",
+      "width": 132,
+      "height": 127,
+      "sha256": "dfb567387b4a4e3ee98dbc64fb40db750f178d71d53343d4ac8c747f342aa970"
+    },
+    {
+      "id": "joy_floor",
+      "file": "shared-ui/sprites/joy_floor.png",
+      "width": 286,
+      "height": 286,
+      "sha256": "fd4403395ff48a5495fdbf5202bf19678b141fa386384312542f1df1eaf70e2c"
+    },
+    {
+      "id": "joy_floor_dark",
+      "file": "shared-ui/sprites/joy_floor_dark.png",
+      "width": 143,
+      "height": 143,
+      "sha256": "994a9fda0e61906bad6cbd85927bc33669ca34be4194042e09768f467e4e19dc"
+    },
+    {
+      "id": "joy_floor_light",
+      "file": "shared-ui/sprites/joy_floor_light.png",
+      "width": 143,
+      "height": 143,
+      "sha256": "2c5fb7049239df6f0c40dc6772b03bae054b041bcc4bb7ebf0210b683c60476c"
+    },
+    {
+      "id": "joy_flower_left",
+      "file": "shared-ui/sprites/joy_flower_left.png",
+      "width": 175,
+      "height": 196,
+      "sha256": "e1ca52bb846732d263b06f3442ba9133bbac159f37a606dc780161257c52bd6b"
+    },
+    {
+      "id": "joy_flower_right",
+      "file": "shared-ui/sprites/joy_flower_right.png",
+      "width": 153,
+      "height": 185,
+      "sha256": "22bb65ba99c13ceaf55e0c2f8d682584c6a739a9a6833d08924a4f672bc297ec"
+    },
+    {
+      "id": "joy_frame",
+      "file": "shared-ui/sprites/joy_frame.png",
+      "width": 57,
+      "height": 66,
+      "sha256": "99a4aaf91b1380d2ba14d32831dfb2ce84c4a928635d613b884d96d6e5dddd3c"
+    },
+    {
+      "id": "joy_gift",
+      "file": "shared-ui/sprites/joy_gift.png",
+      "width": 133,
+      "height": 113,
+      "sha256": "42b8ce5c1dd7ac275e7a34af5534f8720a42baa45fdbf4fcd4e398d3da3595e3"
+    },
+    {
+      "id": "joy_half",
+      "file": "shared-ui/sprites/joy_half.png",
+      "width": 152,
+      "height": 67,
+      "sha256": "23f4fa39cb6881505decdf8987122118ddbb9368fbf56ba32f1a07a44d77eb8c"
+    },
+    {
+      "id": "joy_header",
+      "file": "shared-ui/sprites/joy_header.png",
+      "width": 985,
+      "height": 628,
+      "sha256": "bf1389b9ce8a2307f097f9f7752eaa12c5b3a9ff09bb64158f3f8bf50c22aa34"
+    },
+    {
+      "id": "joy_jug",
+      "file": "shared-ui/sprites/joy_jug.png",
+      "width": 215,
+      "height": 209,
+      "sha256": "5965aa630bb6cdb356d9b323e75fe80f71b128110d972dd8f20aa34c4ea66b0d"
+    },
+    {
+      "id": "joy_play",
+      "file": "shared-ui/sprites/joy_play.png",
+      "width": 182,
+      "height": 198,
+      "sha256": "616b6e2814678a6c03e4ad75f5f425edb3c1e08ad08bd78069c586442556e6cb"
+    },
+    {
+      "id": "joy_play_base",
+      "file": "shared-ui/sprites/joy_play_base.png",
+      "width": 240,
+      "height": 255,
+      "sha256": "ec3b0113cf4fd8582f3b7ef295d76bc11bd330c5a9147fe1af883c24c1d9645b"
+    },
+    {
+      "id": "joy_sauce",
+      "file": "shared-ui/sprites/joy_sauce.png",
+      "width": 163,
+      "height": 103,
+      "sha256": "1e8f4bf9aa961c9dbeb6d6c0c5c49a1b8d2edb0f230907e6a0b3cf554ef8da64"
+    },
+    {
+      "id": "joy_table",
+      "file": "shared-ui/sprites/joy_table.png",
+      "width": 1024,
+      "height": 270,
+      "sha256": "b28fdf9f1bc5c7d606ea67f773dc5b4a6cf9d69570acd63498c23dae408ba686"
+    },
+    {
+      "id": "joy_title",
+      "file": "shared-ui/sprites/joy_title.png",
+      "width": 806,
+      "height": 239,
+      "sha256": "c5b189613100b65baf611d6e9afa122c91e2ec1e8aac87262f5440facb9e29e3"
+    },
+    {
+      "id": "joy_turkey",
+      "file": "shared-ui/sprites/joy_turkey.png",
+      "width": 396,
+      "height": 305,
+      "sha256": "7db220b4dfe95892bcd3f5f49a8c39275709fd438701b112722e10f5e783896c"
+    }
+  ],
+  "shared_reward_art_version": "v1"
+}

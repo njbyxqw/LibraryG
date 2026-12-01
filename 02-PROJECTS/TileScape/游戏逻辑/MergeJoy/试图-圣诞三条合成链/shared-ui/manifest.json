@@ -1,0 +1,1242 @@
+{
+  "theme": "圣诞",
+  "style": "同一套节日木作、松绿和猩红漆色、象牙白与暖金边，左上柔光，已留出独立文案空间。",
+  "target": "TileScape feat-merge@ced8af586 / Assets/Game/MergeTwo/Res/Joy, 2026-11-30",
+  "scope": "shared-ui",
+  "slots": [
+    {
+      "id": "joy_border",
+      "group": "棋盘与面板",
+      "width": 761,
+      "height": 1018,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        761,
+        1016
+      ],
+      "target_bbox_alpha128": [
+        8,
+        0,
+        753,
+        1004
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "主窗底板",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. Portrait 0.748:1 solid backboard of a festive winter market wooden toy theater, square-on, rounded rectangle. Subtle simple antique golden wood lip and thin dark green lacquered bevel, cream parchment interior from muted warm top to warm pale beige lower field; entire field flat and filled with surface, perfectly empty, no cutout. Outside rounded corners transparent. Clean geometric rectangle against transparent. No props, diagonals, panels-within-panels or lettering.",
+      "export_size": [
+        761,
+        1018
+      ],
+      "file": "sprites/joy_border.png",
+      "source_size": [
+        761,
+        1018
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        761,
+        1016
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        761,
+        1016
+      ],
+      "output_bbox_alpha128": [
+        1,
+        1,
+        760,
+        1015
+      ],
+      "warnings": [],
+      "sha256": "47ea060cbe3db8b094223535ede742a1bd0853c6d04dbda10b647ab52b1d9c32"
+    },
+    {
+      "id": "joy_bp",
+      "group": "界面与场景",
+      "width": 149,
+      "height": 143,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        148,
+        143
+      ],
+      "target_bbox_alpha128": [
+        1,
+        1,
+        148,
+        143
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "奖励册入口",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A single small closed evergreen leather reward album with warm antique gold edging and broad scarlet spine, one embossed eight-point cream star in the central cover. Sight of thick ivory pages along the right edge, cheerful compact toy volume 3/4 front, prominent book outline. No lettering, symbols besides star, badge or loose objects.",
+      "export_size": [
+        149,
+        143
+      ],
+      "file": "sprites/joy_bp.png",
+      "source_size": [
+        149,
+        143
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        6,
+        0,
+        141,
+        143
+      ],
+      "visible_bounds": [
+        6,
+        0,
+        141,
+        143
+      ],
+      "output_bbox_alpha128": [
+        6,
+        0,
+        141,
+        143
+      ],
+      "warnings": [],
+      "sha256": "9fcfc6c8d1d67a2dc8530a4dde3eea1a6862ce3ae508116ba1e8b0e66339770e"
+    },
+    {
+      "id": "joy_bubble",
+      "group": "界面与场景",
+      "width": 237,
+      "height": 231,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        235,
+        231
+      ],
+      "target_bbox_alpha128": [
+        23,
+        2,
+        214,
+        193
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "投放气泡",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A single circular clear soap-bubble HUD overlay rim for an item. FRONT ON, clean almost round clear ring; center absolutely entirely transparent for a future item, float two soft white reflective strokes on upper left rim and pale cyan-gold crescent along rim only. True transparency through interior and exterior. A delicate polished translucent bubble, no object, scene, opaque fill, sparkle particles, words or button.",
+      "export_size": [
+        237,
+        231
+      ],
+      "file": "sprites/joy_bubble.png",
+      "source_size": [
+        237,
+        231
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        2,
+        2,
+        234,
+        231
+      ],
+      "visible_bounds": [
+        2,
+        2,
+        234,
+        231
+      ],
+      "output_bbox_alpha128": [
+        2,
+        2,
+        234,
+        231
+      ],
+      "warnings": [],
+      "sha256": "bf8bff1691e6788f1ad50d05603e379659f94eba7d1ea92236d889535992f3d7"
+    },
+    {
+      "id": "joy_candle",
+      "group": "界面与场景",
+      "width": 120,
+      "height": 207,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        120,
+        207
+      ],
+      "target_bbox_alpha128": [
+        0,
+        1,
+        119,
+        207
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "窗灯",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One elegant upright little Christmas workshop lantern with quaint antique-brass housing, warm candle behind softly glowing cream glass, narrow gently domed top and compact foot. Tall aspect 0.58:1, warm upper left illumination. Lodged within a single upright silhouette, no detached sparks, shadow, trees, props or broad atmospheric glow.",
+      "export_size": [
+        120,
+        207
+      ],
+      "file": "sprites/joy_candle.png",
+      "source_size": [
+        120,
+        207
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        14,
+        0,
+        106,
+        207
+      ],
+      "visible_bounds": [
+        14,
+        0,
+        106,
+        207
+      ],
+      "output_bbox_alpha128": [
+        14,
+        0,
+        106,
+        207
+      ],
+      "warnings": [],
+      "sha256": "a4f30e7c780ca6feb58849e1c927bcda960a4cb32d2df2bab7b0efc2a8fe91cc"
+    },
+    {
+      "id": "joy_close",
+      "group": "界面与场景",
+      "width": 204,
+      "height": 208,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        204,
+        207
+      ],
+      "target_bbox_alpha128": [
+        6,
+        3,
+        198,
+        198
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "关闭按钮",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. Single front-facing round cherry-red lacquered close button, thin soft gold bevel, raised bold ivory X at centre. A plump polished casual game HUD control with centered X occupying about half width. Just the button silhouette on transparency. No square tile, props, text or surrounding ring glows.",
+      "export_size": [
+        204,
+        208
+      ],
+      "file": "sprites/joy_close.png",
+      "source_size": [
+        204,
+        208
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        204,
+        207
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        204,
+        207
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        204,
+        207
+      ],
+      "warnings": [],
+      "sha256": "3ff3a0d5bbe6a20cc4a7ddbbcacf7ca805307a0efe9466f83b700e618b5ddd07"
+    },
+    {
+      "id": "joy_cover",
+      "group": "覆盖物",
+      "width": 152,
+      "height": 150,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        150
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        152,
+        150
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "全盖·封闭雪木栅",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A one-cell SEALED OBSTACLE: a nearly square dense evergreen-painted wooden shutter made of three thick simple upright planks and one broad horizontal pale carved timber brace. Top edge capped by a continuous layer of thick clean white snow, dark pine green below. Front-facing tile blocked from view and opaque across almost the full 1:1 square. Broad solid wood all the way down to the bottom edge; tiny softly rounded corners only, no plinth, no rope, bow, ribbon, handle or gifts. Single closed field covering a board item.",
+      "export_size": [
+        152,
+        150
+      ],
+      "file": "sprites/joy_cover.png",
+      "source_size": [
+        152,
+        150
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        1,
+        0,
+        151,
+        150
+      ],
+      "visible_bounds": [
+        1,
+        0,
+        151,
+        150
+      ],
+      "output_bbox_alpha128": [
+        1,
+        0,
+        151,
+        150
+      ],
+      "warnings": [],
+      "sha256": "04e16801025f652b26d5858a5912a20396115463df2dbc9d68ab40659dbdbca1"
+    },
+    {
+      "id": "joy_entry",
+      "group": "界面与场景",
+      "width": 132,
+      "height": 127,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        131,
+        124
+      ],
+      "target_bbox_alpha128": [
+        3,
+        2,
+        129,
+        121
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "活动入口",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A compact entry emblem for a festive workshop game: an open holly-green front door with snow cap and one rich red Christmas stocking hanging from knob, small gold star on lintel. Chubby toy silhouette with very clear door vs stocking composition. No screen, platform, badge, number or text; centered single unified object for square thumbnail.",
+      "export_size": [
+        132,
+        127
+      ],
+      "file": "sprites/joy_entry.png",
+      "source_size": [
+        132,
+        127
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        10,
+        2,
+        122,
+        124
+      ],
+      "visible_bounds": [
+        10,
+        2,
+        122,
+        124
+      ],
+      "output_bbox_alpha128": [
+        10,
+        2,
+        122,
+        124
+      ],
+      "warnings": [],
+      "sha256": "dfb567387b4a4e3ee98dbc64fb40db750f178d71d53343d4ac8c747f342aa970"
+    },
+    {
+      "id": "joy_floor",
+      "group": "棋盘与面板",
+      "width": 286,
+      "height": 286,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "棋盘母底纹",
+      "generation_tool": "derived from original floor tile",
+      "generation_prompt": "Assemble the two original floor tiles at 1:1 into a 2x2 diagonal checker.",
+      "derived_from": [
+        "joy_floor_light",
+        "joy_floor_dark"
+      ],
+      "export_size": [
+        286,
+        286
+      ],
+      "file": "sprites/joy_floor.png",
+      "source_size": [
+        286,
+        286
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        286,
+        286
+      ],
+      "warnings": [],
+      "sha256": "fd4403395ff48a5495fdbf5202bf19678b141fa386384312542f1df1eaf70e2c"
+    },
+    {
+      "id": "joy_floor_dark",
+      "group": "棋盘与面板",
+      "width": 143,
+      "height": 143,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "深色地格",
+      "generation_tool": "derived from original floor tile",
+      "generation_prompt": "Same original tile pigment in darker muted evergreen.",
+      "derived_from": "joy_floor_light",
+      "export_size": [
+        143,
+        143
+      ],
+      "file": "sprites/joy_floor_dark.png",
+      "source_size": [
+        143,
+        143
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "warnings": [],
+      "sha256": "994a9fda0e61906bad6cbd85927bc33669ca34be4194042e09768f467e4e19dc"
+    },
+    {
+      "id": "joy_floor_light",
+      "group": "棋盘与面板",
+      "width": 143,
+      "height": 143,
+      "alpha": false,
+      "visible_bbox": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "浅色地格",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. Edge-to-edge 100% opaque square of gently warm misty sage green matte painted wooden tile, front-on perfectly flat and very uniform, subtle softly stippled pigment only, medium-light nearly pastel sage (roughly RGB 182,199,169). An unobtrusive board floor square so its foreground game icons are far more important. Absolutely no border, edge, visible plank joint, vignette, raised bevel, outline, shapes, diagonal motif, shadow or object. Tileable surface, low contrast.",
+      "export_size": [
+        143,
+        143
+      ],
+      "file": "sprites/joy_floor_light.png",
+      "source_size": [
+        143,
+        143
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        143,
+        143
+      ],
+      "warnings": [],
+      "sha256": "2c5fb7049239df6f0c40dc6772b03bae054b041bcc4bb7ebf0210b683c60476c"
+    },
+    {
+      "id": "joy_flower_left",
+      "group": "界面与场景",
+      "width": 175,
+      "height": 196,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        175,
+        196
+      ],
+      "target_bbox_alpha128": [
+        2,
+        1,
+        174,
+        195
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "左侧冬青枝",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One compact left-side corner arrangement of 3 broad dark glossy holly leaves, 3 red berries and small pine tip, drawn to point upward and to the RIGHT toward interface centre. Stem at bottom LEFT. Beautiful simple sculpted foliage silhouette with full subject visible, deeply shaded leaves, no vase, basket or scattered berries.",
+      "export_size": [
+        175,
+        196
+      ],
+      "file": "sprites/joy_flower_left.png",
+      "source_size": [
+        175,
+        196
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        9,
+        175,
+        187
+      ],
+      "visible_bounds": [
+        0,
+        9,
+        175,
+        187
+      ],
+      "output_bbox_alpha128": [
+        0,
+        9,
+        175,
+        187
+      ],
+      "warnings": [],
+      "sha256": "e1ca52bb846732d263b06f3442ba9133bbac159f37a606dc780161257c52bd6b"
+    },
+    {
+      "id": "joy_flower_right",
+      "group": "界面与场景",
+      "width": 153,
+      "height": 185,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        153,
+        185
+      ],
+      "target_bbox_alpha128": [
+        1,
+        1,
+        151,
+        184
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "右侧松枝",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One compact right-side corner arrangement of soft evergreen sprigs, one little ivory pine cone and 2 bright red berries, drawn to point upward to the LEFT toward interface centre. Stem at bottom RIGHT. Cohesive polished toy sculpture, no vase or basket, no loose pieces.",
+      "export_size": [
+        153,
+        185
+      ],
+      "file": "sprites/joy_flower_right.png",
+      "source_size": [
+        153,
+        185
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        16,
+        153,
+        168
+      ],
+      "visible_bounds": [
+        0,
+        16,
+        153,
+        168
+      ],
+      "output_bbox_alpha128": [
+        0,
+        16,
+        153,
+        168
+      ],
+      "warnings": [],
+      "sha256": "22bb65ba99c13ceaf55e0c2f8d682584c6a739a9a6833d08924a4f672bc297ec"
+    },
+    {
+      "id": "joy_frame",
+      "group": "棋盘与面板",
+      "width": 57,
+      "height": 66,
+      "alpha": true,
+      "visible_bbox": [
+        1,
+        2,
+        57,
+        64
+      ],
+      "target_bbox_alpha128": [
+        5,
+        5,
+        52,
+        57
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "棋盘外框",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A single very simple open upright rectangular picture-frame bezel, width:height 0.86, FRONT ON with no perspective. Narrow brushed dark evergreen lacquered rails edged in antique gold, flat sides, small compact rounded joins only. True fully transparent hole occupying 84% of width and height. Outside free space also transparent. Straight level sides; no shadows crossing centre, no solid background. No screws, text or ornament. Full frame fitted within canvas.",
+      "export_size": [
+        57,
+        66
+      ],
+      "file": "sprites/joy_frame.png",
+      "source_size": [
+        57,
+        66
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        1,
+        2,
+        57,
+        64
+      ],
+      "visible_bounds": [
+        1,
+        2,
+        57,
+        64
+      ],
+      "output_bbox_alpha128": [
+        1,
+        2,
+        57,
+        64
+      ],
+      "warnings": [],
+      "sha256": "99a4aaf91b1380d2ba14d32831dfb2ce84c4a928635d613b884d96d6e5dddd3c"
+    },
+    {
+      "id": "joy_gift",
+      "group": "界面与场景",
+      "width": 133,
+      "height": 113,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        2,
+        131,
+        113
+      ],
+      "target_bbox_alpha128": [
+        4,
+        2,
+        129,
+        105
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "进度奖励节点",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A single short broad warm-ivory present box with a deep red lid and a large sculpted satin antique-gold bow, festive toy-like, readable as a milestone gift at 48 px. Slight top-down three-quarter front so lid and sides read, strong iconic bow outline, no text, pedestal, glare field, coins or surrounding ornaments.",
+      "export_size": [
+        133,
+        113
+      ],
+      "file": "sprites/joy_gift.png",
+      "source_size": [
+        133,
+        113
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        14,
+        2,
+        117,
+        113
+      ],
+      "visible_bounds": [
+        14,
+        2,
+        117,
+        113
+      ],
+      "output_bbox_alpha128": [
+        14,
+        2,
+        117,
+        113
+      ],
+      "warnings": [],
+      "sha256": "42b8ce5c1dd7ac275e7a34af5534f8720a42baa45fdbf4fcd4e398d3da3595e3"
+    },
+    {
+      "id": "joy_half",
+      "group": "覆盖物",
+      "width": 152,
+      "height": 67,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "target_bbox_alpha128": [
+        0,
+        4,
+        151,
+        67
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "半盖·残留前栅",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A BROAD LOW CONTINUOUS FRONT FENCE LIP from a broken snowbound evergreen-painted wooden shutter, isolated sprite. Front view with NO back, sides, shadows below or contents. Three very broad connected dark evergreen wooden planks with a continuous thin warm pale timber brace across the LOWER face; thick clean uneven white snow on the top edge only. Width 2.27 times height, flat straight level base. Solid uninterrupted emerald wooden wall fills the lower area, full width, substantial thickness, above it empty. No pointed pickets, bows, nailheads, little slivers or stand.",
+      "export_size": [
+        152,
+        67
+      ],
+      "file": "sprites/joy_half.png",
+      "source_size": [
+        152,
+        67
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        152,
+        67
+      ],
+      "warnings": [],
+      "sha256": "23f4fa39cb6881505decdf8987122118ddbb9368fbf56ba32f1a07a44d77eb8c"
+    },
+    {
+      "id": "joy_header",
+      "group": "界面与场景",
+      "width": 985,
+      "height": 628,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        1,
+        985,
+        628
+      ],
+      "target_bbox_alpha128": [
+        0,
+        2,
+        984,
+        628
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "共享圣诞壁炉窗景",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. Wide 1.57:1 festive workshop window backdrop silhouette, soft rounded top corners, shot square-on as an independent solid architectural scene plate with a transparent outside silhouette. Deep spruce-green and cool teal winter sky through frosted window, snowy pine silhouettes outside at far edges and a single glowing shop lantern tucked into far upper left jamb. Rich muted green clean negative space across CENTRAL 65 PERCENT including the whole top middle for separate title/timer overlays. Very low central detail and calm middle. Top 74% is what displays. Inside the panel all filled and opaque. No floating label, lettering, signs, ribbon or controls.",
+      "export_size": [
+        985,
+        628
+      ],
+      "file": "sprites/joy_header.png",
+      "source_size": [
+        985,
+        628
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        1,
+        985,
+        628
+      ],
+      "visible_bounds": [
+        0,
+        1,
+        985,
+        628
+      ],
+      "output_bbox_alpha128": [
+        1,
+        1,
+        984,
+        628
+      ],
+      "warnings": [],
+      "sha256": "bf1389b9ce8a2307f097f9f7752eaa12c5b3a9ff09bb64158f3f8bf50c22aa34"
+    },
+    {
+      "id": "joy_jug",
+      "group": "界面与场景",
+      "width": 215,
+      "height": 209,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        215,
+        209
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        215,
+        209
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "条纹可可壶",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. Rounded cream ceramic hot-cocoa pitcher with a rotund body, deep spruce handle, one tasteful diagonal scarlet stripe band around lower part, warm antique gold spout lip. Thick toy-like ceramic, near square silhouette, front three-quarter view, no writing, cocoa splash, steam or ground shadow.",
+      "export_size": [
+        215,
+        209
+      ],
+      "file": "sprites/joy_jug.png",
+      "source_size": [
+        215,
+        209
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        6,
+        215,
+        203
+      ],
+      "visible_bounds": [
+        0,
+        6,
+        215,
+        203
+      ],
+      "output_bbox_alpha128": [
+        0,
+        6,
+        209,
+        203
+      ],
+      "warnings": [],
+      "sha256": "5965aa630bb6cdb356d9b323e75fe80f71b128110d972dd8f20aa34c4ea66b0d"
+    },
+    {
+      "id": "joy_play",
+      "group": "界面与场景",
+      "width": 182,
+      "height": 198,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "size_policy": "fixed-canvas",
+      "importer": {
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 59, y: 68, z: 59, w: 65}"
+      },
+      "subject": "主按钮面板",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One simple UI nine-slice starter button FACE in a near-square portrait (width:height 0.92), straight-on round-corner rectangle facing camera. Bright emerald-green button cap with rounded smooth bevel and unobstructed uniform green center covering 70%, just one soft restrained upper-left edge highlight. Transparent corners. Same material top to bottom, flat front, no plinth, ornament, icon, stripes, text or symbols. It will stretch into a wide rectangular CTA.",
+      "export_size": [
+        182,
+        198
+      ],
+      "file": "sprites/joy_play.png",
+      "source_size": [
+        182,
+        198
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        182,
+        198
+      ],
+      "warnings": [],
+      "sha256": "616b6e2814678a6c03e4ad75f5f425edb3c1e08ad08bd78069c586442556e6cb"
+    },
+    {
+      "id": "joy_play_base",
+      "group": "界面与场景",
+      "width": 240,
+      "height": 255,
+      "alpha": true,
+      "visible_bbox": [
+        2,
+        2,
+        238,
+        253
+      ],
+      "target_bbox_alpha128": [
+        8,
+        2,
+        232,
+        246
+      ],
+      "size_policy": "fixed-canvas",
+      "importer": {
+        "spritePivot": "{x: 0.5, y: 0.5}",
+        "spritePixelsToUnits": "100",
+        "spriteBorder": "{x: 79, y: 86, z: 79, w: 75}"
+      },
+      "subject": "主按钮底托",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A simple deep warm-gold button UNDERLAY, one upright rounded near-square (width:height 0.94) frontal plaque, with a thick honey maple gold bevel, restrained dark amber shade along the lower lip, filled muted amber center. The center supports a separately rendered green button; leave it blank and uniform. Nine-slice guide, transparent outside rounded corners. No icon, line, letters, embossing, light rays, pedestal or ornaments.",
+      "export_size": [
+        240,
+        255
+      ],
+      "file": "sprites/joy_play_base.png",
+      "source_size": [
+        240,
+        255
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        2,
+        2,
+        238,
+        253
+      ],
+      "visible_bounds": [
+        2,
+        2,
+        238,
+        253
+      ],
+      "output_bbox_alpha128": [
+        2,
+        2,
+        238,
+        253
+      ],
+      "warnings": [],
+      "sha256": "ec3b0113cf4fd8582f3b7ef295d76bc11bd330c5a9147fe1af883c24c1d9645b"
+    },
+    {
+      "id": "joy_sauce",
+      "group": "界面与场景",
+      "width": 163,
+      "height": 103,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        163,
+        103
+      ],
+      "target_bbox_alpha128": [
+        0,
+        1,
+        163,
+        102
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "星形饼干碟",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A tiny broad ivory saucer with two chunky cinnamon gingerbread star cookies crossed, one edge glazed cream. Warm ceramic gilt edge, low profile about 1.6:1. Three-quarter top view for tabletop decoration. Polished plump forms, no crumbs flying off and no words or background.",
+      "export_size": [
+        163,
+        103
+      ],
+      "file": "sprites/joy_sauce.png",
+      "source_size": [
+        163,
+        103
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        6,
+        0,
+        157,
+        103
+      ],
+      "visible_bounds": [
+        6,
+        0,
+        157,
+        103
+      ],
+      "output_bbox_alpha128": [
+        6,
+        0,
+        157,
+        103
+      ],
+      "warnings": [],
+      "sha256": "1e8f4bf9aa961c9dbeb6d6c0c5c49a1b8d2edb0f230907e6a0b3cf554ef8da64"
+    },
+    {
+      "id": "joy_table",
+      "group": "界面与场景",
+      "width": 1024,
+      "height": 270,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        1024,
+        270
+      ],
+      "target_bbox_alpha128": [
+        10,
+        15,
+        1014,
+        250
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "桌面前沿",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. A single ultra-wide and low wooden toy workbench top/shelf plate, aspect 3.8:1. Straight-on, shallow 3/4 showing just the warm honey maple upper plane, dark green and thin antique gold front lip. Empty surface with a simple smooth rounded elliptical-rectangular silhouette, clean horizontal ends. Transparent outside. No legs, props, words or tools. Broad enough for overlays.",
+      "export_size": [
+        1024,
+        270
+      ],
+      "file": "sprites/joy_table.png",
+      "source_size": [
+        1024,
+        270
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        1024,
+        270
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        1024,
+        270
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        1024,
+        270
+      ],
+      "warnings": [],
+      "sha256": "b28fdf9f1bc5c7d606ea67f773dc5b4a6cf9d69570acd63498c23dae408ba686"
+    },
+    {
+      "id": "joy_title",
+      "group": "界面与场景",
+      "width": 806,
+      "height": 239,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        806,
+        239
+      ],
+      "target_bbox_alpha128": [
+        7,
+        4,
+        799,
+        229
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "标题飘带",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One centered scarlet grosgrain ribbon banner, full width long low landscape aspect 3.37 to 1. Plump gentle arch, sophisticated smooth RED ribbon body and small flipped fishtail folded ends left and right, restrained fine warm-gold piping only along top and bottom. Center 75% of red fabric completely blank clean continuous surface reserved for live title. Isolated on transparent; no glitter, words, embellishments or hanging ornaments.",
+      "export_size": [
+        806,
+        239
+      ],
+      "file": "sprites/joy_title.png",
+      "source_size": [
+        806,
+        239
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        0,
+        0,
+        806,
+        239
+      ],
+      "visible_bounds": [
+        0,
+        0,
+        806,
+        239
+      ],
+      "output_bbox_alpha128": [
+        0,
+        0,
+        806,
+        239
+      ],
+      "warnings": [],
+      "sha256": "c5b189613100b65baf611d6e9afa122c91e2ec1e8aac87262f5440facb9e29e3"
+    },
+    {
+      "id": "joy_turkey",
+      "group": "界面与场景",
+      "width": 396,
+      "height": 305,
+      "alpha": true,
+      "visible_bbox": [
+        0,
+        0,
+        396,
+        305
+      ],
+      "target_bbox_alpha128": [
+        0,
+        0,
+        395,
+        305
+      ],
+      "size_policy": "fixed-canvas",
+      "subject": "桌面雪橇主饰",
+      "generation_tool": "Codex built-in ImageGen",
+      "generation_prompt": "Original mobile casual merge-game Christmas workshop art sprite. Cohesive gently hand-painted 3D-toy finish, upper-left warm soft light, simplified clear silhouette, polished compact forms and thoughtful material-specific highlights. No typography, labels, numbers, watermark, checkerboard or environment. One whimsical small carved wooden Christmas toy sleigh, horizontally dressed in lacquered dark scarlet with curled golden runners, seat holding one compact evergreen sprig and a folded ivory scarf. Bold silhouette, 1.3:1 wider than high. Main tabletop centerpiece for a game, no labels, rider, ground, snow pile or surrounding scene.",
+      "export_size": [
+        396,
+        305
+      ],
+      "file": "sprites/joy_turkey.png",
+      "source_size": [
+        396,
+        305
+      ],
+      "fit": "identity",
+      "source_visible_bounds": [
+        1,
+        0,
+        395,
+        305
+      ],
+      "visible_bounds": [
+        1,
+        0,
+        395,
+        305
+      ],
+      "output_bbox_alpha128": [
+        1,
+        0,
+        395,
+        305
+      ],
+      "warnings": [],
+      "sha256": "7db220b4dfe95892bcd3f5f49a8c39275709fd438701b112722e10f5e783896c"
+    }
+  ]
+}
