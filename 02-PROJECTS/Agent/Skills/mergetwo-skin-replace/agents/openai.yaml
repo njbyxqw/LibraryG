@@ -1,0 +1,4 @@
+interface:
+  display_name: "MergeTwo 正式活动换皮"
+  short_description: "替换正式活动图片，在写入前核对槽位、图册缺件、分层和尺寸"
+  default_prompt: "用 $mergetwo-skin-replace 把这包资源换到当前正式 MergeTwo，先列出缺图、跨组借图和尺寸问题。"

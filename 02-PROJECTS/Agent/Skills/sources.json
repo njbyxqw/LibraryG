@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "role": "LG canonical executable skill library; device discovery entries link here",
   "skills": [
     {
@@ -319,6 +319,23 @@
         ],
         "windows_discovery": "directory junction to LG canonical skill; entry bytes verified; current-chat hot reload unverified",
         "scope": "Generic workflow reviewed; live and offline sample results apply to the named Piggy versions only, not untested products."
+      }
+    },
+    {
+      "name": "mergetwo-skin-replace",
+      "repository": null,
+      "source_path": "mergetwo-skin-replace",
+      "source_ref": null,
+      "source_note": "Original LibraryG workflow for replacing artwork in the existing TileScape MergeTwo activity. Based on the project-owned slot checker and the user-designated Joy 2.7.3 verified-reference atlas. The target worktree owns the executable, slot catalogue and atlas.",
+      "dependencies": [],
+      "environment": [
+        "A TileScape checkout containing Tools/Migration/MergeTwo/check_skin_art.py, its slot catalogue, and the verified Joy atlas",
+        "Python with Pillow for asset inspection and application",
+        "Unity for verifying the actual activity entry and affected screens"
+      ],
+      "files_sha256": {
+        "SKILL.md": "9a4aa15eed127d3dee18c7bcc8a54c6bf6c2fd47645b6c215a2e2e5f8baac0b5",
+        "agents/openai.yaml": "e71aee19adb8443cf31fe4c7dea1828ace256a3d1f519c9d66d1b3f882c257da"
       }
     }
   ],

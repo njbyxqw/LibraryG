@@ -38,3 +38,9 @@ Excalidraw/
 # === Device-local product analysis artifacts ===
 # Large XAPK/APK samples, decoded assets, media exports, and reverse-engineering outputs.
 /06-PRODUCT-ASSETS/
+
+# Local Christmas MergeTwo source packages
+/02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/圣诞二合四版资源包.zip
+/02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/29_小鼠礼物工坊_Simple.zip
+/02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/29_小鼠礼物工坊_Simple/
+/02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/Joy128按使用场景分组.zip
