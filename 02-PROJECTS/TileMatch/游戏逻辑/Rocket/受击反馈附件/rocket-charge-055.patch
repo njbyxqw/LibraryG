@@ -1,0 +1,680 @@
+diff --git a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat
+new file mode 100644
+index 0000000000000000000000000000000000000000..d28408d95b4986f0a12cf5a71723c145bc07b1c0
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat
+@@ -0,0 +1,29 @@
++%YAML 1.1
++%TAG !u! tag:unity3d.com,2011:
++--- !u!21 &2100000
++Material:
++  serializedVersion: 8
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_Name: RocketHitSweep
++  m_Shader: {fileID: 4800000, guid: 752ce6ea906f4d78ab375dd546db675f, type: 3}
++  m_Parent: {fileID: 0}
++  m_ModifiedSerializedProperties: 0
++  m_ValidKeywords: []
++  m_InvalidKeywords: []
++  m_LightmapFlags: 4
++  m_EnableInstancingVariants: 0
++  m_DoubleSidedGI: 0
++  m_CustomRenderQueue: -1
++  stringTagMap: {}
++  disabledShaderPasses: []
++  m_LockedProperties:
++  m_SavedProperties:
++    serializedVersion: 3
++    m_TexEnvs: []
++    m_Ints: []
++    m_Floats: []
++    m_Colors: []
++  m_BuildTextureStacks: []
+diff --git a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat.meta b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat.meta
+new file mode 100644
+index 0000000000000000000000000000000000000000..1d4cd3c595b67bda0b23b20c44c2a06470802228
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.mat.meta
+@@ -0,0 +1,8 @@
++fileFormatVersion: 2
++guid: 3c8067aa1fa0470682ebdbc30318223b
++NativeFormatImporter:
++  externalObjects: {}
++  mainObjectFileID: 2100000
++  userData:
++  assetBundleName:
++  assetBundleVariant:
+diff --git a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader
+new file mode 100644
+index 0000000000000000000000000000000000000000..f7355ec7fe1b187578fa0dded81014bfe295b9ca
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader
+@@ -0,0 +1,57 @@
++Shader "Tile/RocketHitSweep"
++{
++    Properties
++    {
++        [PerRendererData] _MainTex ("Sprite", 2D) = "white" {}
++        [PerRendererData] _SweepBounds ("Local bounds", Vector) = (0,0,1,1)
++        [PerRendererData] _SweepPhase ("Sweep progress, sweep opacity, face flash", Vector) = (0,0,0,0)
++        [PerRendererData] _AlphaTex ("External Alpha", 2D) = "white" {}
++        [PerRendererData] _EnableExternalAlpha ("Enable External Alpha", Float) = 0
++    }
++    SubShader
++    {
++        Tags { "Queue"="Transparent" "RenderType"="Transparent" "CanUseSpriteAtlas"="True" "DisableBatching"="True" }
++        Cull Off ZWrite Off
++        Blend SrcAlpha OneMinusSrcAlpha
++        Pass
++        {
++            HLSLPROGRAM
++            #pragma vertex vert
++            #pragma fragment frag
++            #pragma multi_compile _ ETC1_EXTERNAL_ALPHA
++            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
++
++            TEXTURE2D(_MainTex); SAMPLER(sampler_MainTex);
++            TEXTURE2D(_AlphaTex); SAMPLER(sampler_AlphaTex);
++            float4 _SweepBounds, _SweepPhase;
++            half _EnableExternalAlpha;
++
++            struct Attributes { float3 positionOS : POSITION; float2 uv : TEXCOORD0; };
++            struct Varyings { float4 positionCS : SV_POSITION; float2 uv : TEXCOORD0; float sweepCoord : TEXCOORD1; };
++            Varyings vert(Attributes input)
++            {
++                Varyings o;
++                o.positionCS = TransformObjectToHClip(input.positionOS);
++                o.uv = input.uv;
++                float2 faceUV = (input.positionOS.xy - _SweepBounds.xy) * _SweepBounds.zw;
++                o.sweepCoord = dot(faceUV, float2(0.76, 0.24));
++                return o;
++            }
++
++            half4 frag(Varyings input) : SV_Target
++            {
++                half alpha = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, input.uv).a;
++                #if ETC1_EXTERNAL_ALPHA
++                alpha = lerp(alpha, SAMPLE_TEXTURE2D(_AlphaTex, sampler_AlphaTex, input.uv).r, _EnableExternalAlpha);
++                #endif
++                float offset = abs(input.sweepCoord - lerp(-0.20, 1.20, _SweepPhase.x));
++                half halo = 1.0h - smoothstep(0.035, 0.17, offset);
++                half core = 1.0h - smoothstep(0.012, 0.055, offset);
++                half brightness = 0.55h * halo + 0.45h * core;
++                half opacity = lerp(_SweepPhase.z, 1.0h, brightness * _SweepPhase.y);
++                return half4(1.0h, 1.0h, 1.0h, alpha * opacity);
++            }
++            ENDHLSL
++        }
++    }
++}
+diff --git a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader.meta b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader.meta
+new file mode 100644
+index 0000000000000000000000000000000000000000..83da54bb3f0f1a97d951a5f852ea50191fe8c34a
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/Rocket/Material/RocketHitSweep.shader.meta
+@@ -0,0 +1,9 @@
++fileFormatVersion: 2
++guid: 752ce6ea906f4d78ab375dd546db675f
++ShaderImporter:
++  externalObjects: {}
++  defaultTextures: []
++  nonModifiableTextures: []
++  userData:
++  assetBundleName:
++  assetBundleVariant:
+diff --git a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/TileRocket.prefab b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/TileRocket.prefab
+index c7d6eb324bc227e27952073c4f8728e6ba4cbdbe..74de2cf073129e16167bd8713a1cdf232fb55aac 100644
+--- a/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/TileRocket.prefab
++++ b/client/Assets/Game/TileV2/Res/Game/GameCore/Prefab/TileView/TileRocket.prefab
+@@ -270,6 +270,7 @@ MonoBehaviour:
+   normalBox: {fileID: 6011753462250879780, guid: c48fa10a4a542ad408a465e5148ccc2a, type: 3}
+   luckyBox: {fileID: 7641239141576233427, guid: 53c66110ac8692245a1b882d930fe50b, type: 3}
+   luckyWord: {fileID: 1298969645786886904, guid: c2911e2e97f9e544f893891a20a6931b, type: 3}
++  hitSweepMaterial: {fileID: 2100000, guid: 3c8067aa1fa0470682ebdbc30318223b, type: 2}
+ --- !u!95 &2736778475292100127 stripped
+ Animator:
+   m_CorrespondingSourceObject: {fileID: 307274569121800681, guid: 09b0f45e5d025574ba074594d6c8cce6,
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/Config/Views/ViewActions/Rocket/RocketViewActionConfig.cs b/client/Assets/Game/TileV2/Scripts/GameCore/View/Config/Views/ViewActions/Rocket/RocketViewActionConfig.cs
+index 080e5b0d9de3eb2458cc314ed45fa3aaf442bc5c..124e802e601f9e4f33b1bf6394f9d38eee313862 100644
+--- a/client/Assets/Game/TileV2/Scripts/GameCore/View/Config/Views/ViewActions/Rocket/RocketViewActionConfig.cs
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/Config/Views/ViewActions/Rocket/RocketViewActionConfig.cs
+@@ -13,12 +13,9 @@ namespace Game.TileV2.Scripts.GameCore.View.Config.Views.ViewActions.Rocket
+         public const float MatchLiftHeight = 0.18f;
+         public const float MatchSpread = 0.08f;
+         public const float LuckyBoxLaunchDelay = 0.44f;
+-        public const float HitCompressTime = 0.06f;
+-        public const float HitReboundTime = 0.08f;
+-        public const float HitSettleTime = 0.11f;
+-        public const float HitSquash = 0.15f;
+-        public const float HitTiltDegrees = 7f;
+-        public const float DefaultChainLaunchDelay = 0.25f;
++        internal const float FirstHitBeatTime = 0.27f;
++        internal const float SecondHitBeatTime = 0.23f;
++        public const float DefaultChainLaunchDelay = FirstHitBeatTime + 0.05f + SecondHitBeatTime;
+ 
+         public static float ChainLaunchDelay { get; private set; } = DefaultChainLaunchDelay;
+         internal static RocketViewActionConfig ForNewAttack { get; private set; } = new();
+@@ -68,7 +65,7 @@ namespace Game.TileV2.Scripts.GameCore.View.Config.Views.ViewActions.Rocket
+         public float chainScaleUpDuration = 0.12f;
+         public float reverseChainSquashAmount = 0.10f;
+         public float chainDepartureInTiles = 0.33f;
+-        public float chainMinFlightDuration = 0.42f;
++        public float chainMinFlightDuration = 0.48f;
+         public float chainMaxFlightDuration = 0.56f;
+ 
+         internal float GetChainFlightDuration(TileData source, AttackWaveData wave, int targetIndex)
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs
+new file mode 100644
+index 0000000000000000000000000000000000000000..e31928673469927cd566f67bf3766892bd1e2e9c
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs
+@@ -0,0 +1,175 @@
++using DG.Tweening;
++using Game.TileV2.Scripts.GameCore.View.Config.Views.ViewActions.Rocket;
++using UnityEngine;
++
++namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.Tile.Rocket
++{
++    public partial class RocketTileView
++    {
++        [SerializeField] private Material hitSweepMaterial;
++
++        private static readonly int SweepBounds = Shader.PropertyToID("_SweepBounds");
++        private static readonly int SweepPhase = Shader.PropertyToID("_SweepPhase");
++        private static readonly Vector2 ChargedScale = new(1.06f, 1.04f);
++        private static readonly Vector2 FirstPeak = new(1.25f, 1.18f);
++        private static readonly Vector2 SecondPeak = new(1.42f, 1.32f);
++
++        private Tween _firstHitBeat;
++        private SpriteRenderer _hitSweep;
++        private MaterialPropertyBlock _sweepProperties;
++        private Vector3 _restScale;
++        private Quaternion _restRotation;
++        private float _hitTilt;
++        private float _firstProgress;
++        private float _remainingFirstTime;
++        private float _secondStartTime;
++        private float _handoffDuration;
++        private bool _hitActive;
++        private bool _pausedHitAnimator;
++        private bool _keepAnimatorState;
++
++        internal void BeginBoardHit(Vector2 incoming)
++        {
++            if (_hitActive || !VisualTransform)
++            {
++                return;
++            }
++            _hitActive = true;
++            _restScale = VisualTransform.localScale;
++            _restRotation = VisualTransform.localRotation;
++            _hitTilt = -Vector2.Dot(incoming, VisualTransform.right) * 5f;
++            // 默认牌面 Animator 也会写 VisualTransform 的缩放。
++            _pausedHitAnimator = animator && animator.enabled;
++            if (_pausedHitAnimator)
++            {
++                _keepAnimatorState = animator.keepAnimatorStateOnDisable;
++                animator.keepAnimatorStateOnDisable = true;
++                animator.enabled = false;
++            }
++            PrepareHitSweep();
++            SetBeat(0f, false);
++            _firstHitBeat = DOVirtual.Float(0f, 1f, RocketViewActionConfig.FirstHitBeatTime, p =>
++            {
++                _firstProgress = p;
++                SetBeat(p, false);
++            }).SetEase(Ease.Linear).SetAutoKill(false).SetLink(gameObject, LinkBehaviour.KillOnDisable);
++        }
++
++        internal void BeginHitHandoff(float duration)
++        {
++            _firstHitBeat.Kill();
++            _firstHitBeat = null;
++            _handoffDuration = duration;
++            float remaining = (1f - _firstProgress) * RocketViewActionConfig.FirstHitBeatTime;
++            float second = RocketViewActionConfig.SecondHitBeatTime;
++            float fit = Mathf.Min(1f, duration / (remaining + second));
++            _remainingFirstTime = remaining * fit;
++            _secondStartTime = duration - second * fit;
++        }
++
++        // 返回最后一次回缩的进度，弹体用同一个进度从牌心长出。
++        internal float UpdateHitHandoff(float elapsed)
++        {
++            if (!_hitActive)
++            {
++                return 0f;
++            }
++            if (elapsed < _remainingFirstTime)
++            {
++                SetBeat(Mathf.Lerp(_firstProgress, 1f, elapsed / _remainingFirstTime), false);
++                return 0f;
++            }
++            float secondProgress = Mathf.InverseLerp(_secondStartTime, _handoffDuration, elapsed);
++            return SetBeat(secondProgress, true);
++        }
++
++        private float SetBeat(float progress, bool second)
++        {
++            float peakAt = second ? 0.40f : 0.48f;
++            Vector2 peak = second ? SecondPeak : FirstPeak;
++            float rise = Mathf.SmoothStep(0f, 1f, progress / peakAt);
++            float release = Mathf.SmoothStep(0f, 1f, (progress - peakAt) / (1f - peakAt));
++            Vector2 scale = Vector2.Lerp(second ? ChargedScale : Vector2.one, peak, rise);
++            scale = Vector2.Lerp(scale, second ? Vector2.zero : ChargedScale, release);
++            VisualTransform.localScale = Vector3.Scale(_restScale, new Vector3(scale.x, scale.y, 1f));
++            VisualTransform.localRotation = _restRotation * Quaternion.Euler(0f, 0f,
++                _hitTilt * rise * (1f - release) * (second ? -0.45f : 1f));
++            if (_hitSweep && _hitSweep.enabled)
++            {
++                // 两次膨胀各闪白一次，峰间回到原色；较窄的第二次闪光贴近出弹。
++                float flashWidth = second ? 0.32f : 0.38f;
++                float flash = Mathf.SmoothStep(0f, 1f, 1f - Mathf.Abs(progress - peakAt) / flashWidth);
++                _sweepProperties.SetVector(SweepPhase, new Vector4(
++                    Mathf.Clamp01(progress / (2f * peakAt)), second ? 0.68f : 0.42f,
++                    flash * (second ? 0.84f : 0.56f), 0f));
++                _hitSweep.SetPropertyBlock(_sweepProperties);
++            }
++            return release;
++        }
++
++        private void PrepareHitSweep()
++        {
++            var surface = background && background.enabled && background.gameObject.activeInHierarchy ? background : plainBackground;
++            if (!hitSweepMaterial || !surface || !surface.enabled || !surface.gameObject.activeInHierarchy || !surface.sprite)
++            {
++                return;
++            }
++            if (!_hitSweep)
++            {
++                var light = new GameObject("Rocket Hit Sweep");
++                _hitSweep = light.AddComponent<SpriteRenderer>();
++                _sweepProperties = new MaterialPropertyBlock();
++            }
++            var t = _hitSweep.transform;
++            t.SetParent(surface.transform, false);
++            t.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
++            t.localScale = Vector3.one;
++            _hitSweep.gameObject.layer = surface.gameObject.layer;
++            _hitSweep.sprite = surface.sprite;
++            _hitSweep.drawMode = surface.drawMode;
++            _hitSweep.size = surface.size;
++            _hitSweep.flipX = surface.flipX;
++            _hitSweep.flipY = surface.flipY;
++            _hitSweep.maskInteraction = surface.maskInteraction;
++            _hitSweep.sharedMaterial = hitSweepMaterial;
++            _hitSweep.sortingLayerID = surface.sortingLayerID;
++            _hitSweep.sortingOrder = Mathf.Max(surface.sortingOrder, Icon ? Icon.sortingOrder : surface.sortingOrder) + 1;
++            Bounds bounds = _hitSweep.localBounds;
++            _sweepProperties.SetVector(SweepBounds, new Vector4(bounds.min.x, bounds.min.y,
++                1f / Mathf.Max(0.0001f, bounds.size.x), 1f / Mathf.Max(0.0001f, bounds.size.y)));
++            _hitSweep.enabled = true;
++        }
++
++        internal void ResetBoardHit()
++        {
++            if (!_hitActive)
++            {
++                return;
++            }
++            _hitActive = false;
++            _firstHitBeat.Kill();
++            _firstHitBeat = null;
++            _firstProgress = 0f;
++            if (_hitSweep)
++            {
++                _hitSweep.enabled = false;
++            }
++            if (VisualTransform)
++            {
++                VisualTransform.localScale = _restScale;
++                VisualTransform.localRotation = _restRotation;
++            }
++            if (_pausedHitAnimator && animator)
++            {
++                animator.enabled = true;
++                animator.keepAnimatorStateOnDisable = _keepAnimatorState;
++            }
++            _pausedHitAnimator = false;
++        }
++
++        private void OnDisable()
++        {
++            ResetBoardHit();
++        }
++    }
++}
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs.meta b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs.meta
+new file mode 100644
+index 0000000000000000000000000000000000000000..a22e8de3bf1fcfad87266367c13ff3fe99c0d514
+--- /dev/null
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.HitFeedback.cs.meta
+@@ -0,0 +1,2 @@
++fileFormatVersion: 2
++guid: 0162dcbf59374e3fa9feb305ece83b55
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.cs b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.cs
+index b41dedd30bf72bbade0f60f98c273d177c5e625e..d9977cf83de397b6ccbd0a9f43e4833071e8b0f5 100644
+--- a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.cs
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/Tile/Rocket/RocketTileView.cs
+@@ -9,7 +9,7 @@ using UnityEngine.Serialization;
+ 
+ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.Tile.Rocket
+ {
+-    public class RocketTileView : TileView
++    public partial class RocketTileView : TileView
+     {
+         
+         [SerializeField] 
+@@ -21,7 +21,6 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.Tile.Rocket
+         [SerializeField] internal Animator luckyWord;
+ 
+         private Sequence _barMerge;
+-        private Sequence _hitFeedback;
+         private EntityVisibility _visibility1;
+         private bool _inPile1;
+         private bool _shouldSuppressSpecialPresentation;
+@@ -63,46 +62,9 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.Tile.Rocket
+             }
+         }
+ 
+-        internal async UniTask PlayHitFeedback(Vector2 incoming, CancellationToken token)
+-        {
+-            _hitFeedback.Kill();
+-            var face = VisualTransform;
+-            var scale = face.localScale;
+-            var rotation = face.localRotation;
+-            float tilt = -Vector2.Dot(incoming, face.right) * RocketViewActionConfig.HitTiltDegrees;
+-
+-            void Apply(float strength)
+-            {
+-                float squash = strength * RocketViewActionConfig.HitSquash;
+-                face.localScale = Vector3.Scale(scale, new Vector3(1f + squash, 1f - squash, 1f));
+-                face.localRotation = rotation * Quaternion.Euler(0f, 0f, tilt * strength);
+-            }
+-
+-            _hitFeedback = DOTween.Sequence().SetLink(gameObject, LinkBehaviour.KillOnDisable);
+-            _ = _hitFeedback.Append(DOVirtual.Float(0f, 1f, RocketViewActionConfig.HitCompressTime, Apply)
+-                .SetEase(Ease.OutQuad));
+-            _ = _hitFeedback.Append(DOVirtual.Float(1f, -0.5f, RocketViewActionConfig.HitReboundTime, Apply)
+-                .SetEase(Ease.OutQuad));
+-            _ = _hitFeedback.Append(DOVirtual.Float(-0.5f, 0f, RocketViewActionConfig.HitSettleTime, Apply)
+-                .SetEase(Ease.OutCubic));
+-            try
+-            {
+-                await _hitFeedback.ToUniTask(TweenCancelBehaviour.KillAndCancelAwait, token);
+-            }
+-            finally
+-            {
+-                _hitFeedback = null;
+-                if (face)
+-                {
+-                    face.localScale = scale;
+-                    face.localRotation = rotation;
+-                }
+-            }
+-        }
+-
+         public override void OnDisposed()
+         {
+-            _hitFeedback.Kill();
++            ResetBoardHit();
+             var barMerge = _barMerge;
+             _barMerge = null;
+             barMerge.Kill();
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketFlightAction.cs b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketFlightAction.cs
+index 283423dd3ab9d5ea4b94d1d33954ecac4783f310..189a53feae2b62da080d43213d8ed356c57ea4b1 100644
+--- a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketFlightAction.cs
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketFlightAction.cs
+@@ -47,13 +47,13 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+ 
+             _particle.SetPosition(start).SetScale(Vector3.one);
+             Face(_particle.ParticleSystem.transform, target - start);
++            PlayBody();
+             PlayExhaust();
+         }
+ 
+-        private void PlayExhaust()
++        private void PlayBody()
+         {
+-            var root = _particle.ParticleSystem;
+-            var spine = root.GetComponent<SkeletonAnimation>();
++            var spine = _particle.ParticleSystem.GetComponent<SkeletonAnimation>();
+             if (spine)
+             {
+                 spine.Initialize(false);
+@@ -63,6 +63,11 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+                 spine.Update(0f);
+                 spine.LateUpdate();
+             }
++        }
++
++        private void PlayExhaust()
++        {
++            var root = _particle.ParticleSystem;
+             root.Play(true);
+             var trail = root.GetComponentInChildren<TrailRenderer>(true);
+             if (trail)
+@@ -73,17 +78,57 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+             }
+         }
+ 
++        internal void BeginEmergence(SourcePose source)
++        {
++            if (!HasParticle())
++            {
++                _particle = ParticlesController.PlayParticle("RocketEffect");
++                if (!HasParticle())
++                {
++                    return;
++                }
++            }
++            _chainStartScale = source.Scale;
++            _particle.SetPosition((Vector2)source.Position).SetScale(Vector3.zero);
++            var root = _particle.ParticleSystem;
++            Face(root.transform, source.Rotation * Vector3.right);
++            root.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
++            // 仅运行不可见的循环根粒子，以免预热期间被粒子池回收。
++            root.Play(false);
++            var trail = root.GetComponentInChildren<TrailRenderer>(true);
++            if (trail)
++            {
++                trail.emitting = false;
++                trail.Clear();
++            }
++            PlayBody();
++        }
++
++        internal void SetEmergence(float progress)
++        {
++            if (HasParticle())
++            {
++                _particle.SetScale(GetChainScale(0f) * progress);
++            }
++        }
++
+         internal RocketFlightPath PrepareChainPath(SourcePose source, Vector2 target, float bend, float tileHeight)
+         {
+             Vector3 forward = source.Rotation * Vector3.right;
+-            PreparePrimary(source.Position, source.Position + forward, false);
+             if (!HasParticle())
+             {
+-                return null;
++                _particle = ParticlesController.PlayParticle("RocketEffect");
++                if (!HasParticle())
++                {
++                    return null;
++                }
++                PlayBody();
+             }
+             _chainStartScale = source.Scale;
+             _isReverseChain = Vector2.Dot(forward, target - (Vector2)source.Position) < 0f;
+-            _particle.SetScale(Vector3.one * _chainStartScale);
++            _particle.SetPosition((Vector2)source.Position).SetScale(GetChainScale(0f));
++            Face(_particle.ParticleSystem.transform, forward);
++            PlayExhaust();
+             return RocketFlightPath.Chain(source.Position, target, forward,
+                 tileHeight * _config.chainDepartureInTiles, bend);
+         }
+diff --git a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketViewAction.cs b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketViewAction.cs
+index 67488de4e04ab82753bb2a586792995d2e581982..bb1a4ffcf198a45095b982f692ba48d10076407b 100644
+--- a/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketViewAction.cs
++++ b/client/Assets/Game/TileV2/Scripts/GameCore/View/GameView/Views/ViewActions/Rocket/RocketViewAction.cs
+@@ -31,6 +31,7 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+         private RocketTargetLocks _locks;
+         private readonly Dictionary<AttackTargetData, RocketFlightAction> _flights = new();
+         private readonly Dictionary<long, RocketFlightAction.SourcePose> _chainSources = new();
++        private readonly Dictionary<TileData, RocketTileView> _hitTiles = new();
+         private readonly HashSet<AttackWaveData> _startedWaves = new();
+         private readonly Queue<UniTask> _waves = new();
+ 
+@@ -82,6 +83,14 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+                     flight.Release();
+                 }
+                 _flights.Clear();
++                foreach (var pair in _hitTiles)
++                {
++                    if (pair.Value && pair.Value.TileData == pair.Key)
++                    {
++                        pair.Value.ResetBoardHit();
++                    }
++                }
++                _hitTiles.Clear();
+                 _chainSources.Clear();
+                 _startedWaves.Clear();
+                 _rocketData = null;
+@@ -207,7 +216,7 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+                 float delay = RocketViewActionConfig.ChainLaunchDelay;
+                 if (delay > 0f)
+                 {
+-                    await Delay(delay, token);
++                    await PlayHitHandoff(boardRockets, delay, token);
+                 }
+                 foreach (var target in boardRockets)
+                 {
+@@ -400,20 +409,31 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+             var targetData = target.Tile;
+             bool isLive = TryGetTileState(targetData, out var tileState);
+             var targetView = GetTargetView(targetData);
++            bool isBoardRocket = isLive && tileState == TileState.InBoard && targetData.TileType == TileType.Rocket;
++            var rocket = targetView as RocketTileView;
++            bool animateHit = isBoardRocket && rocket && rocket.isActiveAndEnabled && rocket.VisualTransform;
+             if (isLive && targetView)
+             {
+                 _viewController.Proxy.SoundSystemPlaySound(SoundConst.SFX_rocket_boom);
+                 HapticsHub.Instance.DoHaptic(HapticsTypes.Light);
+-                var particle = ParticlesController.PlayParticle("eff_rocketBomb");
+-                particle?.SetDuration(0.8f).SetPosition(targetView.VisualTransform.position);
++                if (!animateHit)
++                {
++                    var particle = ParticlesController.PlayParticle("eff_rocketBomb");
++                    particle?.SetDuration(0.8f).SetPosition(targetView.VisualTransform.position);
++                }
+             }
+ 
+             _locks.Release(targetData);
+-            if (isLive && tileState == TileState.InBoard && targetData.TileType == TileType.Rocket)
++            if (isBoardRocket)
+             {
+-                if (targetView is RocketTileView rocketView)
++                if (animateHit)
+                 {
+-                    rocketView.PlayHitFeedback(incoming, token).Forget();
++                    if (rocket.Icon && rocket.Icon.sprite)
++                    {
++                        _chainSources[targetData.Id] = new RocketFlightAction.SourcePose(rocket.Icon);
++                    }
++                    _hitTiles[targetData] = rocket;
++                    rocket.BeginBoardHit(incoming);
+                 }
+                 boardRockets.Add(target);
+                 return;
+@@ -421,6 +441,76 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+             DestroyTarget(target, token);
+         }
+ 
++        private async UniTask PlayHitHandoff(List<AttackTargetData> hits, float delay, CancellationToken token)
++        {
++            var handoffs = new List<(TileData Source, RocketTileView View, RocketFlightAction Flight)>(hits.Count);
++            foreach (var hit in hits)
++            {
++                var source = hit.Tile;
++                if (!_hitTiles.TryGetValue(source, out var view) || !view || view.TileData != source || !view.isActiveAndEnabled)
++                {
++                    continue;
++                }
++                view.BeginHitHandoff(delay);
++                RocketFlightAction flight = PrepareEmergingFlight(source);
++                handoffs.Add((source, view, flight));
++            }
++
++            if (handoffs.Count == 0)
++            {
++                await Delay(delay, token);
++                return;
++            }
++
++            void Sample(float elapsed)
++            {
++                if (token.IsCancellationRequested || !_viewController || _viewController.CurrentGameData != _gameData)
++                {
++                    return;
++                }
++                foreach (var handoff in handoffs)
++                {
++                    if (handoff.View && handoff.View.TileData == handoff.Source)
++                    {
++                        float emergence = handoff.View.UpdateHitHandoff(elapsed);
++                        handoff.Flight?.SetEmergence(emergence);
++                    }
++                }
++            }
++
++            await DOVirtual.Float(0f, delay, delay, Sample).SetEase(Ease.Linear)
++                .SetLink(_viewController.gameObject).ToUniTask(TweenCancelBehaviour.KillAndCancelAwait, token);
++            EnsurePlaybackActive(token);
++        }
++
++        private RocketFlightAction PrepareEmergingFlight(TileData source)
++        {
++            if (!_chainSources.TryGetValue(source.Id, out var pose))
++            {
++                return null;
++            }
++            foreach (var wave in _rocketData.Waves)
++            {
++                if (!wave.IsChainWave || _startedWaves.Contains(wave))
++                {
++                    continue;
++                }
++                for (int i = 0; i < wave.Targets.Count; i++)
++                {
++                    var target = wave.Targets[i];
++                    if (RocketAttackInput.GetLaunchSourceTile(wave, i) == source &&
++                        GetTargetView(target.Tile) && TryGetTileState(target.Tile, out _))
++                    {
++                        // 同源多发在牌心只显出一个弹体，齐射时才分开。
++                        var flight = GetFlight(target);
++                        flight.BeginEmergence(pose);
++                        return flight;
++                    }
++                }
++            }
++            return null;
++        }
++
+         private void DestroyTarget(AttackTargetData target, CancellationToken token)
+         {
+             EnsurePlaybackActive(token);
+@@ -430,7 +520,8 @@ namespace Game.TileV2.Scripts.GameCore.View.GameView.Views.ViewActions.Rocket
+                 var targetView = GetTargetView(targetData);
+                 if (targetView)
+                 {
+-                    if (targetData.TileType == TileType.Rocket && targetView.Icon && targetView.Icon.sprite)
++                    if (targetData.TileType == TileType.Rocket && !_hitTiles.ContainsKey(targetData) &&
++                        targetView.Icon && targetView.Icon.sprite)
+                     {
+                         _chainSources[targetData.Id] = new RocketFlightAction.SourcePose(targetView.Icon);
+                     }

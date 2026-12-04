@@ -32,6 +32,7 @@ LG 是个人技能的正文维护与执行读取源。现收录本机两个个�
 | 包体、二进制、反编译与运行证据分析 | [reverse-engineer-anything/SKILL.md](reverse-engineer-anything/SKILL.md) | REA MCP/CLI、任务所需分析引擎 | 原有六份参考文件已收录；注册、引擎和系统支持按设备核对，普通源码阅读不触发 REA |
 | 蓝湖到 Unity 正式 UI 接入 | [lanhu-unity-import/SKILL.md](lanhu-unity-import/SKILL.md) | Python 3.9+ 标准库；目标设备另需蓝湖读取与 Unity 验收能力 | 原始标注与手动切图→显式映射→预演/应用/回滚，保留业务绑定；静态验证不能代替运行验收 |
 | 二合活动资源规范 | [merge-theme-art/SKILL.md](merge-theme-art/SKILL.md) | 规范审核可直接读取模板；出图时使用图像工具及 Python / Pillow | 默认梳理清单和严格规格，明确要求设计主题时交文字方案，明确要求出图时生成指定素材 |
+| 正式 MergeTwo 交付包检查与原位换图 | [mergetwo-skin-replace/SKILL.md](mergetwo-skin-replace/SKILL.md) | 目标 TileScape 工作树的换皮检查器、槽位清单、Python 和 Pillow | 收到新素材后对照指定图册检查整套或局部缺件、缺层和尺寸，按本轮授权应用并从正式活动验收 |
 
 ## Agent 直接执行协议
 
