@@ -17,7 +17,7 @@ tags: [INBOX, LibraryG, MOC]
 
 | 任务卡 | 状态 | 下一步 | 关联 |
 |---|---|---|---|
-| [[00-INBOX/2026-12-01 - Windows 竞品拆解与版本跟进自动化\|Windows 竞品拆解与版本跟进自动化]] | 待办 | 在 Windows 核对样本和 MuMu，跑通一次版本差分和一次同版采样 | [[02-PROJECTS/产品分析/任务-竞品调研体系建设与持续维护\|竞品调研长期任务]] |
+| [[00-INBOX/2026-12-01 - LG对话命名与INBOX定期巡检]] | 方案（暂缓） | 待用户主动重提，目前按需使用命名技能 | [[02-PROJECTS/Agent/Skills/name-project-chats/SKILL]] |
 | [[00-INBOX/2026-10-16 - WorkBuddy MT MagicBox状态审查|WorkBuddy MT MagicBox 状态审查]] | 待派发 | 派到 WorkBuddy MT `meatloaf_client`；返回后由 Codex 验收 | [[00-INBOX/2026-10-16 - TileMatch障碍里牌状态梳理派发与进度|障碍梳理父任务]] |
 | [[00-INBOX/2026-10-16 - WorkBuddy MT Flip-JokerFlip状态审查|WorkBuddy MT Flip-JokerFlip 状态审查]] | 完成（有修正验收） | 下一组需另建任务卡；本轮不自动连续派发 | [[00-INBOX/2026-10-16 - TileMatch障碍里牌状态梳理派发与进度|障碍梳理父任务]] |
 | [[00-INBOX/2026-10-16 - TileMatch障碍里牌状态梳理派发与进度|TileMatch 障碍里牌状态梳理派发与进度]] | 进行中（单任务闭环） | Flip / JokerFlip 已验收；下一组需另建可见任务卡及正式任务 ID | [[02-PROJECTS/TileMatch/游戏逻辑/局内障碍/障碍里牌状态矩阵与审查计划|状态矩阵主档]] |
@@ -30,6 +30,12 @@ tags: [INBOX, LibraryG, MOC]
 | [[00-INBOX/2026-09-20 - 开屏视频买量承接功能需求方案|开屏视频（买量承接）功能需求方案]] | historical / archive candidate | 保留买量目标和异常边界；当前功能行为、数据口径和后续拆分以长期主档为准 | [[02-PROJECTS/TileScape/游戏逻辑/任务-买量承接与章节拆分长期任务|TS 长期主档]]；未经确认不物理归档 |
 | [[00-INBOX/2026-09-20 - Chapter0前期剧情临时资源需求|Chapter0 前期剧情临时资源需求]] | 已替代 / 保留参考 | 仅在当前可配置视频方案确认后，判断其中 Prefab 资源接口是否复用 | 固定 L1/L2 剧情假设已失效；不得直接作为美术待办执行 |
 | [[00-INBOX/章节0前期剧情 × Tile玩法承接完整方案|章节 0 前期剧情 × Tile 玩法承接完整方案]] | historical / needs-review | 如需复用，先补来源、目标、验收条件并与当前配置方案对位 | 固定剧情原始材料；不作为当前 TS 任务卡 |
+
+## 已完成的执行交接
+
+| 任务卡 | 状态 | 后续入口 | 关联 |
+|---|---|---|---|
+| [[00-INBOX/2026-12-01 - Windows 竞品拆解与版本跟进自动化\|Windows 竞品拆解与版本跟进自动化]] | 完成（Windows 试点） | 8 版入库，APKPure 已接入；39781 → 39933 差分及 40700 现场采样已验收；[[02-PROJECTS/产品分析/Royal Match/Windows持续产品分析流程\|本机收件入口]] | [[02-PROJECTS/产品分析/任务-竞品调研体系建设与持续维护\|竞品调研长期任务]] |
 
 ## 已归档的历史工作区
 

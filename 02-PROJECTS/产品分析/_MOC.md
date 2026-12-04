@@ -25,13 +25,15 @@ aliases:
 | [[02-PROJECTS/产品分析/Match Villains/整体框架初扫-7315\|Match Villains]] | 系统框架、活动流程、数值与策略 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/_MOC\|Piggy Kingdom]] | 首关与首次建造、Merge 系列活动、排期和界面 |
 | [[02-PROJECTS/产品分析/Resort Match/_MOC\|Resort Match]] | 剧情相册、照片解锁和逐页奖励 |
-| [[02-PROJECTS/产品分析/Royal Match/_MOC\|Royal Match]] | 关卡与主场景、弹窗编排、活动和运营配置 |
+| [[02-PROJECTS/产品分析/Royal Match/_MOC\|RoyalMatch调研]] | [[02-PROJECTS/产品分析/Royal Match/任务-RoyalMatch持续调研\|RoyalMatch调研持续任务]] · 版本差分、实机采样、关卡、活动与运营配置 |
 | [[02-PROJECTS/产品分析/Tile Family/_MOC\|Tile Family（TF）]] | 系统与活动框架、关卡回流、广告和礼包 |
 | [[02-PROJECTS/产品分析/Tile Yard/_MOC\|Tile Yard]] | 关内道具、障碍、滑动规则；动画参数、缩放速度曲线和命中反馈 |
 | [[02-PROJECTS/产品分析/Tile Kingdom/资源与逻辑分析总览-1.58\|Tile Kingdom]] | 资源与逻辑总览、Tile Temple 和弹窗框架 |
 | [[02-PROJECTS/产品分析/Toy Story Drop/Collection内容拆解-1.20.0\|Toy Story Drop（玩具总动员大世界）]] | Collection 的四个页签、套组、背包与成就 |
 
 ## 进度与方法
+
+- [[02-PROJECTS/产品分析/Royal Match/Windows持续产品分析流程|Windows 执行流程]] · Android 版本投递、逐版差分和同版场景采样。
 
 - [[02-PROJECTS/产品分析/任务-竞品调研体系建设与持续维护#近期任务盘点|近期任务盘点]] · 交付物、待验证项和后续队列。
 - [[02-PROJECTS/产品分析/方法-竞品模块分析与持续维护|分析方法与工具]] · [[02-PROJECTS/产品分析/资源目录规范|资源目录规范]]。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android模拟器跳关"
+  short_description: "在用户明确授权的本机调研环境中备份并修改Android游戏主线进度，核验冷启动和保存"
+  default_prompt: "用 $android-level-jump 在我拥有或明确获授权的本机调研／测试环境中，将指定Android游戏跳到目标关卡。先核对已有授权和该产品的存档格式，备份后只改必要主线字段，再冷启动并回读保存验证。"

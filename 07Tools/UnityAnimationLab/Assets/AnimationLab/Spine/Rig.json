@@ -1,0 +1,79 @@
+{
+  "skeleton": {
+    "hash": "5cea93e5a1920d3c0797",
+    "spine": "4.2.0",
+    "x": -128,
+    "y": 0,
+    "width": 256,
+    "height": 256,
+    "images": "./images/"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "body",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "Hull",
+      "bone": "body",
+      "attachment": "Hull"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Hull": {
+          "Hull": {
+            "width": 256,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "hover": {
+      "bones": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.6,
+              "x": 0,
+              "y": 14
+            },
+            {
+              "time": 1.2,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "rotate": [
+            {
+              "time": 0,
+              "value": -4
+            },
+            {
+              "time": 0.6,
+              "value": 4
+            },
+            {
+              "time": 1.2,
+              "value": -4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

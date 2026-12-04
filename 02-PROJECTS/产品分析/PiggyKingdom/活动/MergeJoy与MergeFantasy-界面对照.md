@@ -39,6 +39,8 @@ Fantasy 实拍 Progress 的 5/10/15 工具档显示免费工具各 ×1，VIP 分
 
 [[02-PROJECTS/产品分析/PiggyKingdom/assets/merge-interface/merge-joy51-fantasy42.webp|早期配置示意图]]
 
+12/01 用户补发的 [Fantasy 农场主棋盘原图](../assets/merge-interface/fantasy-farm-phone.png)已归档并嵌入离线对照台。画面可读 4/26、3d 21h、工具 0；葡萄地块、葡萄产物和厨师火鸡与既有农场主题记录相符。2.7.4 的场景 11 另有自己的配置行、资源编号和本地化键，截图无法单独定出版本或期号。通行证、帮助页沿用上表的历史实拍链接。
+
 ## 证据路径
 
 - 帮助文案核对 `language_english` 的 `mergemini_guide_step1–3`、`mergeani_guide_step1–4` 和场景 11 变体。Joy 帮助页的主题资源加载见 `MergeminiGuideView_Asm.SetSceneTheme`（`0x060015A1`）。

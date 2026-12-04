@@ -1,0 +1,69 @@
+{
+  "skeleton": {
+    "name": "Rocket",
+    "width": 256,
+    "height": 256
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "body",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "Hull",
+      "bone": "body",
+      "attachment": "Hull"
+    }
+  ],
+  "attachments": {
+    "Hull": {
+      "width": 256,
+      "height": 256
+    }
+  },
+  "animations": [],
+  "custom_animations": {
+    "hover": {
+      "bones": {
+        "body": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.6,
+              "x": 0,
+              "y": 14
+            },
+            {
+              "time": 1.2,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "rotate": [
+            {
+              "time": 0,
+              "angle": -4
+            },
+            {
+              "time": 0.6,
+              "angle": 4
+            },
+            {
+              "time": 1.2,
+              "angle": -4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

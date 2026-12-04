@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "role": "LG canonical executable skill library; device discovery entries link here",
   "skills": [
     {
@@ -291,6 +291,34 @@
         "scripts/preview_board.py": "c0b8f77c8c97f24bd092c7abf1c023fc61a5d1d4e7586d0fe824c8904228ca55",
         "scripts/preview_ui.py": "05a013afc5eec42dcdbd35ff4a470b9459e704354b95a31fdce2417b47dd2ed3",
         "scripts/reference.py": "523f0ba07fab7c5bdd65faa00605b5a6e0a3169e81e4624ac3dafcf027be8296"
+      }
+    },
+    {
+      "name": "android-level-jump",
+      "repository": null,
+      "source_path": "android-level-jump",
+      "source_ref": null,
+      "source_note": "Original product-independent Android level-jump workflow, requested 2026-12-01. Piggy is one optional verified adapter; formats and fields for other products must be located independently. No encryption keys or user save data are distributed.",
+      "dependencies": [],
+      "environment": [
+        "ADB and authorized target access; persistence parser and codec chosen per product",
+        "Optional Piggy example helper requires PowerShell 7.2+ and existing local crypto material"
+      ],
+      "files_sha256": {
+        "agents/openai.yaml": "d293075c763e3e44aad9e688b303a236a8080ff4a9c5576a2bc4f2a08afdc4fc",
+        "references/piggy-kingdom.md": "0f12b8269e7e5347b1b68279841f9214e5e4927ceea95b283c07742566f81630",
+        "scripts/patch-piggy-level.ps1": "9d360c38e78cc09b07d0035c5deb5abb31901e8946968fdd682c947ebce38ca7",
+        "SKILL.md": "e79c2a65030e81274d9d2eac2e88d115fbca4dad8d65653a53003e4c1716a45a"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "live_sample": "Piggy 2.7.4/204, 53 to 120, cold-start screen and persisted readback",
+        "offline_helper_inputs": [
+          "Piggy 2.7.3 before 40 to 53",
+          "Piggy 2.7.4 before 53 to 120"
+        ],
+        "windows_discovery": "directory junction to LG canonical skill; entry bytes verified; current-chat hot reload unverified",
+        "scope": "Generic workflow reviewed; live and offline sample results apply to the named Piggy versions only, not untested products."
       }
     }
   ],

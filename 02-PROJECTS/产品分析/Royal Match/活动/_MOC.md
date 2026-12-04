@@ -34,6 +34,7 @@ tags: [产品分析, RoyalMatch, 活动, MOC]
 | Dragon Nest | [[02-PROJECTS/产品分析/Royal Match/活动/Dragon Nest/逻辑与配置-38911\|魔法球、伙伴共建与到期]] | 38911 赢关与配方发球、四槽共建、终榜结算 | 同版最终名单、跨活动入账、两类到期库存 |
 | Duke’s Treats | [[02-PROJECTS/产品分析/Royal Match/活动/Duke’s Treats/逻辑与配置-38911\|冷却、跳过及跨期]] | 38911 AB、前三段冷却、自动发奖和到期保留 | 同版胜利减时、扣金币、奖后库存与跨期 |
 | Ocean Odyssey | [[02-PROJECTS/产品分析/Royal Match/活动/Ocean Odyssey/逻辑与配置-38911\|船、首箱与棋盘恢复]] | 38911 主线输赢与船余额、两组随包首奖盘、专用加载及重开 | 同版选档、专用原盘和首箱到账 |
+| Duke’s Fortune | [转盘与余币结算](Duke’s%20Fortune/逻辑与配置-38911.md) | 86 关、转盘与余币结算；五个本版 Bundle、资源键与界面调用 | 同版 Bundle 文件、账号选表、实拍与库存 |
 
 ## 其余中央活动队列
 
@@ -43,7 +44,6 @@ tags: [产品分析, RoyalMatch, 活动, MOC]
 |---|---|
 | 长期进度、通行证、通用 | League、Madness、Super Booster、Invite Friends |
 | 个人/团队竞争 | Kings Cup、Team Battle、Archery Arena、Team Tournament、Propeller Rush、Robot Rivals、Clash of Champions |
-| 连胜/阶段/短周期 | Duke’s Fortune |
 | 支线与独立玩法 | Ancient Adventure、Merge Smith、Short Expedition |
 | 商业化覆盖 | [[02-PROJECTS/产品分析/Royal Match/运营配置/礼包数值与商品目录#38911 的免费领取、付费解锁与恢复\|Ladder Offer]]、Team Offer、Journey Offer、Starfall Offer |
 

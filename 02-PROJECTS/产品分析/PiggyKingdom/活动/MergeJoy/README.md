@@ -20,7 +20,8 @@ tags: [产品分析, PiggyKingdom, MergeJoy, 交接]
 | [[02-PROJECTS/产品分析/PiggyKingdom/活动/MergeJoy/完成到期与结算-2.7.3\|完成与结算专题]] | 最后机会精确条件、BP补领过滤及空列表、暂存与固定1拳套补偿、解锁统计和TS定稿依据 |
 | [资源图册](资源图册-2.7.3.html) | 音乐28／秋季29主链、覆盖、场景、UI、入口、通用奖励链与BP，原始资源拼排，非实拍 |
 | [[02-PROJECTS/产品分析/PiggyKingdom/活动/MergeJoy/尺寸与界面说明-2.7.3\|秋日界面复刻与尺寸]] | 图册新增区域点击说明、原始实拍对照、Play／气泡状态及尺寸开关；原图px与Prefab UI单位分别列出 |
-| [273张Sprite ZIP](assets/package-reference/reference-sprites.zip) | 按Bundle＋path ID保留重名资源，可逐张查看；约12MB |
+| [Joy 已核引用原图 ZIP](Joy已核引用-128项原图.zip) | 当前交付：128 件已核 Joy 预制体引用的 PNG，含文件、对象 ID、节点与哈希。 |
+| [历史包级库存 · 273张Sprite ZIP](assets/package-reference/reference-sprites.zip) | 按Bundle＋path ID保留重名资源，可逐张查看；约12MB |
 | [来源清单](assets/package-reference/source-manifest.json) | 15输入Bundle、下载时间、对象ID、完整本地SHA256与清单31位MD5前缀校验 |
 | [代码证据](assets/package-reference/code-evidence-index.json) | 本轮降级工具、同构建DLL身份、核心方法、关卡奖励链与浮点常量复算 |
 | [配置对照](assets/package-reference/configuration-reference.json) | 原包28场景与缓存30场景；物品、奖励、棋盘等完全相同，仅新增52／53轮映射 |

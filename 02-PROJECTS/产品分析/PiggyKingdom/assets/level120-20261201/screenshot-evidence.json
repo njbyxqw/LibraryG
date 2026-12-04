@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "serial": "127.0.0.1:16416",
+  "package": "com.olleyo.piggy.king.free",
+  "version": "2.7.4",
+  "versionCode": 204,
+  "screenshots": [
+    {
+      "file": "before-level53.png",
+      "source_version_root": "2.7.4",
+      "source_batch": "05-Runtime/20261201-level120",
+      "source_relative_path": "before-screen/screen.png",
+      "evidence_id": "ev_3fd975ba14a3b30c33aa3661f8c82a154a78ad90cf93e77c8d9749670995e0a9",
+      "sha256": "1eb5b75e1efd9bc7b7c35046863f963a3ea6234e8c17632bbeb9a9987767fb6c"
+    },
+    {
+      "file": "after-level120.png",
+      "source_version_root": "2.7.4",
+      "source_batch": "05-Runtime/20261201-level120",
+      "source_relative_path": "after-first-start/screen.png",
+      "evidence_id": "ev_965882cbb21004768d587dae60446b81800034eb645b58eeebf4905b7a629ad9",
+      "sha256": "84ed26235de4d58185f28b5a9f3d90afb07aef4fcd3bdcffec4602cd9803d35d"
+    }
+  ]
+}

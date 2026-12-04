@@ -1,0 +1,259 @@
+{
+  "sample_times": [
+    "2026-12-01T15:28:37+08:00",
+    "2026-12-01T15:28:39+08:00"
+  ],
+  "sample": "MuMu instance 1, Android 2.7.4/204; read-only sequential external cache",
+  "apk_evidence": "ev_fa721ff0d9db747cf29a6d9ee54a5851223da0d1da40cd49e41a6ad9172ab213",
+  "sha256_inputs": {
+    "2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__activityplanconfig.json": "f65f9861a5b290f1218c539b983fb5de51220383706a46c87a370112bc47f935",
+    "2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__activityplanconfig_1.json": "f65f9861a5b290f1218c539b983fb5de51220383706a46c87a370112bc47f935",
+    "2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__activityplanconfig_2.json": "aff0ce5483dee2eaf4e81d00b36042540db7865af9c19ca6833a0ced963b83f1",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activityplanconfig.json": "f65f9861a5b290f1218c539b983fb5de51220383706a46c87a370112bc47f935",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activityplanconfig_1.json": "f65f9861a5b290f1218c539b983fb5de51220383706a46c87a370112bc47f935",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activityplanconfig_2.json": "aff0ce5483dee2eaf4e81d00b36042540db7865af9c19ca6833a0ced963b83f1",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activityplanconfig_3.json": "33be5e608eea26131f3ce50f329af8fde46f894e544432b8e72fdba43f34ad79",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activityplanconfig_4.json": "680c7562bfa8961bbac192228a487f88ce2adec2e8ccccffac1256c89e86f2d8",
+    "2.7.4/05-Runtime/20261201-merge-audit/ActivityPlanConfig.json": "b03ae6a5ba90f2e3b14bc377cd6ead4749715c944d912c468dc39d4f4fc252da",
+    "2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__activitytemplateconfig.json": "d46126ae3e3f49db2569ec208731710d76ac07a61e6483a6df54b945ce191833",
+    "2.7.3/04-ReverseEngineering/merge-fantasy/decrypted-package-defaults/configs__local__activitytemplateconfig_1.json": "368b089baa30087ad60957956c0a9033da58ed0880607aad0eed28c397d7de59",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activitytemplateconfig.json": "307d2cbe940a154a9008cd67bf1503888b7cc49225a897b9db41079d1ba09e58",
+    "2.7.4/04-ReverseEngineering/merge-inventory/activitytemplateconfig_1.json": "8dd4336b63f0819c19d7db8b763516c130510600ea003bb475330eff86a8b099",
+    "2.7.4/05-Runtime/20261201-merge-audit/ActivityTemplateConfig_1.json": "8dd4336b63f0819c19d7db8b763516c130510600ea003bb475330eff86a8b099",
+    "2.7.4/05-Runtime/20261201-merge-audit/ActivityUserInfo_FIXK.txt": "631a10dc7d5ccc298dfd51dbcf4340b5588a4774a5b14c13d65cc26f809cc039",
+    "2.7.4/05-Runtime/20261201-merge-audit/M3.M3AutoPInfo_FIXK.txt": "d8e4814e2011434e5f2c42264467b4a96b2a31aa3c4d12ed3e9cf7a1621889ad",
+    "2.7.4/05-Runtime/20261201-merge-audit/M3.M3SystemOpenInfo_FIXK.txt": "b0b070b5cf03a5c66f9106a9725b8b9ed9da68f02a277ec247efd82043d44d76",
+    "2.7.4/00-Package/base.apk": "379a6c8105cbb114b0f4314145ffcb14cf0010312d53ae2f8641fe57956e0461",
+    "2.7.4/00-Package/split_UnityDataAssetPack.apk": "2b2238cdfccfcdb19db375107c7c9909bc00283b43ba8c224bb913c3c71fe953"
+  },
+  "plan_rows_common": [
+    {
+      "index": "merge2",
+      "group": 11,
+      "priority": 2,
+      "uiPriority": 1,
+      "homePosition": 1,
+      "start_time": "2024-11-25T08:00:00Z",
+      "end_time": "2024-12-02T07:29:59Z",
+      "interval": 1801,
+      "repeat": true
+    },
+    {
+      "index": "mergedig2",
+      "group": 11,
+      "priority": 2,
+      "uiPriority": 1,
+      "homePosition": 1,
+      "start_time": "2024-12-16T08:00:00Z",
+      "end_time": "2024-12-23T07:29:59Z",
+      "interval": 606601,
+      "repeat": true
+    },
+    {
+      "index": "mergemini",
+      "group": 11,
+      "priority": 1,
+      "uiPriority": 1,
+      "homePosition": 1,
+      "start_time": "2024-12-09T08:00:00Z",
+      "end_time": "2024-12-16T07:29:59Z",
+      "interval": 606601,
+      "repeat": true
+    },
+    {
+      "index": "mergeani",
+      "group": 11,
+      "priority": 1,
+      "uiPriority": 1,
+      "homePosition": 1,
+      "start_time": "2023-09-25T08:00:00Z",
+      "end_time": "2023-10-02T07:29:59Z",
+      "interval": 1816201,
+      "repeat": true
+    },
+    {
+      "index": "mergefeed",
+      "group": 11,
+      "priority": 1,
+      "uiPriority": 1,
+      "homePosition": 1,
+      "start_time": "2026-08-10T08:00:00Z",
+      "end_time": "2026-08-17T07:29:59Z",
+      "interval": 1816201,
+      "repeat": true
+    }
+  ],
+  "template_id": {
+    "merge2": 20,
+    "mergedig2": 32,
+    "mergemini": 36,
+    "mergeani": 43,
+    "mergefeed": 49
+  },
+  "runtime_table_names": {
+    "eventplan_config": "ActivityPlanConfig",
+    "eventtemplate_config": "ActivityTemplateConfig_1"
+  },
+  "switches": {
+    "merge2": {
+      "on": "true",
+      "start": "{\"level\": 106, \"day\": 1}",
+      "config": "MergeConfig_1"
+    },
+    "mergedig2": {
+      "on": "false",
+      "start": "{}",
+      "config": "null"
+    },
+    "mergemini": {
+      "on": "false",
+      "start": "{}",
+      "config": "null"
+    },
+    "mergeani": {
+      "on": "false",
+      "start": "{}",
+      "config": "null"
+    },
+    "mergefeed": {
+      "on": "false",
+      "start": "{}",
+      "config": "null"
+    }
+  },
+  "system_open": {
+    "merge2": {
+      "system_name": "merge2",
+      "start_time": 1796025600,
+      "end_time": 1797233399,
+      "round": 78,
+      "status": 1
+    }
+  },
+  "personal_status": {
+    "merge2": {
+      "activity_type_key": 20,
+      "idx": "merge2",
+      "round": -1,
+      "st": 0,
+      "et": 0,
+      "oft": 0
+    },
+    "mergeani": {
+      "activity_type_key": 45,
+      "idx": "mergeani",
+      "round": 0,
+      "st": 0,
+      "et": 0,
+      "oft": 0
+    },
+    "mergemini": {
+      "activity_type_key": 37,
+      "idx": "mergemini",
+      "round": 0,
+      "st": 0,
+      "et": 0,
+      "oft": 0
+    },
+    "mergedig2": {
+      "activity_type_key": 44,
+      "idx": "mergedig2",
+      "round": 0,
+      "st": 0,
+      "et": 0,
+      "oft": 0
+    },
+    "mergefeed": {
+      "activity_type_key": 51,
+      "idx": "mergefeed",
+      "round": 0,
+      "st": 0,
+      "et": 0,
+      "oft": 0
+    }
+  },
+  "candidate_weeks_utc8_by_start": {
+    "2026-11-23": [
+      [
+        "merge2",
+        105
+      ],
+      [
+        "mergemini",
+        52
+      ]
+    ],
+    "2026-11-30": [
+      [
+        "merge2",
+        106
+      ],
+      [
+        "mergedig2",
+        52
+      ],
+      [
+        "mergefeed",
+        5
+      ]
+    ],
+    "2026-12-07": [
+      [
+        "merge2",
+        107
+      ],
+      [
+        "mergemini",
+        53
+      ]
+    ],
+    "2026-12-14": [
+      [
+        "merge2",
+        108
+      ],
+      [
+        "mergedig2",
+        53
+      ],
+      [
+        "mergeani",
+        43
+      ]
+    ],
+    "2026-12-21": [
+      [
+        "merge2",
+        109
+      ],
+      [
+        "mergemini",
+        54
+      ]
+    ],
+    "2026-12-28": [
+      [
+        "merge2",
+        110
+      ],
+      [
+        "mergedig2",
+        54
+      ],
+      [
+        "mergefeed",
+        6
+      ]
+    ]
+  },
+  "phone": {
+    "file": "chick-feast-phone.jpg",
+    "sha256": "74936bf7986752baec1a8bcfe21b537b2a37914863c07da9b347e17e7213c360",
+    "visible": [
+      "Chick Feast",
+      "6d 0h",
+      "Stage: 4/13"
+    ],
+    "capture_time_and_round": "unknown"
+  }
+}

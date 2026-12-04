@@ -1,0 +1,3 @@
+[mcp_servers.unity_animation_lab]
+command = "unity"
+args = ["mcp", "--project-path", "D:/LibraryG/07Tools/UnityAnimationLab"]

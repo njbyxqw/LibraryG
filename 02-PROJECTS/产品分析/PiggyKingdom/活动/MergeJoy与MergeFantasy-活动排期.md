@@ -18,6 +18,8 @@ tags: [产品分析, PiggyKingdom, Merge, 活动排期]
 
 ## 近期日期
 
+五个二合玩法的完整逐周候选、活动 ID 和 12/01 手机／模拟器对照见 [[02-PROJECTS/产品分析/PiggyKingdom/活动/Merge系列活动与历史清单#五个玩法的 ID、开启状态与逐周候选|全系列排期核验]]。下表只列 Joy、Fantasy 两个玩法。
+
 以下场次均为包内推演。每行从首日 16:00 至末日 15:29:59。
 
 Joy 51 与 Fantasy 42 的界面与奖励预览见 [[02-PROJECTS/产品分析/PiggyKingdom/活动/MergeJoy与MergeFantasy-界面对照|界面对照]]。

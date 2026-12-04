@@ -1,0 +1,236 @@
+<style>
+.reportlead{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 22px;background:#193e33;color:white;border-radius:12px}.reportlead h2{margin:0;font-size:clamp(20px,2.1vw,29px)}.reportlead p{margin:4px 0 0;color:#deede3}.reportjump{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0 22px}.reportjump a{padding:4px 11px;border:1px solid var(--line);border-radius:16px;background:white;text-decoration:none;font-variant-numeric:tabular-nums}.edition{scroll-margin-top:10px;margin:0 0 28px;border:1px solid #d1ded4;border-radius:13px;background:white;overflow:hidden;min-width:0}.editionhead{background:#eaf2eb;padding:16px 21px;display:flex;align-items:center;justify-content:space-between;gap:10px}.editionhead h2{font-size:22px;margin:0}.editionhead time,.editionhead small{display:block;color:var(--muted);font-size:12px}.editionhead time{font-weight:600}.editionbody{padding:15px 20px 18px}.editionbody>p{margin:0 0 12px}.levelstrip{display:flex;gap:8px;flex-wrap:wrap;margin:9px 0 16px}.levelstrip span{padding:4px 9px;background:#f1f4ef;border-radius:5px;font-size:12px}.levelstrip b{font-variant-numeric:tabular-nums;font-size:15px;margin-left:5px}.domains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.domain{border:1px solid var(--line);border-radius:9px;padding:11px 14px;min-width:0}.domain h3{color:#1a503a;font-size:17px;margin:0 0 4px}.change{border-top:1px solid #e9ede8;padding:8px 0;overflow-wrap:anywhere}.change:last-child{padding-bottom:2px}.change strong{font-size:14px}.change p{margin:1px 0;font-size:13px;line-height:1.6;color:#40574e}.change .ref{font-size:11px;color:#66796d}.inlinepics{display:flex;flex-wrap:wrap;gap:7px;margin:5px 0}.inlinepics button,.inlinepics a{background:#f2f3ed;border-radius:5px;padding:3px;text-align:center;text-decoration:none;max-width:150px}.inlinepics img{height:62px;width:80px;display:block;object-fit:contain}.inlinepics .land img{width:118px;height:70px}.inlinepics small{display:block;font-size:10px;line-height:1.45;color:#466354}.evidlist{font-size:12px;margin:4px 0}.evidlist summary,.prooflist summary{cursor:pointer;color:#246149}.evidlist button,.prooflist button{color:#235942;text-decoration:underline;text-underline-offset:2px;padding:3px 5px 3px 0;text-align:left;overflow-wrap:anywhere}.prooflist{margin-top:12px;font-size:13px}.prooflist section{margin:5px 0}.prooflist a{margin-right:10px}.reportnotes{font-size:12px;color:var(--muted);margin:9px 0}.reportnotes a{margin-left:5px}
+@media(max-width:820px){.domains{grid-template-columns:1fr}.editionbody{padding:13px}.editionhead{padding:13px}.reportlead{padding:14px}}
+.domaincol{display:grid;gap:14px;align-content:start;min-width:0}.bundleline{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px dotted #e4eae2;padding:3px 0;color:#485b50;font-size:12px}.bundleline .inlinepics{margin:0}.bundleline img{height:38px;width:58px}.bundleline .land img{height:38px;width:64px}.domainlink{color:#246149;font-size:12px;padding:0}.bundleline span{overflow-wrap:anywhere;min-width:0}.domainstats{color:#40634f;background:#f2f6f0;padding:3px 7px;font-size:12px;margin:3px 0 7px}.domainjump{display:flex;gap:12px;flex-wrap:wrap;margin:-6px 0 12px}.domainjump a{font-size:12px;text-underline-offset:3px}.domain{scroll-margin:8px}
+.domains{display:block}.domaincol{display:contents}.domain{padding:0;border:0;border-radius:0;margin:16px 0 0}.domain>h3{margin:0;padding:6px 0;border-bottom:2px solid #63997c}.domainstats{margin:0;padding:4px 0;background:none}.domain>.change{padding:7px 2px;display:grid;grid-template-columns:minmax(132px,18%) minmax(0,1fr);gap:1px 14px;align-items:start}.domain>.change>strong{grid-column:1;grid-row:1 / span 2}.domain>.change>:not(strong){grid-column:2}.domain>.change .featurebody,.domain>.change.feature>strong{grid-row:1}.featurebody h4{font-size:17px;color:#164e38;margin:0 0 8px;line-height:1.45}.domain>.featuredmechanism{background:#f3f7f2;border-left:3px solid #458369;border-radius:5px;padding:12px}.featurebody,.finding>div{min-width:0}.finding{display:grid;grid-template-columns:64px 1fr;gap:7px;margin-bottom:8px;font-size:14px}.finding>b{color:#415c4c}.confidence{display:inline-block;font-size:11px;border-radius:4px;padding:1px 5px;vertical-align:1px}.verified{background:#deecdf;color:#24593c}.inferred{background:#f9e9c7;color:#765421}.unknown{background:#ecece8;color:#58615b}.methodrefs,.autofacts small{font-family:Consolas,monospace;font-size:11px;overflow-wrap:anywhere}.autofacts small{color:#627267}.autoline{font-size:13px;color:#40574e}.autofacts p,.featurebody .mechanote{margin:0 0 3px}.headlines{margin:0 0 13px}.headlines h3{margin:0 0 6px;font-size:14px;color:#315845}.headlines>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:8px}.headlines a{display:block;padding:8px 13px;border-left:3px solid #478568;background:#eaf3eb;border-radius:4px;text-decoration:none}.headlines strong,.headlines a span{display:block}.headlines a span{font-size:13px;color:#335a46}.feature{scroll-margin-top:10px}.domain .bundleline{justify-content:flex-start;gap:12px}
+@media(max-width:690px){.domain>.change{display:block}.domain>.change>strong{display:block;margin-bottom:4px}.finding{grid-template-columns:1fr;gap:2px}.headlines>div{grid-template-columns:1fr}.featurebody h4{font-size:15px}}
+.pairsummary{border-left:3px solid #67927b;background:#f3f6f1;padding:9px 13px;margin:0 0 12px}.pairsummary h3{font-size:15px;margin:0 0 3px;color:#224737}.pairsummary p{margin:3px 0}.pairsummary a{font-size:12px}.briefmeta{font-size:13px;color:#496455;margin-bottom:12px}.briefmeta small{display:block;font-size:11px;margin-top:3px}.briefmeta a,.updatebrief a,.updatebrief summary{color:#38674f}.updatebrief{margin:0 0 14px}.updatebrief h3{font-size:20px;border-bottom:2px solid #5e876c;padding:0 0 5px;margin:0 0 3px}.briefstory{display:flex;align-items:center;gap:14px;border-bottom:1px solid #e4ebe3;padding:9px 0}.briefstory>div:first-child{flex:1}.updatebrief h4{font-size:16px;margin:0 0 3px}.updatebrief h4 span{color:#387653;font-size:13px;margin-right:9px}.updatebrief p{margin:3px 0;line-height:1.65}.briefstory a,.briefexp summary{font-size:12px}.briefexp{background:#f2f6f0;padding:8px 12px;margin-top:9px}.briefexp summary{cursor:pointer}.abnames{font:12px/1.7 Consolas,monospace;overflow-wrap:anywhere;color:#486044}.briefexp details>b{display:block;margin:5px 0 2px}@media(max-width:600px){.briefstory{display:block}} .abimpact{margin:10px 0 12px}.abcontext{color:#51665a;font-size:12px}.abcard{background:#fff;border:1px solid #d3dfd4;border-radius:7px;padding:11px 14px;margin:7px 0}.abcard h5{margin:0 0 5px;font-size:16px}.abcard h5 span{font-size:11px;padding:2px 5px;margin-right:7px;color:#24583f;background:#e1eee4}.abconfirmed{font-size:11px;color:#416b51}.abline{display:grid;grid-template-columns:minmax(140px,26%) 1fr;gap:12px;border-top:1px solid #e7ede6;padding:5px 0;line-height:1.6}.abline>b{font-size:13px;color:#365443}.abinterpret{padding:5px 8px;background:#fbf5e9;font-size:13px}.abinterpret>b{color:#785826}.abcard details{font-size:12px}.abcard .methodrefs{overflow-wrap:anywhere}@media(max-width:690px){.abline{grid-template-columns:1fr;gap:1px}.abcard{padding:8px}} </style>
+<script>
+const groupNames={attack_event:'攻击活动',remote_second_merge_themes:'第二合成活动主题',second_merge:'第二合成活动',weekly_mission:'每周任务',milestone_offer:'里程碑礼包',coin_shop:'金币商店',ancient_adventure:'远古冒险',element_hunt:'元素寻宝',web_shop:'网页商店',live_activities:'实时活动',hidden_temple:'隐藏神殿',puzzle_break:'Puzzle Break',new_user_booster_progress:'新手道具进度',remaining_collectables_conversion:'剩余收集物转换',mission_events_common:'任务活动通用资源',table_game:'桌游',three_color_levels:'三色关卡',superfavor_offer:'Superfavor 礼包',fallback_font:'备用字体',robot_rivals:'Robot Rivals',propeller_rush:'Propeller Rush',clash_of_champions:'Clash of Champions',daily_lightning_rush:'Daily Lightning Rush',multiplier_selection:'倍率选择'};
+const iconNames={app_icon:'桌面图标',app_icon_round:'圆形桌面图标',ic_launcher_foreground:'启动图标前景',large_notification_icon:'通知大图标'};
+function partition(list,getKey){const groups=new Map();for(const item of list){const key=getKey(item);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(item)}return groups}
+function comparisonReport(){
+  const versions=[...new Map(D.samples.map((s,n)=>[s.v,{s,n}])).values()];
+  if(!versions.length)return empty('尚无已归档的版本。');
+  const pairs=partition(D.rows.map((r,i)=>({r,i})),x=>x.r[4]+'/'+x.r[6]);
+  function edition({s,n},position){
+    const older=versions[position-1],prev=older?.s.v||'',rows=pairs.get(prev+'/'+s.v)||[];
+    const of=(mod,layer)=>rows.filter(({r})=>r[1]===mod&&(!layer||r[0]===layer));
+    const level=of('普通主线关','关卡明细'),changed=level.filter(({r})=>r[3]==='修改');
+    const total=of('普通主线关','模块核对')[0]?.r[9]??(!older?D.rows.find(r=>r[4]===s.v&&r[2]==='包内普通编号数量')?.[8]:null);
+    const multi=[s.v,prev].some(v=>D.samples.filter(t=>t.v===v).length>1);
+    const checked=!!older&&!multi&&of('普通主线关','模块核对').length>0;
+    const absent=prev?'待核':'未比较';
+    const fmt=v=>Number(v).toLocaleString();
+    const metric=(title,value)=>'<span>'+title+'<b>'+esc(value)+'</b></span>';
+    const levelStrip='<div class="levelstrip">'+metric('普通关总数',total!=null&&!multi?fmt(total):'待核')+metric('新增 / 旧关改动',checked?level.filter(({r})=>r[3]==='新增').length+' / '+changed.length:absent)+metric('旧关增步 / 减步',checked?changed.filter(({r})=>parseInt(r[9])>parseInt(r[8])).length+' / '+changed.filter(({r})=>parseInt(r[9])<parseInt(r[8])).length:absent)+'</div>';
+    const modules=partition(rows,x=>x.r[0]+' / '+x.r[1]);
+    const note=D.reviewed[prev+'/'+s.v]||'';
+    function evidence(items){return items.length?'<details class="evidlist"><summary>逐项证据 · '+items.length+'</summary>'+items.map(({r,i})=>'<button data-report-row="'+n+'/'+i+'">'+esc(r[3]+' · '+r[2])+'</button>').join(' ')+'</details>':''}
+    function images(entry,condition,limit=2){if(!entry)return '';const picks=entry.s.images.map((im,j)=>({im,j})).filter(({im})=>condition(im)).slice(0,limit);return picks.map(({im,j})=>'<button class="'+(scene(im)?'land':'')+'" data-report-art="'+entry.n+'/'+j+'" title="'+esc(im.bundle+' / '+im.name)+'"><img loading="lazy" src="'+esc(im.img)+'" alt="'+esc(nameOf(im))+'"><small>'+esc(entry.s.v+' · '+nameOf(im))+'</small></button>').join('')}
+    const here={s,n};
+    const change=(title,body,items=[],pics='',foot='')=>'<div class="change"><strong>'+esc(title)+'</strong><p>'+esc(body)+'</p>'+(pics?'<div class="inlinepics">'+pics+'</div>':'')+(foot?'<p class="ref">'+esc(foot)+'</p>':'')+evidence(items)+'</div>';
+    const domainIds={'活动与玩法':'activities','商业化':'shop','装修':'decor','资源变化':'resources'};
+    const impactRows=mods=>mods.flatMap(mod=>of(mod,'业务差异'));
+    const counts=items=>['新增','修改','移除'].map(action=>action+' '+items.filter(({r})=>r[3]===action).length).join(' · ');
+    const facts={'活动与玩法':counts(impactRows(['玩法与活动资源','每周任务','JSON 默认配置']))+' 条配置或目录记录',
+      '商业化':counts(impactRows(['商业化入口','支付组件']))+' 条入口或支付记录',
+      '装修':counts(of('区域装修','业务差异'))+' 个区域',
+      '资源变化':Object.keys(s.bundleChanges).length+' 个随包资源文件变化 · '+s.changes.length+' 条交付线索'};
+    function domain(title,content){
+      const id=domainIds[title],pair=s.businessComparison;
+      const additional=(pair?.extra?.[id]||[]).map(item=>'<div class="change"><strong>'+esc(item.name)+'</strong><div><span class="confidence verified">'+esc(item.status)+'</span> '+esc(item.body)+' '+link(pair.proof,'比较依据')+'</div></div>').join('');
+      return '<section class="domain" id="section-'+s.v+'-'+id+'"><h3>'+title+'</h3>'+(checked?'<p class="domainstats">'+esc(facts[title])+'</p>':'')+content+additional+'</section>';
+    }
+    const shortcuts=Object.entries(domainIds).map(([label,id])=>'<a href="#section-'+s.v+'-'+id+'">'+esc(label)+'</a>').join('');
+    const missing=()=>change('首次归档','缺少更早的本机样本，本版作为比较基线。');
+    const noDelta=message=>older?(checked?change('核对结果',message):change('待核对','尚缺这一版的完整相邻比较。')):missing();
+    function mechanismDetails(group,mod){
+      const entry=s.mechanics?.[group];
+      const findings=entry?.findings||[];
+      const refText=row=>'<details class="evidlist"><summary>'+((!row.refs.length||row.status.includes('两版'))?'查看版本对照依据':'查看代码依据')+'</summary><div class="methodrefs">'+row.refs.map(esc).join('<br>')+'</div>'+link(s.businessComparison?.proof,'相邻两版包体对照')+' '+link(s.mechanismEvidence,'本版方法与配置证据')+'</details>';
+      const verified=findings.length?'<div class="findings">'+findings.map(row=>'<div class="finding"><b>'+esc(row.topic)+'</b><div><span class="confidence '+(row.status==='推测'?'inferred':row.status.includes('待证')?'unknown':'verified')+'">'+esc(row.status)+'</span> '+esc(row.text)+refText(row)+'</div></div>').join('')+'</div>':'';
+      if(entry?.headline)return verified;
+      if(mod!=='商业化入口'&&mod!=='玩法与活动资源')return '';
+      const candidates=entry?.candidates||{};
+      const interpretation=(topic,c)=>{
+        const targets=c.calls.join(' ');
+        if(/AddInventoryPackage/.test(targets))return '奖励处理调用了库存增加流程。';
+        if(/TryStartPurchase/.test(targets))return '该界面会尝试发起购买。';
+        if(/TryPushDialog|PushDialog/.test(targets))return '入口处理会尝试打开弹窗。';
+        if(topic==='玩法或购买'&&/SetCollectableCount|UpdateCollectableCount/.test(targets))return '胜利回调会更新活动收集物数量。';
+        if(/GetRewardsOfStep|ClaimStepRewards/.test(targets))return '进度处理与阶段奖励关联。';
+        if(/SetStep|UpdateProgress/.test(targets))return '该回调会写入或更新进度。';
+        return c.calls.length?'代码可定位到以下直接调用。':'已定位相关方法，触发条件与结果待核。';
+      };
+      if(!Object.keys(candidates).length)return verified+'<p class="mechanote">机制待核。已有目录证据，当前样本尚未把入口、进度或奖励定位到具体处理方法。</p>';
+      const remaining=['入口','玩法或购买','奖励'].filter(k=>!findings.some(f=>f.topic===k||(k==='玩法或购买'&&['玩法','购买','触发'].includes(f.topic))));
+      return verified+'<div class="autofacts">'+remaining.map(k=>{const c=candidates[k];return '<div class="autoline"><b>'+esc(k)+'</b>　'+(c?esc(interpretation(k,c))+' <details class="evidlist"><summary>查看代码依据</summary><small>'+esc(c.method+(c.calls.length?' → '+c.calls.join('、'):''))+'</small></details>' :'待核，尚未定位到对应处理方法。')+'</div>'}).join('')+link(s.mechanismEvidence,'本版代码依据')+'</div>';
+    }
+    function catalogs(mod){
+      const groups=partition(of(mod,'业务差异'),({r})=>r[2].split('/')[1]||r[2]);
+      let html='';for(const [group,items] of [...groups].sort(([a],[b])=>Number(!!s.mechanics?.[b]?.headline)-Number(!!s.mechanics?.[a]?.headline))){
+        const captions=[],keysBySide=[new Set(),new Set()];
+        for(const [act,batch] of partition(items,({r})=>r[3])){
+          const names=batch.map(({r})=>r[2].split('/').at(-1));
+          const short=names.map(k=>k.startsWith(group+'_')?k.slice(group.length+1):k);
+          captions.push(act+' '+names.length+' 项（'+short.join('、')+'）');
+          for(const name of names){if(act!=='新增')keysBySide[0].add(name);if(act!=='移除')keysBySide[1].add(name);}
+        }
+        const candidates=items.filter(({r})=>r[3]!=='移除'&&r[9].includes('未检出同名随包文件')).length;
+        const pic=images(older,i=>keysBySide[0].has(i.bundle),2)+images(here,i=>keysBySide[1].has(i.bundle),2);
+        const entry=s.mechanics?.[group],facts=mechanismDetails(group,mod),title=groupNames[group]||group;
+        html+='<div class="change feature'+(entry?.headline&&(!s.businessComparison||s.businessComparison.focus.includes(group))?' featuredmechanism':'')+'" id="feature-'+esc(s.v+'-'+group)+'"><strong>'+esc(title)+'</strong><div class="featurebody">'+(entry?.headline?'<h4>'+esc(entry.headline)+'</h4>':'')+facts+'<p class="ref">'+esc(captions.join('；')+'。')+(candidates?' '+candidates+' 项未见同名随包文件，实际下发待核。':'')+'</p>'+(pic?'<div class="inlinepics">'+pic+'</div>':'')+evidence(items)+'</div></div>';
+      }return html;
+    }
+    let activities='';
+    for(const item of [...of('每周任务','业务差异'),...of('JSON 默认配置','业务差异')]){
+      const r=item.r;let text=r[10];if(r[2].endsWith('/ scr')){try{text='默认奖励字段从 '+r[8]+' 变为 '+JSON.parse(r[9]).map(v=>v.t==='C'?fmt(v.a)+' 金币':v.t+' × '+v.a).join('、')+'。实际领取待核。'}catch{}}
+      activities+=change(r[1]==='每周任务'?'每周任务 · 奖励配置':r[2],text,[item]);
+    }
+    activities=catalogs('玩法与活动资源')+activities;
+    const actConfig=of('活动与配置','模块核对')[0];
+    if(!activities&&actConfig)activities=change('活动目录与默认配置',actConfig.r[10]+' 已比较的玩法与活动目录条目无变化。',[actConfig]);
+    let shop=catalogs('商业化入口');
+    for(const item of of('支付组件','业务差异')){const v=raw=>raw.match(/version=([^\s]+)/)?.[1]||raw;shop+=change(item.r[2],v(item.r[8])+' → '+v(item.r[9]),[item])}
+    for(const item of of('礼包付费','模块核对')){let text=item.r[3];try{const configs=Object.values(JSON.parse(item.r[9]));const tiers=[...new Set(configs.map(c=>c[1][0]?.[0]).filter(t=>t!=null))];text+='。已核对 '+configs.length+' 份默认表'+(tiers.length?'，首个付费档位为第 '+tiers.join('、')+' 档。':'。')}catch{}shop+=change('阶梯礼包 · 付费档位',text,[item])}
+    let decor='';
+    for(const item of of('区域装修','业务差异')){const r=item.r,id=r[2].match(/\d+/)?.[0],name=areas[id]||r[2],entry=r[3]==='移除'?older:here;
+      const pics=images(entry,i=>i.name==='area_'+id+'_empty'||i.name==='area_'+id+'_full');
+      const label=v=>v.replace(/^[^，]+，/, '');const text=r[3]==='新增'?label(r[9]):r[3]==='移除'?label(r[8]):label(r[8])+' → '+label(r[9]);
+      decor+=change(r[3]+' · '+name+'（'+r[2]+'）',text,[item],pics);
+    }
+    for(const item of of('区域装修','模块核对')){const r=item.r;decor+=change('装修任务总星数',fmt(r[8])+' → '+fmt(r[9])+' 星。', [item])}
+    let resource=catalogs('字体与本地化');
+    const iconRows=of('桌面及通知图标','业务差异');
+    for(const [file,items] of partition(iconRows,({r})=>r[2].split('/').at(-1))){
+      const key=(items.find(({r})=>r[2].includes('-xhdpi-'))||items[0]).r[2];
+      const pic=[older,here].filter(Boolean).map(entry=>{const src=entry.s.icons?.[key];return src?'<a href="'+esc(src)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(src)+'" alt="'+esc(entry.s.v+' '+file)+'"><small>'+esc(entry.s.v)+'</small></a>':''}).join('');
+      resource+=change(iconNames[file.replace(/\.png$/,'')]||file,items.length+' 个图片路径变化。',items,pic,key);
+    }
+    for(const [act,bundles] of partition(Object.entries(s.bundleChanges),b=>b[1])){
+      const names=bundles.map(b=>b[0]);const blocks=names.map(name=>{
+        const oldPics=act==='新增'?'':images(older,i=>i.bundle===name,1);
+        const newPics=act==='移除'?'':images(here,i=>i.bundle===name,1);
+        return '<div class="bundleline"><span>'+esc(name)+'</span>'+(oldPics||newPics?'<div class="inlinepics">'+oldPics+newPics+'</div>':'')+'</div>';
+      }).join('');
+      resource+='<div class="change"><strong>随包资源文件 · '+esc(act)+' '+names.length+' 个</strong>'+blocks+'</div>';
+    }
+    const signals=of('资源交付线索','业务差异');
+    for(const [label,items] of partition(signals,({r})=>r[3])){
+      const names=items.map(({r})=>r[2].split('/').at(-1));const pic=label==='由随包转为包外候选'?images(older,i=>names.includes(i.bundle),names.length):'';
+      resource+=change(label+' · '+items.length+' 项',names.join('、'),items,pic,label.includes('候选')?'实际下载和开放时间待核。':'');
+    }
+    for(const [label,items] of modules){
+      if(!label.startsWith('资源明细 / ')&&!['包成员明细 / Unity 内容容器或侧车','包成员明细 / Android 资源索引','包成员明细 / 资源目录'].includes(label))continue;
+      resource+='<div class="change"><strong>'+esc(items[0].r[1])+'</strong><p>'+[...partition(items,({r})=>r[3])].map(([act,l])=>esc(act)+' '+l.length+' 项').join('、')+'。</p><button class="domainlink" data-report-view="'+n+'/ledger" data-module="'+esc(items[0].r[1])+'" data-layer="'+esc(items[0].r[0])+'">查看逐项变化 →</button></div>';
+    }
+    const detail='<details class="prooflist"><summary>全部比较记录与来源</summary>'+[...modules].map(([_,items])=>'<button data-report-view="'+n+'/ledger" data-module="'+esc(items[0].r[1])+'" data-layer="'+esc(items[0].r[0])+'">'+esc(items[0].r[1])+' ('+items.length+')</button>').join(' ')+'<section>'+link(s.path,'分包清单')+link(s.evidence,'资源证据')+link(D.dateSources[s.v]?.source,'渠道日期')+'</section></details>';
+    const pair=s.businessComparison;
+    const leads=Object.entries(s.mechanics||{}).filter(([k,x])=>x.headline&&(!pair||pair.focus.includes(k)));
+    const authored=D.briefs?.[(s.previousSample||'')+'/'+s.sample];
+    function automaticStories(){
+      const items=leads.map(([k,x])=>[of('商业化入口','业务差异').some(({r})=>r[2].split('/')[1]===k)?'商业化':'活动',groupNames[k]||k,x.headline,k]);
+      if(!items.length&&pair)for(const line of pair.summary.slice(0,1))items.push(['版本变化','本次相邻版本对照',line,'activities']);
+      if(!items.length&&note)items.push(['版本变化','本版主要变化',note,'activities']);
+      if(!items.length&&older){
+        const catalog=impactRows(['玩法与活动资源','商业化入口']);
+        for(const [mod,list] of partition(catalog,x=>x.r[1])){
+          const names=[...new Set(list.map(({r})=>r[2].split('/')[1]))].map(k=>groupNames[k]||k);
+          items.push([mod==='商业化入口'?'商业化':'活动',names.slice(0,3).join('、')+'的资源登记有变动','本版共涉及 '+list.length+' 条目录变化。玩家入口、触发条件及实际曝光，按下方各条证据核对。',mod==='商业化入口'?'shop':'activities']);
+        }
+      }
+      if(checked){const added=level.filter(x=>x.r[3]==='新增');const example=changed.filter(({r})=>parseInt(r[8])!==parseInt(r[9])).sort((a,b)=>Math.abs(parseInt(b.r[9])-parseInt(b.r[8]))-Math.abs(parseInt(a.r[9])-parseInt(a.r[8])))[0];
+        items.push(['关卡',added.length||changed.length?'随包普通关新增 '+added.length+' 个，调整旧关 '+changed.length+' 个':'普通关编号与既有关卡数据沿用上一版','本版随包普通关 '+fmt(total)+' 个。'+(example?'例如第 '+example.r[2]+' 关从 '+example.r[8]+' 调为 '+example.r[9]+'。':'')+(added.length?'新增关卡对账号开放的时间待核。':''),'levels','',example?.r[2]]);
+      }
+      return items.length?items:[['版本观察',prev?'新版已归档，功能影响待核':'本期首个归档版本',prev?'本版的包内变化见下方逐项记录。':'后续版本以此包为比较起点。','resources']];
+    }
+    function story(row){
+      const [topic,title,text,target,im,levelId]=row;
+      const anchor=['activities','shop','decor','resources'].includes(target)?'section-'+s.v+'-'+target:target==='levels'?'levels-'+s.v:'feature-'+s.v+'-'+target;
+      const item=levelId&&level.find(x=>x.r[2]===levelId);
+      const picture=im?images(here,i=>i.name===im,1):'';
+      return '<section class="briefstory"><div><h4><span>'+esc(topic)+'</span>'+esc(title)+'</h4><p>'+esc(text)+'</p><a href="#'+esc(anchor)+'">查看对应变化</a>'+(item?'　<button class="domainlink" data-report-row="'+n+'/'+item.i+'">核对第 '+esc(levelId)+' 关</button>':'')+'</div>'+(picture?'<div class="inlinepics">'+picture+'</div>':'')+'</section>';
+    }
+    function experimentImpact(){
+      const impact=s.experimentImpact;
+      if(!impact)return '';
+      const covered=new Set();
+      function resultCard(title,side,rows,inference,names,refs){
+        const body=rows.map(([condition,outcome])=>'<div class="abline"><b>'+esc(condition)+'</b><span>'+esc(outcome)+'</span></div>').join('');
+        return '<section class="abcard"><h5><span>'+esc(side)+'</span>'+esc(title)+'</h5><div class="abconfirmed">包体确认</div>'+body+'<p class="abinterpret"><b>推测与待证</b>　'+esc(inference)+'</p><details><summary>查看判断与调用依据</summary><p class="methodrefs">'+names.map(esc).join('、')+'</p><p class="methodrefs">'+refs.map(esc).join('、')+'</p>'+link(impact.proof,'两版方法、输入输出与调用位置')+(impact.review?' · '+link(impact.review,'本版逐项判读依据'):'')+'</details></section>';
+      }
+      const cards=[];
+      for(const item of impact.items){
+        item.names.forEach(k=>covered.add(k));
+        cards.push(resultCard(item.title,item.side,item.rows,item.inference,item.names,item.refs));
+      }
+      for(const [name,q] of Object.entries(impact.queries)){
+        if(covered.has(name))continue;
+        const rows=[];
+        for(const [key,values] of Object.entries(q.examples)){
+          const label=q.definitions[key]||key;
+          const repr=name.startsWith('Is')?'判断返回值':'读取结果';
+          rows.push(['仅改变 '+label+'（键 '+key+'）','其余键按 0 计算，试算输入 0、1、2、3、4、5 时，'+repr+'依次为 '+values.join('、')+'。']);
+        }
+        if(q.callers.length)rows.push(['触发位置','本版直接调用见 '+q.callers.slice(0,3).join('、')+'。']);
+        if(!rows.length)rows.push(['已定位的变化','两版查询清单已对照；该方法的取值和消费位置尚待核对。']);
+        cards.push(resultCard(name,q.change,rows,'具体影响的入口、发奖或付费展示待定向复核。线上覆盖比例、排期及账号实际分组待证。',[name],q.callers));
+      }
+      const check=impact.shared;
+      const follow=impact.followup;
+      let checklist='';
+      if(follow){
+        const rows=follow.rows, count=rows.filter(r=>r.kind==='values').length;
+        const groups=[...new Set(rows.map(r=>r.category))];
+        const summary='<h5>逐项补核 · '+esc(older.s.v)+' → '+esc(s.v)+'</h5><p><b>'+rows.length+' 项已核完。</b> '+count+' 项按相同条件比较，共 '+follow.total.toLocaleString('zh-CN')+' 组输入，两版结果一致。另 '+(rows.length-count)+' 项核对了数据来源、处理和用途。下面列出两版沿用的玩家分组规则。</p>';
+        checklist='<section class="abcard" id="ab-review-'+esc(s.v)+'">'+summary+groups.map((g,i)=>{
+          const items=rows.filter(r=>r.category===g);
+          return '<details'+(i<2?' open':'')+'><summary><b>'+esc(g)+'</b> · '+items.length+' 项</summary>'+items.map(r=>'<div class="abline"><b>'+esc(r.title)+'</b><div>'+esc(r.confirmed)+'<details><summary>推测、待证与证据</summary><p>'+esc(r.boundary)+'</p><p class="methodrefs">'+esc(r.name)+' · '+esc(r.refs.join('、'))+'</p><p>'+esc(r.kind==='values'?r.cases+' 组输入，两版返回一致。':'两版已核对字段、调用和消费方。')+'</p></details></div></div>').join('')+'</details>';
+        }).join('')+'<p>'+link(follow.proof,'逐项证据：两版输入、返回值、方法和调用位置')+'</p></section>';
+      }
+      let paired='';
+      if(check){
+        const focus=['GetElementHuntAbGroup','IsWebStoreEnabled','IsWebStoreDiscountEnabled','IsWebStoreBonusEnabled','IsWebStoreShopCardEnabled','GetSuperfavorOfferAbGroup','IsSuperfavorEnabled','IsSuperfavorLowPriceEnabled','IsDailyRefillEnabled','GetNewUserNewUxV3AbGroup'];
+        const carried=focus.every(k=>check.same.includes(k));
+        const headline=check.identical?'游戏逻辑库和元数据逐字节一致':carried?'元素寻宝、网页商店、礼包和新手流程的 10 项判断沿用':'同名判断的输入与结果';
+        const lines=check.identical?[['全部 '+check.same.length+' 个同名判断','两版的游戏逻辑库和元数据完全相同，分组代码及其在该库中的调用路径一致。']]:[
+          ...(carried?[['重点 10 项','用相同的组值，两版选中的寻宝组、网页商店开关、礼包档位资格、每日补充资格和新手体验组均一致。']]:[]),
+          ...(impact.pairedRows||[]),
+          ['核对范围',check.same.length+' 个同名判断在测试输入上读取相同的分组键、返回相同结果。每个键取 0 至 8，最多两个键，包含新老用户键同时有值的组合。'],
+          ...check.changed.map(n=>{
+            const labels={IsDailyRefillEnabled:'每日补充资格',IsEarlyKingNightmareAbEnabled:'早期国王梦魇资格'};
+            const cases=(check.examples?.[n]||[]).slice(0,3).map(e=>'仅键 '+e.key+' 取 '+e.value+' 时，'+(n.startsWith('Is')?((e.old?'通过':'关闭')+' → '+(e.new?'通过':'关闭')):(e.old+' → '+e.new)));
+            return [labels[n]||n,cases.length?cases.join('；')+'。其余键均取 0。':'读取的分组键或组合返回值有变化，详见两版输入输出。'];
+          }),
+          ...(check.unresolved.length?[['尚待核对',check.unresolved.length+' 个同名判断未完成输入对照，仍可能有条件变化。']]:[])
+        ];
+        paired=resultCard(headline,'同名复核',lines,'设备实收的分组、活动配置、网页成交价与发奖记录仍需同一时期的账号样本。',[],[]); 
+      }
+      return '<div class="abimpact">'+(cards.length?'<p class="abcontext">下列数字是客户端组值。除特别注明外，每次只让新、老用户键中的一个有值，便于比较同样条件下的玩家体验。</p>':'')+cards.join('')+checklist+paired+'</div>';
+    }
+    function experiments(){
+      const current=s.experiments,prior=older?.s.experiments;
+      if(!current||older&&!prior)return '<section class="briefexp"><h4>实验与分层</h4><p>这次比较缺少可对齐的实验方法清单，分流情况待核。</p></section>';
+      const now=new Set(current.names),oldNames=new Set(prior?.names||[]);
+      const added=current.names.filter(k=>!oldNames.has(k)),kept=current.names.filter(k=>oldNames.has(k)),removed=[...oldNames].filter(k=>!now.has(k));
+      const selected=[
+        [/ElementHunt/,'元素寻宝分组'],[/WebStoreShopCard/,'网页商店卡片'],[/WebStoreDiscount/,'网页商店折扣'],[/WebStoreBonus/,'网页商店赠送'],[/AttackEvent/,'攻击活动'],[/MilestoneOffer/,'里程碑礼包'],[/WeeklyMissionStreak/,'每周任务连胜'],[/Superfavor/,'Superfavor 礼包']
+      ];
+      const examples=(names)=>selected.filter(([pattern])=>names.some(k=>pattern.test(k))).map(([,label])=>label).slice(0,4).join('、');
+      const buckets=older?[['新增',added],['移除',removed],['同名沿用',kept]]:[['基线',current.names]];
+      const title=!older?'记录本地实验线索':added.length||removed.length?'客户端分组判断有增减':'已核对的分组方法名沿用上一版';
+      const statement=!older?'基线可识别 '+now.size+' 个查询方法。':('新增 '+added.length+' 个、移除 '+removed.length+' 个，另有 '+kept.length+' 个同名方法沿用。'+(examples(added)?'新增线索包括'+examples(added)+'。':''));
+      return '<section class="briefexp" id="ab-'+esc(s.v)+'"><h4><span>实验与分层</span>'+esc(title)+'</h4><p>'+esc(statement)+'统计范围为客户端实验辅助类的查询方法。线上是否开测、何时开测和哪些账号入组，均未取得分配记录。</p>'+experimentImpact()+'<details><summary>查看本地可识别的实验线索 · '+now.size+' 个方法名</summary>'+buckets.filter(([,names])=>names.length).map(([tag,names])=>'<b>'+esc(tag)+'（'+names.length+'）</b><div class="abnames">'+names.map(esc).join(' · ')+'</div>').join('')+link(prior?.proof,'上一版方法索引')+' '+link(current.proof,'本版方法索引')+'</details></section>';
+    }
+    const stories=authored||automaticStories();
+    const sampleInfo=(entry)=>'Android '+entry.name+(entry.name===entry.v?'':'（构建 '+entry.v+'）')+' · '+entry.date+' · '+(entry.abi||'架构待核');
+    const intro='<div class="briefmeta">'+esc((older?sampleInfo(older.s)+' → ':'')+sampleInfo(s))+'<small>'+esc(s.package)+'　'+link(D.dateSources[s.v]?.source,'渠道日期')+'　'+link(s.path,'本机包体')+'</small></div>';
+    const brief=intro+'<div class="updatebrief"><h3>'+esc(older?'与上一版本的区别':'本期比较基线')+'</h3>'+stories.map(story).join('')+experiments()+'</div>';
+    const annotations=[...new Set(rows.map(({r})=>r[13]?.trim()).filter(Boolean))];
+    return '<article class="edition" id="build-'+esc(s.v)+'"><header class="editionhead"><h2>Android '+esc(s.name||s.v)+'</h2><div><time>'+esc(s.date)+'</time><small>'+esc(prev?'对比 '+prev+' · '+older.s.date:'首个归档版本')+'</small></div></header><div class="editionbody">'+brief+'<div id="levels-'+s.v+'">'+levelStrip+'</div>'+'<nav class="domainjump" aria-label="本版栏目">'+shortcuts+'</nav><div class="domains">'+'<div class="domaincol">'+domain('活动与玩法',activities||noDelta('已核对的活动配置与登记未见变化。'))+domain('商业化',shop||noDelta('已核对的入口及付费配置未见变化。'))+'</div><div class="domaincol">'+domain('装修',decor||noDelta('已核对的装修配置未见变化。'))+domain('资源变化',resource||noDelta('本次核对的资源范围未见变化。'))+'</div></div>'+annotations.map(a=>'<p class="reportnotes">研究备注　'+esc(a)+'</p>').join('')+detail+'</div></article>';
+  }
+  const ordered=versions.map((entry,idx)=>({entry,idx})).reverse();
+  return '<section class="reportlead"><div><h2>'+versions.length+' 个版本，'+(versions.length-1)+' 次相邻比较</h2><p>'+esc(versions[0].s.date+' 至 '+versions.at(-1).s.date)+' · 按新到旧排列</p></div></section><p class="reportnotes">日期取自渠道更新记录，同日按构建号从大到小排列。各版与其前一个归档版本比较。旧关按原始数据统计，增减步按同号关卡的随包基础步数统计。</p><nav class="reportjump" aria-label="跳至版本">'+ordered.map(({entry})=>'<a href="#build-'+esc(entry.s.v)+'">'+esc(entry.s.v)+'</a>').join('')+'</nav>'+ordered.map(({entry,idx})=>edition(entry,idx)).join('')+'<p class="reportnotes">各模块展示本版可验证的机制。新增或修改了哪些内容，见同一条目下的相邻版差异。'+link(D.table,'增量基础表')+'</p>';
+}
+</script>

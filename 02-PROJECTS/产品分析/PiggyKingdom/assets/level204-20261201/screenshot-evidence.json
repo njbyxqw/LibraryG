@@ -1,0 +1,13 @@
+{
+  "source": "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\05-Runtime\\20261201-level204\\after-level204.png",
+  "sha256": "81b5cc26fcee8f2b184a3cffe3b978d0b32f3f795841e4642c63872f2afd04e2",
+  "visible_level": 204,
+  "version": "2.7.4/204",
+  "artificial_change": "UserInfo_FIXK.level 120 to 204",
+  "persisted": {
+    "level": 204,
+    "gold": 6106,
+    "energy": 5,
+    "build": 0
+  }
+}

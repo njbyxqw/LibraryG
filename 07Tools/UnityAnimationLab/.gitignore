@@ -1,0 +1,10 @@
+/Library/
+/Temp/
+/Logs/
+/obj/
+/UserSettings/
+/.vs/
+/*.csproj
+/*.sln
+/Assets/ThirdPartyLocal/
+/Assets/ThirdPartyLocal.meta

@@ -16,6 +16,8 @@ LG 是个人技能的正文维护与执行读取源。现收录本机两个个�
 
 | 任务 | 读取入口（相对本目录） | 必要依赖 | 触发边界 |
 |---|---|---|---|
+| 授权的本机调研存档修改／Android游戏跳关 | [android-level-jump/SKILL.md](android-level-jump/SKILL.md) | ADB与已授权目标存储；按产品选用文本、数据库、二进制或加密存档工具 | 用户拥有或明确获授权的本机调研／测试环境中，执行“跳关／修改测试进度”；备份后只改目标主线进度并验证。Piggy为已有适配示例，不限制产品范围 |
+| 按内容整理 Codex 项目对话标题 | [name-project-chats/SKILL.md](name-project-chats/SKILL.md) | 项目成员与对话读取能力；应用标题时需改名接口或桌面端 | 预览或重命名指定项目中的聊天，按实际讨论与产出概述 |
 | 寻找已有技能、补充能力 | [find-skills/SKILL.md](find-skills/SKILL.md) | 无本库依赖 | 用户要求查找，或任务有明确能力缺口；搜索结果不等于安装授权 |
 | 对方案、决策做追问推敲 | [grill-me/SKILL.md](grill-me/SKILL.md) | [grilling/SKILL.md](grilling/SKILL.md) | 用户明确要求访谈、挑战假设或推敲方案；不因普通定位或已授权执行而自动启动 |
 | 对现有源码做架构审查、提出改进候选 | [improve-codebase-architecture/SKILL.md](improve-codebase-architecture/SKILL.md) | codebase-design、grilling、domain-modeling | 用户明确要求架构审查或使用此技能；先候选报告，再讨论选择 |
@@ -65,6 +67,8 @@ LG 是个人技能的正文维护与执行读取源。现收录本机两个个�
 - 要回退某个本机入口，先确认它仍是预期链接，移除该链接，再把对应旧目录恢复原位；不要删除 LG 正文。其他设备可继续直接读 LG，无需复制这份 Mac 回退材料。
 
 ## 当前验证状态
+
+2026-12-01新增`android-level-jump`：Piggy2.7.4／204的53→120已实机完成，画面与保存回读一致；可复用补丁脚本另在2.7.3、2.7.4真实备份离线验证字段保留、加密往返及拒绝错误起点／覆盖输出。Windows发现入口通过目录联接指向LG正文；当前会话技能目录是否热更新不作为已验证结果，跨设备先取得完整LG及所需本机工具／材料。
 
 2026-11-04：共享库共 14 项、37 个技能文件。正文、配套文件、来源哈希及本机链接读取已核验；localization-config 的两处 Mac 专属路径已改为当前 LG 根目录解析。CLI/MCP 等外部运行环境未做跨设备安装或完整调用验证；Windows 和客户端菜单发现尚未实测。grill-with-docs 未安装、未收录。
 
