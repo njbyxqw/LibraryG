@@ -1,0 +1,479 @@
+[
+  {
+    "boards": [
+      "12001"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 80,
+    "stages": [
+      {
+        "board": "12001",
+        "level": 12,
+        "cumulativeWins": 80,
+        "refundValue": 462
+      }
+    ],
+    "remainingEquivalent": 2087
+  },
+  {
+    "boards": [
+      "12001"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 154,
+    "stages": [
+      {
+        "board": "12001",
+        "level": 12,
+        "cumulativeWins": 154,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2051
+  },
+  {
+    "boards": [
+      "12003"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 94,
+    "stages": [
+      {
+        "board": "12003",
+        "level": 12,
+        "cumulativeWins": 94,
+        "refundValue": 400
+      }
+    ],
+    "remainingEquivalent": 2085
+  },
+  {
+    "boards": [
+      "12003"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 157,
+    "stages": [
+      {
+        "board": "12003",
+        "level": 12,
+        "cumulativeWins": 157,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2051
+  },
+  {
+    "boards": [
+      "12005"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 114,
+    "stages": [
+      {
+        "board": "12005",
+        "level": 12,
+        "cumulativeWins": 114,
+        "refundValue": 300
+      }
+    ],
+    "remainingEquivalent": 2085
+  },
+  {
+    "boards": [
+      "12005"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 159,
+    "stages": [
+      {
+        "board": "12005",
+        "level": 12,
+        "cumulativeWins": 159,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2050
+  },
+  {
+    "boards": [
+      "12011"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 79,
+    "stages": [
+      {
+        "board": "12011",
+        "level": 12,
+        "cumulativeWins": 79,
+        "refundValue": 528
+      }
+    ],
+    "remainingEquivalent": 2118
+  },
+  {
+    "boards": [
+      "12011"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 161,
+    "stages": [
+      {
+        "board": "12011",
+        "level": 12,
+        "cumulativeWins": 161,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2048
+  },
+  {
+    "boards": [
+      "12012"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 93,
+    "stages": [
+      {
+        "board": "12012",
+        "level": 12,
+        "cumulativeWins": 93,
+        "refundValue": 466
+      }
+    ],
+    "remainingEquivalent": 2114
+  },
+  {
+    "boards": [
+      "12012"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 165,
+    "stages": [
+      {
+        "board": "12012",
+        "level": 12,
+        "cumulativeWins": 165,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2052
+  },
+  {
+    "boards": [
+      "12013"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 120,
+    "stages": [
+      {
+        "board": "12013",
+        "level": 12,
+        "cumulativeWins": 120,
+        "refundValue": 356
+      }
+    ],
+    "remainingEquivalent": 2109
+  },
+  {
+    "boards": [
+      "12013"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 173,
+    "stages": [
+      {
+        "board": "12013",
+        "level": 12,
+        "cumulativeWins": 173,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2048
+  },
+  {
+    "boards": [
+      "12201"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 113,
+    "stages": [
+      {
+        "board": "12201",
+        "level": 12,
+        "cumulativeWins": 113,
+        "refundValue": 298
+      }
+    ],
+    "remainingEquivalent": 2087
+  },
+  {
+    "boards": [
+      "12201"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 165,
+    "stages": [
+      {
+        "board": "12201",
+        "level": 12,
+        "cumulativeWins": 165,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2051
+  },
+  {
+    "boards": [
+      "12202"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 146,
+    "stages": [
+      {
+        "board": "12202",
+        "level": 12,
+        "cumulativeWins": 146,
+        "refundValue": 262
+      }
+    ],
+    "remainingEquivalent": 2085
+  },
+  {
+    "boards": [
+      "12202"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 193,
+    "stages": [
+      {
+        "board": "12202",
+        "level": 12,
+        "cumulativeWins": 193,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 2048
+  },
+  {
+    "boards": [
+      "12203"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 173,
+    "stages": [
+      {
+        "board": "12203",
+        "level": 13,
+        "cumulativeWins": 173,
+        "refundValue": 447
+      }
+    ],
+    "remainingEquivalent": 4139
+  },
+  {
+    "boards": [
+      "12203"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 254,
+    "stages": [
+      {
+        "board": "12203",
+        "level": 13,
+        "cumulativeWins": 254,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 4096
+  },
+  {
+    "boards": [
+      "12204"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 159,
+    "stages": [
+      {
+        "board": "12204",
+        "level": 13,
+        "cumulativeWins": 159,
+        "refundValue": 274
+      }
+    ],
+    "remainingEquivalent": 4124
+  },
+  {
+    "boards": [
+      "12204"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 209,
+    "stages": [
+      {
+        "board": "12204",
+        "level": 13,
+        "cumulativeWins": 209,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 4100
+  },
+  {
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": true,
+    "wins": 183,
+    "stages": [
+      {
+        "board": "12130",
+        "level": 10,
+        "cumulativeWins": 21,
+        "refundValue": 83
+      },
+      {
+        "board": "12131",
+        "level": 12,
+        "cumulativeWins": 61,
+        "refundValue": 279
+      },
+      {
+        "board": "12132",
+        "level": 13,
+        "cumulativeWins": 114,
+        "refundValue": 531
+      },
+      {
+        "board": "12133",
+        "level": 14,
+        "cumulativeWins": 183,
+        "refundValue": 869
+      }
+    ],
+    "remainingEquivalent": 8252
+  },
+  {
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "start": 1,
+    "refund": false,
+    "carryTarget": true,
+    "wins": 349,
+    "stages": [
+      {
+        "board": "12130",
+        "level": 10,
+        "cumulativeWins": 34,
+        "refundValue": 0
+      },
+      {
+        "board": "12131",
+        "level": 12,
+        "cumulativeWins": 111,
+        "refundValue": 0
+      },
+      {
+        "board": "12132",
+        "level": 13,
+        "cumulativeWins": 214,
+        "refundValue": 0
+      },
+      {
+        "board": "12133",
+        "level": 14,
+        "cumulativeWins": 349,
+        "refundValue": 0
+      }
+    ],
+    "remainingEquivalent": 8200
+  },
+  {
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "start": 1,
+    "refund": true,
+    "carryTarget": false,
+    "wins": 1111,
+    "stages": [
+      {
+        "board": "12130",
+        "level": 10,
+        "cumulativeWins": 21,
+        "refundValue": 83
+      },
+      {
+        "board": "12131",
+        "level": 12,
+        "cumulativeWins": 134,
+        "refundValue": 436
+      },
+      {
+        "board": "12132",
+        "level": 13,
+        "cumulativeWins": 472,
+        "refundValue": 1335
+      },
+      {
+        "board": "12133",
+        "level": 14,
+        "cumulativeWins": 1111,
+        "refundValue": 2976
+      }
+    ],
+    "remainingEquivalent": 8252
+  }
+]

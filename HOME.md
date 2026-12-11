@@ -209,6 +209,7 @@ obsidian folders                              # 列出所有文件夹
 |---|---|---|
 | TileMatch / MT | [[02-PROJECTS/TileMatch/_MOC|项目 MOC]] · [[02-PROJECTS/TileMatch/_项目概览|项目概览]] | 历史工作主要沉淀区，旧项目逻辑与行为基线 |
 | TileScape / TS | [[02-PROJECTS/TileScape/_MOC|项目 MOC]] · [[02-PROJECTS/TileScape/_项目概览|项目概览]] | 从 MT 分离出的优化项目，近期工作会更多 |
+| Slice | [[02-PROJECTS/Slice/_MOC\|项目入口]] | 切割解谜产品开发、可玩原型与验证进度 |
 | Chuzzle | [[02-PROJECTS/Chuzzle/_MOC|项目 MOC]] · [[02-PROJECTS/Chuzzle/_项目概览|项目概览]] | Unity/C# 行列循环移动消除玩法；运行时、编辑器与验收任务已建立入口 |
 | 产品分析 | [[02-PROJECTS/产品分析/_MOC\|产品分析 MOC]] · [[02-PROJECTS/产品分析/任务-竞品调研体系建设与持续维护#近期任务盘点\|近期任务盘点]] | 独立竞品调研工作区，按产品查框架、活动、商业化和配套资料。[[02-PROJECTS/产品分析/Royal Match/_MOC\|RoyalMatch调研专栏]] |
 | Agent / LG 工作流 | [[02-PROJECTS/Agent/Memory|Agent Memory]] · [[02-PROJECTS/Agent/工作流/规范-多项目工作流与复现|多项目工作流与复现]] · [[02-PROJECTS/Agent/工作流/规范-MOC命名与导航层级|MOC 命名规范]] · [[02-PROJECTS/Agent/工作流/评估-工作空间与工作流程现状-2026-08-05|工作空间现状评估]] | 跨项目规范、记忆、复盘和流程沉淀 |

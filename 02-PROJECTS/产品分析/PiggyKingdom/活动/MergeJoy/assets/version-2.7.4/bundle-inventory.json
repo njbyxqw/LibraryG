@@ -1,0 +1,306 @@
+[
+  {
+    "bundle": "mergemini_board_29",
+    "sha256": "7befb8277ceacc8b0dbaaaf2a14e668e5abc40fa3678154a8350ee133c242e5b",
+    "bytes": 11014,
+    "counts": {
+      "CanvasRenderer": 4,
+      "Texture2D": 2,
+      "MonoScript": 7,
+      "MonoBehaviour": 9,
+      "RectTransform": 7,
+      "GameObject": 7,
+      "Sprite": 2,
+      "AssetBundle": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_board_29/mergemini_board_29.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_board_30",
+    "sha256": "7f41d16c2744a7081873b1363017e8f0c3afbe24a37369c9541f808cb0827b6c",
+    "bytes": 10902,
+    "counts": {
+      "GameObject": 7,
+      "MonoScript": 7,
+      "Texture2D": 2,
+      "Sprite": 2,
+      "MonoBehaviour": 9,
+      "RectTransform": 7,
+      "CanvasRenderer": 4,
+      "AssetBundle": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_board_30/mergemini_board_30.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_entrance_29",
+    "sha256": "3ff4cfca22742de5383d69f0c9c47a6a357b39515f92eb518ca2df7b4c12de92",
+    "bytes": 180779,
+    "counts": {
+      "RectTransform": 24,
+      "ParticleSystemRenderer": 5,
+      "AnimationClip": 1,
+      "Animator": 1,
+      "GameObject": 24,
+      "MonoBehaviour": 18,
+      "MonoScript": 8,
+      "Texture2D": 9,
+      "Sprite": 9,
+      "CanvasRenderer": 16,
+      "ParticleSystem": 5,
+      "AssetBundle": 1,
+      "AnimatorController": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/mergemini_taskicon.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/mergemini_entrance_29.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/mergemini_entrance_item_2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/ui_l_inlet_mergemini1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/mergemini_entrance_item_1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/ui_l_inlet_mergemini2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_29/icon_home0_mergemini.png"
+    ]
+  },
+  {
+    "bundle": "mergemini_entrance_30",
+    "sha256": "35ecbf7f679695bf1ed70863e3d05962ac262e389d73911c823a8271ad76aad3",
+    "bytes": 176883,
+    "counts": {
+      "AnimationClip": 1,
+      "Sprite": 9,
+      "RectTransform": 24,
+      "GameObject": 24,
+      "CanvasRenderer": 16,
+      "MonoBehaviour": 18,
+      "MonoScript": 8,
+      "Texture2D": 9,
+      "ParticleSystemRenderer": 5,
+      "ParticleSystem": 5,
+      "Animator": 1,
+      "AssetBundle": 1,
+      "AnimatorController": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/mergemini_entrance_item_2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/mergemini_entrance_30.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/ui_l_inlet_mergemini2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/icon_home0_mergemini.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/mergemini_taskicon.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/mergemini_entrance_item_1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_entrance_30/ui_l_inlet_mergemini1.png"
+    ]
+  },
+  {
+    "bundle": "mergemini_item_29",
+    "sha256": "eecb56d83fd37477e9ca5ac4c79a68975dc322569944cb55c0d70dffe9e7ad4f",
+    "bytes": 850040,
+    "counts": {
+      "Sprite": 51,
+      "CanvasRenderer": 16,
+      "RectTransform": 42,
+      "Texture2D": 15,
+      "MonoBehaviour": 30,
+      "GameObject": 42,
+      "MonoScript": 3,
+      "ParticleSystemRenderer": 12,
+      "Animator": 14,
+      "AnimationClip": 7,
+      "Material": 1,
+      "ParticleSystem": 12,
+      "AssetBundle": 1,
+      "AnimatorController": 1,
+      "SpriteAtlas": 1,
+      "Shader": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_8.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_10.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_4.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mat_mergemini_item.mat",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_11.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_4.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_29_sprite_atlas.spriteatlas",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_12.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_6.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/vfx_mergemini_item_8_1_explode.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_5.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/vfx_mergemini_item_7_1_explode.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_2.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_7_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_7.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_3.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_3.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_11.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_10.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_8_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_12.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_6.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_9.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_9.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/textures/mergemini_item_1_8.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_5.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_29/mergemini_item_1_7.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_item_30",
+    "sha256": "300a51eb9a43a2cd240eb3328461bfe0569f9820def8a7c211e05da59f27dc5b",
+    "bytes": 791323,
+    "counts": {
+      "Sprite": 54,
+      "RectTransform": 38,
+      "SpriteAtlas": 1,
+      "GameObject": 38,
+      "ParticleSystemRenderer": 8,
+      "MonoBehaviour": 30,
+      "Animator": 14,
+      "CanvasRenderer": 16,
+      "MonoScript": 3,
+      "Texture2D": 18,
+      "ParticleSystem": 8,
+      "AnimationClip": 7,
+      "AssetBundle": 1,
+      "AnimatorController": 1,
+      "Material": 1,
+      "Shader": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_8.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_8_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_9.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_6.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_30_sprite_atlas.spriteatlas",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_11.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_11.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_8.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_3.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_6.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/vfx_mergemini_item_7_1_explode.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_4.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_5.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_10.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_7.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_4.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_12.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_3.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/vfx_mergemini_item_8_1_explode.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_12.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mat_mergemini_item.mat",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_10.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_9.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_7.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/textures/mergemini_item_1_5.png",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_1_2.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_item_30/mergemini_item_7_1.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_scene_29",
+    "sha256": "b4e79e2c2e18fe7f5ff13e2cea484744f0ab241064abd917bb9382c65222a054",
+    "bytes": 879039,
+    "counts": {
+      "RectTransform": 21,
+      "GameObject": 21,
+      "CanvasRenderer": 10,
+      "MonoScript": 10,
+      "Texture2D": 7,
+      "MonoBehaviour": 17,
+      "Sprite": 6,
+      "ParticleSystem": 1,
+      "AssetBundle": 1,
+      "TextAsset": 2,
+      "Material": 1,
+      "ParticleSystemRenderer": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_scene_29/mergemini_scene_29_mid_front.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_29/mergemini_scene_29_front.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_29/vfx_mergemini_bulb_light_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_29/mergemini_scene_29_mid_back.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_29/mergemini_scene_29_back.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_scene_30",
+    "sha256": "6a3013077eec5943d3bbdba8ffbe3b888199ceb9d4a4c3c5e25bbf2e59008da7",
+    "bytes": 600595,
+    "counts": {
+      "GameObject": 23,
+      "RectTransform": 23,
+      "ParticleSystemRenderer": 3,
+      "CanvasRenderer": 12,
+      "MonoScript": 11,
+      "Texture2D": 7,
+      "Sprite": 6,
+      "MonoBehaviour": 17,
+      "ParticleSystem": 3,
+      "AssetBundle": 1,
+      "TextAsset": 2,
+      "Material": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_scene_30/mergemini_scene_30_mid_back.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_30/mergemini_scene_30_back.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_30/vfx_mergemini_bulb_light_1.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_30/mergemini_scene_30_mid_front.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_scene_30/mergemini_scene_30_front.prefab"
+    ]
+  },
+  {
+    "bundle": "mergemini_ui_29",
+    "sha256": "8fec876b4eca39ec7b940800391eaa6175dc020393a6c0360dbb0e0729cda9cd",
+    "bytes": 494077,
+    "counts": {
+      "RectTransform": 5,
+      "Texture2D": 8,
+      "MonoScript": 1,
+      "CanvasRenderer": 4,
+      "Sprite": 8,
+      "GameObject": 5,
+      "MonoBehaviour": 4,
+      "AssetBundle": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/ui_mergemini_banner3.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/ui_mergemini_banner2.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/mergemini_select_mark.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/ui_mergemini_shuoming.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/ui_mergemini_kaishi1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/ui_mergemini_jindu.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_29/img_merge2_endbg.png"
+    ]
+  },
+  {
+    "bundle": "mergemini_ui_30",
+    "sha256": "6f6c95e451b98c5366b5edc04e732f3270a965cf2e2e32afc3674a7c61436b2c",
+    "bytes": 497105,
+    "counts": {
+      "Texture2D": 8,
+      "MonoScript": 1,
+      "GameObject": 5,
+      "CanvasRenderer": 4,
+      "Sprite": 8,
+      "RectTransform": 5,
+      "MonoBehaviour": 4,
+      "AssetBundle": 1
+    },
+    "container": [
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/ui_mergemini_banner3.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/ui_mergemini_kaishi1.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/ui_mergemini_shuoming.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/ui_mergemini_jindu.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/mergemini_select_mark.prefab",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/img_merge2_endbg.png",
+      "assets/m3res/bundleres/mergemini/mergemini_ui_30/ui_mergemini_banner2.png"
+    ]
+  }
+]

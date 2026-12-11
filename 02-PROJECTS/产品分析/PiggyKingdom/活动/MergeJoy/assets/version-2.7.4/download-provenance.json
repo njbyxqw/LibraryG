@@ -1,0 +1,172 @@
+[
+  {
+    "bundle": "mergemini_ui_29",
+    "retrieved_at_utc": "2026-12-11T10:42:03.486070+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_ui_29/mergemini_ui_29CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_ui_29",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_ui_29/mergemini_ui_29",
+        "size": 494077,
+        "manifest_md5": "bfba76b607416883e89ae575a1f3bc7",
+        "md5": "bfba76b607416883e89ae575a1f3bc70",
+        "sha256": "8fec876b4eca39ec7b940800391eaa6175dc020393a6c0360dbb0e0729cda9cd",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_board_29",
+    "retrieved_at_utc": "2026-12-11T10:42:03.486633+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_board_29/mergemini_board_29CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_board_29",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_board_29/mergemini_board_29",
+        "size": 11014,
+        "manifest_md5": "246b153e5d3783f6334dc5909f67736",
+        "md5": "246b153e5d3783f6334dc5909f67736c",
+        "sha256": "7befb8277ceacc8b0dbaaaf2a14e668e5abc40fa3678154a8350ee133c242e5b",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_item_29",
+    "retrieved_at_utc": "2026-12-11T10:42:03.487818+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_item_29/mergemini_item_29CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_item_29",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_item_29/mergemini_item_29",
+        "size": 850040,
+        "manifest_md5": "66e6aedfe38f6ce682629e6e533928f",
+        "md5": "66e6aedfe38f6ce682629e6e533928f6",
+        "sha256": "eecb56d83fd37477e9ca5ac4c79a68975dc322569944cb55c0d70dffe9e7ad4f",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_scene_29",
+    "retrieved_at_utc": "2026-12-11T10:42:03.488356+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_scene_29/mergemini_scene_29CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_scene_29",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_scene_29/mergemini_scene_29",
+        "size": 879039,
+        "manifest_md5": "fc23c25aaf59e14216a5b6e1eddfa79",
+        "md5": "fc23c25aaf59e14216a5b6e1eddfa79e",
+        "sha256": "b4e79e2c2e18fe7f5ff13e2cea484744f0ab241064abd917bb9382c65222a054",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_entrance_29",
+    "retrieved_at_utc": "2026-12-11T10:42:05.323555+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_entrance_29/mergemini_entrance_29CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_entrance_29",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_entrance_29/mergemini_entrance_29",
+        "size": 180779,
+        "manifest_md5": "72e7255deb03dd8d706e1ead2a56547",
+        "md5": "72e7255deb03dd8d706e1ead2a56547f",
+        "sha256": "3ff4cfca22742de5383d69f0c9c47a6a357b39515f92eb518ca2df7b4c12de92",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_ui_30",
+    "retrieved_at_utc": "2026-12-11T10:42:05.993248+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_ui_30/mergemini_ui_30CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_ui_30",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_ui_30/mergemini_ui_30",
+        "size": 497105,
+        "manifest_md5": "33ddeec47272cb070b496fdfcd0cecb",
+        "md5": "33ddeec47272cb070b496fdfcd0cecba",
+        "sha256": "6f6c95e451b98c5366b5edc04e732f3270a965cf2e2e32afc3674a7c61436b2c",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_board_30",
+    "retrieved_at_utc": "2026-12-11T10:42:06.879694+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_board_30/mergemini_board_30CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_board_30",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_board_30/mergemini_board_30",
+        "size": 10902,
+        "manifest_md5": "4b5a5379fb3e6aa3d56f6200e9168e5",
+        "md5": "4b5a5379fb3e6aa3d56f6200e9168e5c",
+        "sha256": "7f41d16c2744a7081873b1363017e8f0c3afbe24a37369c9541f808cb0827b6c",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_item_30",
+    "retrieved_at_utc": "2026-12-11T10:42:07.226697+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_item_30/mergemini_item_30CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_item_30",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_item_30/mergemini_item_30",
+        "size": 791323,
+        "manifest_md5": "1e54a51c2efdfd5f3413fcec1ae93e0",
+        "md5": "1e54a51c2efdfd5f3413fcec1ae93e0d",
+        "sha256": "300a51eb9a43a2cd240eb3328461bfe0569f9820def8a7c211e05da59f27dc5b",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_scene_30",
+    "retrieved_at_utc": "2026-12-11T10:42:07.710156+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_scene_30/mergemini_scene_30CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_scene_30",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_scene_30/mergemini_scene_30",
+        "size": 600595,
+        "manifest_md5": "9e5dc8189c99c64ccc94d1889e8ef61",
+        "md5": "9e5dc8189c99c64ccc94d1889e8ef617",
+        "sha256": "6a3013077eec5943d3bbdba8ffbe3b888199ceb9d4a4c3c5e25bbf2e59008da7",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "bundle": "mergemini_entrance_30",
+    "retrieved_at_utc": "2026-12-11T10:42:07.908633+00:00",
+    "manifest_url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_entrance_30/mergemini_entrance_30CompareInfo.txt",
+    "files": [
+      {
+        "name": "mergemini_entrance_30",
+        "url": "https://gm-cdn-piggymatch.codedish.co/product/android/mergemini_entrance_30/mergemini_entrance_30",
+        "size": 176883,
+        "manifest_md5": "4d324c32a2ef18e418d52ea4fad0ed3",
+        "md5": "4d324c32a2ef18e418d52ea4fad0ed38",
+        "sha256": "35ecbf7f679695bf1ed70863e3d05962ac262e389d73911c823a8271ad76aad3",
+        "validation": "31-character-prefix"
+      }
+    ],
+    "status": "verified"
+  }
+]

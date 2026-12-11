@@ -1,0 +1,87 @@
+{
+  "version": "2.7.4/204",
+  "instance": {
+    "name": "产品分析",
+    "index": 1,
+    "serial": "127.0.0.1:16416"
+  },
+  "before": {
+    "level": 60,
+    "gold": 5607,
+    "build": 4,
+    "joy_on": "true",
+    "joy_start_level": 106,
+    "round": 53,
+    "scene": 30,
+    "all_five_theme_bundles_already_present": true
+  },
+  "patch": {
+    "change": "mergemini_start.level 106->60",
+    "other_fields_equal": true,
+    "source_sha256": "9c7d7a628d5b3e29cf15c8ddc23d1bf924a3eb62c8427809423c67753cdc5a06",
+    "written_sha256": "00cdac3b9f7ec3b68c8e154814ae2513b4b18d36da035cc8c02c1b6ae983e039",
+    "process_stopped": true
+  },
+  "final_autop": {
+    "mergemini_on": "true",
+    "mergemini_start": "{\"level\": 106, \"day\": 1}",
+    "mergemini_config": "MergeMiniConfig_1"
+  },
+  "final_round": [
+    {
+      "idx": "mergemini",
+      "round": 53,
+      "st": 1796630400,
+      "et": 1797233399,
+      "oft": 0
+    }
+  ],
+  "resource_recovery": {
+    "file_reappeared_without_manual_push": true,
+    "size": 10902,
+    "sha256": "7f41d16c2744a7081873b1363017e8f0c3afbe24a37369c9541f808cb0827b6c",
+    "matches_original": true
+  },
+  "network_restored": {
+    "wifi_on": "1",
+    "mobile_data": "1"
+  },
+  "backups": [
+    {
+      "file": "private-before.tgz",
+      "members": 79,
+      "sha256": "9599735e6f87fbcf481ac0d8998aca33144c4d3e26de898b011c96b45347cc3c"
+    },
+    {
+      "file": "external-before.tgz",
+      "members": 98,
+      "sha256": "e8f8a46e889c1b20f26d514dcd87967f39d27ad5ec8269fda1e8ddc06506c0e4"
+    }
+  ],
+  "images": [
+    {
+      "file": "baseline-home.png",
+      "sha256": "f89770f1991871800d2f504652a2b28dbab203b0f46150861d2c65e6f4147a5f"
+    },
+    {
+      "file": "joy60-start.png",
+      "sha256": "0500ed689cdc44b47db35949d4ecdda42e80040f8670672330dd87d2f3c0ef26"
+    },
+    {
+      "file": "joy-entry-open.png",
+      "sha256": "f7d27b8614736ec75f46d545295af7b21a7d3468b0fd63854fa3ce2d0954c9e2"
+    },
+    {
+      "file": "joy-final-board.png",
+      "sha256": "c65bf8abe2dc049df97b00ef71338fdd49a3d70858ee447e71c9e64cfb4b71f6"
+    }
+  ],
+  "boundaries": [
+    "No new round created: round53 and scene30 resources existed before this task",
+    "Only manual config change: mergemini_start.level106->60; no manual level/currency/activity-state edits",
+    "Entered live Merge Joy winter board",
+    "Disk config restored to106 during online starts; response not captured, overwrite source and timing not directly traced",
+    "Board bundle automatically reappeared; no manual push of original; CDN versus HTTP cache not distinguished",
+    "Offline startup comparison inconclusive due ADB disconnect; wifi and mobile_data restored to original values"
+  ]
+}

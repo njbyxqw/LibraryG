@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "version": "2.7.3/203",
+  "evidence_type": "static ARMv7 plus separately cited historical runtime",
+  "inputs": [
+    {
+      "path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.3\\01-Decoded\\arm\\libil2cpp.so",
+      "sha256": "f2d03e18384b94369cefcc79d78a276d5e1035248308c5cd59158d83a606780d"
+    },
+    {
+      "path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.3\\04-ReverseEngineering\\merge-fantasy\\hot.scripts.dll",
+      "sha256": "11366a21e7c2fbdcdf5e301a9ff153dfd125b90736b64724371f2d6ed5f06954"
+    },
+    {
+      "path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.3\\04-ReverseEngineering\\cheat-check-20261211\\native_evidence_index.json",
+      "sha256": "2e113e7a590acc6e9d2f595474c3cb05dd3a6140d1a58ceeaca9546f3200f8e2"
+    },
+    {
+      "path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.3\\04-ReverseEngineering\\download-conditions-20261211\\index.json",
+      "sha256": "c6d6e346ba7688702f730e666b40263665d380e3e0931642dbdcf0f7f4a20bd4"
+    },
+    {
+      "path": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.3\\04-ReverseEngineering\\download-conditions-20261211\\virtual-slots.json",
+      "sha256": "b69430c5e724525732c3a56873c9e988588ebf85291c429f046c6055bc6adbc4"
+    }
+  ],
+  "findings": {
+    "account_cheat_detection": "unresolved; no thresholds established",
+    "pv4_isCheat": "read by CheckUpdateScore_Bot at 0x346EE34; true exits before bot score update; setter unresolved",
+    "wonders_common_bundle": "AutoP on AND level >= (positive preview level else unlock level) - 10",
+    "wonders_round_bundles": "IsOpen AND round >= 1; scene-mapped bundle list",
+    "direct_cheat_download_link": "not found within inspected methods; server selector unknown"
+  },
+  "rea_hot_inventory": {
+    "parent_evidence_id": "ev_dd8b4cfb0c839a5fd4f380006776cf9b7f14748208c6ac15ecbe3816f7bc3a92",
+    "coverage": "type inventory only; member decode exceeded representation budget"
+  },
+  "limitations": [
+    "No live device or account changed",
+    "Not a complete anti-cheat audit",
+    "Wonders precise formula not generalized to hot Joy/Fantasy",
+    "2.7.4 code equivalence not established"
+  ]
+}

@@ -1,0 +1,490 @@
+[
+  {
+    "version": "2.7.3",
+    "config": "activityplanconfig",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.3",
+    "config": "activityplanconfig_1",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.3",
+    "config": "activityplanconfig_2",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "config": "activityplanconfig",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "config": "activityplanconfig_1",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "config": "activityplanconfig_2",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "config": "activityplanconfig_3",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "config": "activityplanconfig_4",
+    "rows": [
+      {
+        "index": "merge2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-11-25T08:00:00Z",
+        "end_time": "2024-12-02T07:29:59Z",
+        "interval": 1801,
+        "repeat": true
+      },
+      {
+        "index": "mergedig2",
+        "group": 11,
+        "priority": 2,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-16T08:00:00Z",
+        "end_time": "2024-12-23T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergemini",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2024-12-09T08:00:00Z",
+        "end_time": "2024-12-16T07:29:59Z",
+        "interval": 606601,
+        "repeat": true
+      },
+      {
+        "index": "mergeani",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2023-09-25T08:00:00Z",
+        "end_time": "2023-10-02T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      },
+      {
+        "index": "mergefeed",
+        "group": 11,
+        "priority": 1,
+        "uiPriority": 1,
+        "homePosition": 1,
+        "start_time": "2026-08-10T08:00:00Z",
+        "end_time": "2026-08-17T07:29:59Z",
+        "interval": 1816201,
+        "repeat": true
+      }
+    ]
+  }
+]

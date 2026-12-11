@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "desktop": {
+    "title": "Merge Joy · 2.7.4 主题资源图册",
+    "cards": 79,
+    "chain": 12,
+    "missing": [],
+    "overflow": false
+  },
+  "mobile": {
+    "overflow": false,
+    "cards": 79
+  },
+  "console_exceptions": [],
+  "requests": [
+    "file:///D:/LibraryG/02-PROJECTS/%E4%BA%A7%E5%93%81%E5%88%86%E6%9E%90/PiggyKingdom/%E6%B4%BB%E5%8A%A8/MergeJoy/%E8%B5%84%E6%BA%90%E5%9B%BE%E5%86%8C-2.7.4.html"
+  ],
+  "checks": [
+    "79/76 theme sprites",
+    "12 main-chain items",
+    "lightbox and PNG download href",
+    "category filter",
+    "empty search",
+    "reset filters",
+    "level 12 states",
+    "dimensions toggle",
+    "comparison zoom",
+    "desktop/mobile no overflow",
+    "all images embedded, no external requests"
+  ]
+}

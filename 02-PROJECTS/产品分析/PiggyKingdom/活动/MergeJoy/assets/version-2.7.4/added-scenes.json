@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1029,
+    "scene": 29,
+    "delay": 0,
+    "duration": 0,
+    "openRounds": [
+      52
+    ],
+    "isLoop": true,
+    "map": 29,
+    "entrance": 29,
+    "element": 29,
+    "ui": 29,
+    "popupColorType": 3,
+    "clockType": 3,
+    "endCurtainType": 8,
+    "closeButtonType": 1,
+    "entranceType": 7,
+    "progressType": 4,
+    "passEntranceType": 3,
+    "passPanelType": 3,
+    "elementSourceRes": [
+      "mergemini_item_7_1",
+      "mergemini_item_8_1",
+      "mergemini_item_1_1",
+      "mergemini_item_1_2",
+      "mergemini_item_1_3",
+      "mergemini_item_1_4",
+      "mergemini_item_1_5",
+      "mergemini_item_1_6",
+      "mergemini_item_1_7",
+      "mergemini_item_1_8",
+      "mergemini_item_1_9",
+      "mergemini_item_1_10",
+      "mergemini_item_1_11",
+      "mergemini_item_1_12"
+    ]
+  },
+  {
+    "id": 1030,
+    "scene": 30,
+    "delay": 0,
+    "duration": 0,
+    "openRounds": [
+      53
+    ],
+    "isLoop": true,
+    "map": 30,
+    "entrance": 30,
+    "element": 30,
+    "ui": 30,
+    "popupColorType": 3,
+    "clockType": 3,
+    "endCurtainType": 6,
+    "closeButtonType": 1,
+    "entranceType": 3,
+    "progressType": 4,
+    "passEntranceType": 4,
+    "passPanelType": 4,
+    "elementSourceRes": [
+      "mergemini_item_7_1",
+      "mergemini_item_8_1",
+      "mergemini_item_1_1",
+      "mergemini_item_1_2",
+      "mergemini_item_1_3",
+      "mergemini_item_1_4",
+      "mergemini_item_1_5",
+      "mergemini_item_1_6",
+      "mergemini_item_1_7",
+      "mergemini_item_1_8",
+      "mergemini_item_1_9",
+      "mergemini_item_1_10",
+      "mergemini_item_1_11",
+      "mergemini_item_1_12"
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "path": "configs/local/activityplanconfig",
+    "member": "assets/bin/Data/5012b95785f6f4d1384422ef924e6bff",
+    "path_id": 1,
+    "sha256": "e971a4ea23e5bd47e8d6a1bf5189e3fa866d7d0521084a213cfa3d8d6afcb07b",
+    "asset_sha256": "8b34f8fb4fa633bc41a75a5c4f1719139bce820a6e32fdafb06b28678212e416"
+  },
+  {
+    "path": "configs/local/activityplanconfig_1",
+    "member": "assets/bin/Data/a2131a366eed64f22bf61e6aacecda6e",
+    "path_id": 1,
+    "sha256": "e971a4ea23e5bd47e8d6a1bf5189e3fa866d7d0521084a213cfa3d8d6afcb07b",
+    "asset_sha256": "711753ea948ee2f7c8430292c8626cbcca1ea20d8935369c53781d180dd97a93"
+  },
+  {
+    "path": "configs/local/activityplanconfig_2",
+    "member": "assets/bin/Data/c6d78aed971d0441b82223806dc6c812",
+    "path_id": 1,
+    "sha256": "b816f7b552b95f1abf053c739536e85b78f2e3b44f240c75610fc241292f69b4",
+    "asset_sha256": "28ce4b1b6caec4a5279aad1330d48c536e0998434b717316550ec5d5affd7b87"
+  },
+  {
+    "path": "configs/local/activitytemplateconfig",
+    "member": "assets/bin/Data/5855d00cf89e54ba7a4b2f1dcb60ef1e",
+    "path_id": 1,
+    "sha256": "0803b8c874c392a477a6e7edc85be4f6a121cd4e691000b7d41e8489511fc5a9",
+    "asset_sha256": "73e2b0e06593afdac91b6493c77ec163c6c797e537aece16f9002c86830ff2cf"
+  },
+  {
+    "path": "configs/local/activitytemplateconfig_1",
+    "member": "assets/bin/Data/ae234b92b09794498a57d2fc8f374f07",
+    "path_id": 1,
+    "sha256": "a3d003c5192ac8db3290015c6081727f130b91b4e3c1175851c8ecf08e2c1a43",
+    "asset_sha256": "60f9932f84c385a634422e8fc9c766290932261a11a9d1b382e839dcb973473e"
+  },
+  {
+    "path": "configs/local/bundleconfig",
+    "member": "assets/bin/Data/98dbea6059b36493b9848571ca97372b",
+    "path_id": 1,
+    "sha256": "7075f48830c1067f63121e9badf8e0cb9352313633dbdedbac69300539694421",
+    "asset_sha256": "b13f13641123945c8e5de1ec30ca98d40c4bc893af3d08f13d278c07916d0705"
+  },
+  {
+    "path": "configs/local/bundlepatchconfig",
+    "member": "assets/bin/Data/824e7f8f403164cabb7e8260ba6eb774",
+    "path_id": 1,
+    "sha256": "b53cf401cde93666523b5a9a140f4dcc154f21f9fcc36eddbcfcda7ea21f61dc",
+    "asset_sha256": "946b878680b52b2c6b8eee9db3e68c6bfabc871cdc8683d55c032d1cf166bf62"
+  },
+  {
+    "path": "configs/local/language_english",
+    "member": "assets/bin/Data/6f7578e93d79c44ebaa8c407f6ecc6a4",
+    "path_id": 1,
+    "sha256": "25bca605532c67eddfda0d78943aaf80b3fe64d14f97a9d427d5ac2af9d464e8",
+    "asset_sha256": "1911bd8240103e5b2adc2fa1cce14623f81abb5c38eb125f75a0fd20482994e2"
+  },
+  {
+    "path": "configs/local/mergeaniconfig",
+    "member": "assets/bin/Data/4d9919c027d664c4e8eb135140410add",
+    "path_id": 1,
+    "sha256": "b45dbe059c17bd353efc61f03b78c184152bdc9e7371fc029af90a1646f2eea2",
+    "asset_sha256": "c1b906de85654f906e0a710e3b66b1b8031d799917e727c058b9966518d5b81e"
+  },
+  {
+    "path": "configs/local/mergeaniconfig_1",
+    "member": "assets/bin/Data/458f9528e6a594bff99be00d7901b0fa",
+    "path_id": 1,
+    "sha256": "87078d622eff4f6b0881ea93e9f6a9d1d2fa5100d84f7215c4dd2b8611897f32",
+    "asset_sha256": "b7bf6a7373e717d5c4590c5af00e243057c0282c603d1ea570e96bc4019fd3c6"
+  },
+  {
+    "path": "configs/local/mergeconfig",
+    "member": "assets/bin/Data/b0cc535002bae44d582d5750b0c13e2b",
+    "path_id": 1,
+    "sha256": "ef88d1e889e631c4df9284ba4254356f061eb8232a2a7cb4baa0f795303adc05",
+    "asset_sha256": "ac46da2812e722b012fa44ab0222c6b33e33d0aec55d0a7dc159b02427a6c91f"
+  },
+  {
+    "path": "configs/local/mergeconfig_1",
+    "member": "assets/bin/Data/ed78f0362c1814362829dad6f4f41902",
+    "path_id": 1,
+    "sha256": "8d7f3568a2e74e966e0e2b44d7377cffb15713909f493444f6462c59c0a86957",
+    "asset_sha256": "5b9ccddd57affe93e37458b1009d06f143508e22712654fd3ca520feb3313912"
+  },
+  {
+    "path": "configs/local/mergeconfig_2",
+    "member": "assets/bin/Data/70df4b535c8ac43fa924551fffa8b949",
+    "path_id": 1,
+    "sha256": "a548c452479a97363c3d70fa148e56af4d4325441cc49abc25474ed4b694a2bd",
+    "asset_sha256": "d462e7527253fbe0468421f78403b567e86b7d629fd384935f978009be8d7bbb"
+  },
+  {
+    "path": "configs/local/mergeconfig_3",
+    "member": "assets/bin/Data/2545053f67dfb4548b1bfe47b4ef2578",
+    "path_id": 1,
+    "sha256": "347668bd7e7562808e4c5124fea106b86d6def4cd7dd168ce48ab1453ff09441",
+    "asset_sha256": "3b7370418cd5e53b75f3000bcaeaa12cfa1ba51c3543828a1e41ae37737b3a8b"
+  },
+  {
+    "path": "configs/local/mergedig2config",
+    "member": "assets/bin/Data/91a610a2595004b08be6dc4cd172ff96",
+    "path_id": 1,
+    "sha256": "91cc588e63aa1eb2c80d1c6238b5b89ecc85416c4c39bb6f9c9c2d96e6b88b3d",
+    "asset_sha256": "ecb46be53e39cb2340d526e68fb860f9c615e4f535383623f043a63717ba9a2b"
+  },
+  {
+    "path": "configs/local/mergedigconfig",
+    "member": "assets/bin/Data/cdb4709ebb0a44cbeaaf3425f031a162",
+    "path_id": 1,
+    "sha256": "87afc7ee2711e615efc68d7e27c14b1dfbe75f17d5694902f55653e9474c8980",
+    "asset_sha256": "7b89389f7d10c0a8ca50b73635f12075e88d5e5523da4978ecb0bd192068c2da"
+  },
+  {
+    "path": "configs/local/mergefeedconfig",
+    "member": "assets/bin/Data/be4fe6cb109694d70b6032f8a5563f1d",
+    "path_id": 1,
+    "sha256": "531c932119c03952059f9ddee8aa48e13cce399cd10e8e76ae8523bfdabe1daf",
+    "asset_sha256": "2d2aa1b24bf3d1e2649409959a14636a8c08d3bc43a078d7a6e5a6a1ab3f694e"
+  },
+  {
+    "path": "configs/local/mergefeedconfig_1",
+    "member": "assets/bin/Data/7fafd4af202ea42aa9f7cff0d923619e",
+    "path_id": 1,
+    "sha256": "4e90936fc4edbb5cbf4f0de222e986e72594b622e2bde6ba584f8cccde1b95a0",
+    "asset_sha256": "f33ce95ab7fb7794c52ab763629b03519cb141275307778e9303cf1a80e0e9e8"
+  },
+  {
+    "path": "configs/local/mergeminiconfig",
+    "member": "assets/bin/Data/9a7be83ed91834d39b353acff1c066a9",
+    "path_id": 1,
+    "sha256": "5de890e1259f243ac36bc207b9cd7a71c8ef98d5bbcc695f7b3f6a3c7b45b467",
+    "asset_sha256": "e7ed3834c371036c034c3ced5a542b18b5ada3bef1ffaec97afe45a3b23a4e49"
+  },
+  {
+    "path": "configs/local/mergeminiconfig_1",
+    "member": "assets/bin/Data/4dcbeb58b1c9b43c28a88c99e5ef5915",
+    "path_id": 1,
+    "sha256": "006e385ab42858341f55169880d8fa7eed9809037c18a8e29cc2712fde250bfc",
+    "asset_sha256": "f1abe520d92ae719a02b44b6bae28f3617555ab548e3d1ad6d924c51dbc71d89"
+  },
+  {
+    "path": "configs/local/mergepassconfig",
+    "member": "assets/bin/Data/21cfef918479747fdab2035f0a6a98be",
+    "path_id": 1,
+    "sha256": "d0429abbf0f7706f7c915216f8b88fd7dc4bb082245ff19aaeb0936dbcdfaaab",
+    "asset_sha256": "8dd9134ce4c51c61bb15d8be269dad5407538dbc0e519a81690b9cedb4d082e8"
+  },
+  {
+    "path": "configs/local/mergepassconfig_1",
+    "member": "assets/bin/Data/dfffc2769af7c4c66a15b5ce51855bca",
+    "path_id": 1,
+    "sha256": "28903b1a799951838b5d92ebded45ca786900c03c19a071e4cab9ee62fdb05bc",
+    "asset_sha256": "bab62e446001a22b15c91251f180d2c26e9eae0615410f21b58cc3000f3307d8"
+  },
+  {
+    "path": "configs/local/remoteconfigaprelation",
+    "member": "assets/bin/Data/420c32655953140bbb3822b7512e0cf8",
+    "path_id": 1,
+    "sha256": "bd9f15f61ace59774e3356ea99be91359273c7cfc1c5c9a738c283a57bb30457",
+    "asset_sha256": "132a6d6217b0527ebded2c254de18a90487a9b89f27a8ab2504800b00a92cfae"
+  }
+]

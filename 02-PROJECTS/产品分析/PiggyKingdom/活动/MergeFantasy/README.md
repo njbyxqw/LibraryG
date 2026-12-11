@@ -10,6 +10,8 @@ tags: [产品分析, PiggyKingdom, MergeFantasy, 活动]
 
 # Merge Fantasy 功能档案
 
+**当前图册：[Merge Fantasy 全期资源图册](资源图册.html)**。收录9个当前配置主题；静态引用已解析607个对象，含运行时换图推导的引用并集625个。此为引用统计，不等于制作必需图数量。首块为资源拼合示意，实拍另作对照；HTML内嵌展示图，原件已归LG专用资源区。**制作清单尚未验收**，见[[02-PROJECTS/产品分析/PiggyKingdom/活动/背景与Spine完整资源核查-2.7.4#资源交付可信度复核|核查与待修项]]。
+
 Piggy Kingdom `2.7.3 / 203` 的限时二合活动，内部标识为 `mergeani`。主关卡提供工具，活动内通过采集、二合、开地和喂养推进合成链。当前规则已有同版本包内配置与客户端代码支撑。2026-11-18 Windows 样本未开启活动，线上期号、主题及实机展示待核。
 
 | 要查什么 | 文件 | 维护内容 |
@@ -25,3 +27,9 @@ Piggy Kingdom `2.7.3 / 203` 的限时二合活动，内部标识为 `mergeani`�
 - [[02-PROJECTS/产品分析/PiggyKingdom/_MOC|Piggy Kingdom 产品入口]]
 - [[02-PROJECTS/产品分析/PiggyKingdom/活动/Merge系列活动与历史清单|Merge 系列活动与历史清单]]
 - [[02-PROJECTS/产品分析/方法-竞品模块分析与持续维护#参照 TS Docs 组织功能档案|功能文档结构参考]]
+
+### 2026-12-11 全期背景与Spine补齐
+
+[全期图册](资源图册.html#complete-theme-resources)覆盖9个当前配置主题，主题库存1990个图片对象、49套Spine、459个区域；原直接引用图更新为607件。提供逐期及全类型原始Bundle／原图／骨骼文件下载。主题导出和Spine纹理缺口均0；共用UI尚有1个图片对象未取得。验证与来源见[[02-PROJECTS/产品分析/PiggyKingdom/活动/背景与Spine完整资源核查-2.7.4]]。上述为导出阶段记录；当前原件在`06-PRODUCT-ASSETS/PiggyKingdom/2.7.4/02-Art/merge-albums/complete/`，网页可独立浏览。
+
+组合效果补充：本册Spine条目已加入原始骨骼渲染的完整造型及效果PNG下载。Joy30另有背景＋角色整体拼合；其余为骨骼预览，非完整页面实拍。[[02-PROJECTS/产品分析/PiggyKingdom/活动/背景与Spine完整资源核查-2.7.4#2026-12-11 组合效果预览|来源、预览与验证]]。

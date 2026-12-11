@@ -1,0 +1,1416 @@
+{
+  "scope": "Existing static pointers + explicitly recorded historical runtime deductions; no claim of exhaustive runtime/visual coverage",
+  "delivery_status": "needs-review-for-production",
+  "types": {
+    "Joy": {
+      "themes": 30,
+      "static_objects": 853,
+      "runtime_deduction_extra": 33,
+      "reference_union": 886,
+      "inventory_objects": 3643,
+      "inventory_without_this_reference_evidence": 2757,
+      "unresolved_objects": [
+        "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+        "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+      ],
+      "same_name_multiple_sprite_objects": 128,
+      "scenes": {
+        "1": {
+          "static_resolved": 71,
+          "runtime_deduction_extra": 2,
+          "reference_union": 73,
+          "inventory_objects": 282,
+          "inventory_without_this_reference_evidence": 209,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "2": {
+          "static_resolved": 71,
+          "runtime_deduction_extra": 2,
+          "reference_union": 73,
+          "inventory_objects": 302,
+          "inventory_without_this_reference_evidence": 229,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "3": {
+          "static_resolved": 75,
+          "runtime_deduction_extra": 2,
+          "reference_union": 77,
+          "inventory_objects": 328,
+          "inventory_without_this_reference_evidence": 251,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "4": {
+          "static_resolved": 74,
+          "runtime_deduction_extra": 2,
+          "reference_union": 76,
+          "inventory_objects": 303,
+          "inventory_without_this_reference_evidence": 227,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "5": {
+          "static_resolved": 89,
+          "runtime_deduction_extra": 2,
+          "reference_union": 91,
+          "inventory_objects": 362,
+          "inventory_without_this_reference_evidence": 271,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "6": {
+          "static_resolved": 70,
+          "runtime_deduction_extra": 2,
+          "reference_union": 72,
+          "inventory_objects": 297,
+          "inventory_without_this_reference_evidence": 225,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "7": {
+          "static_resolved": 68,
+          "runtime_deduction_extra": 2,
+          "reference_union": 70,
+          "inventory_objects": 295,
+          "inventory_without_this_reference_evidence": 225,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "8": {
+          "static_resolved": 68,
+          "runtime_deduction_extra": 2,
+          "reference_union": 70,
+          "inventory_objects": 292,
+          "inventory_without_this_reference_evidence": 222,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "9": {
+          "static_resolved": 79,
+          "runtime_deduction_extra": 2,
+          "reference_union": 81,
+          "inventory_objects": 311,
+          "inventory_without_this_reference_evidence": 230,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "10": {
+          "static_resolved": 69,
+          "runtime_deduction_extra": 2,
+          "reference_union": 71,
+          "inventory_objects": 293,
+          "inventory_without_this_reference_evidence": 222,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "11": {
+          "static_resolved": 69,
+          "runtime_deduction_extra": 2,
+          "reference_union": 71,
+          "inventory_objects": 295,
+          "inventory_without_this_reference_evidence": 224,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "12": {
+          "static_resolved": 70,
+          "runtime_deduction_extra": 2,
+          "reference_union": 72,
+          "inventory_objects": 296,
+          "inventory_without_this_reference_evidence": 224,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "13": {
+          "static_resolved": 72,
+          "runtime_deduction_extra": 2,
+          "reference_union": 74,
+          "inventory_objects": 308,
+          "inventory_without_this_reference_evidence": 234,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "14": {
+          "static_resolved": 71,
+          "runtime_deduction_extra": 2,
+          "reference_union": 73,
+          "inventory_objects": 307,
+          "inventory_without_this_reference_evidence": 234,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "15": {
+          "static_resolved": 75,
+          "runtime_deduction_extra": 2,
+          "reference_union": 77,
+          "inventory_objects": 316,
+          "inventory_without_this_reference_evidence": 239,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "16": {
+          "static_resolved": 72,
+          "runtime_deduction_extra": 2,
+          "reference_union": 74,
+          "inventory_objects": 308,
+          "inventory_without_this_reference_evidence": 234,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "17": {
+          "static_resolved": 76,
+          "runtime_deduction_extra": 2,
+          "reference_union": 78,
+          "inventory_objects": 322,
+          "inventory_without_this_reference_evidence": 244,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "18": {
+          "static_resolved": 72,
+          "runtime_deduction_extra": 2,
+          "reference_union": 74,
+          "inventory_objects": 307,
+          "inventory_without_this_reference_evidence": 233,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "19": {
+          "static_resolved": 73,
+          "runtime_deduction_extra": 2,
+          "reference_union": 75,
+          "inventory_objects": 307,
+          "inventory_without_this_reference_evidence": 232,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "20": {
+          "static_resolved": 64,
+          "runtime_deduction_extra": 2,
+          "reference_union": 66,
+          "inventory_objects": 303,
+          "inventory_without_this_reference_evidence": 237,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "21": {
+          "static_resolved": 74,
+          "runtime_deduction_extra": 2,
+          "reference_union": 76,
+          "inventory_objects": 316,
+          "inventory_without_this_reference_evidence": 240,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "22": {
+          "static_resolved": 72,
+          "runtime_deduction_extra": 2,
+          "reference_union": 74,
+          "inventory_objects": 303,
+          "inventory_without_this_reference_evidence": 229,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "23": {
+          "static_resolved": 72,
+          "runtime_deduction_extra": 2,
+          "reference_union": 74,
+          "inventory_objects": 314,
+          "inventory_without_this_reference_evidence": 240,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "24": {
+          "static_resolved": 65,
+          "runtime_deduction_extra": 2,
+          "reference_union": 67,
+          "inventory_objects": 317,
+          "inventory_without_this_reference_evidence": 250,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "25": {
+          "static_resolved": 65,
+          "runtime_deduction_extra": 2,
+          "reference_union": 67,
+          "inventory_objects": 312,
+          "inventory_without_this_reference_evidence": 245,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "26": {
+          "static_resolved": 65,
+          "runtime_deduction_extra": 2,
+          "reference_union": 67,
+          "inventory_objects": 313,
+          "inventory_without_this_reference_evidence": 246,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "27": {
+          "static_resolved": 73,
+          "runtime_deduction_extra": 2,
+          "reference_union": 75,
+          "inventory_objects": 311,
+          "inventory_without_this_reference_evidence": 236,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "28": {
+          "static_resolved": 71,
+          "runtime_deduction_extra": 2,
+          "reference_union": 73,
+          "inventory_objects": 305,
+          "inventory_without_this_reference_evidence": 232,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "29": {
+          "static_resolved": 67,
+          "runtime_deduction_extra": 2,
+          "reference_union": 69,
+          "inventory_objects": 313,
+          "inventory_without_this_reference_evidence": 244,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "30": {
+          "static_resolved": 74,
+          "runtime_deduction_extra": 2,
+          "reference_union": 76,
+          "inventory_objects": 313,
+          "inventory_without_this_reference_evidence": 237,
+          "unresolved_objects": [
+            "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+            "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        }
+      }
+    },
+    "Fantasy": {
+      "themes": 9,
+      "static_objects": 607,
+      "runtime_deduction_extra": 18,
+      "reference_union": 625,
+      "inventory_objects": 2196,
+      "inventory_without_this_reference_evidence": 1571,
+      "unresolved_objects": [
+        "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+      ],
+      "same_name_multiple_sprite_objects": 155,
+      "scenes": {
+        "1": {
+          "static_resolved": 77,
+          "runtime_deduction_extra": 2,
+          "reference_union": 79,
+          "inventory_objects": 351,
+          "inventory_without_this_reference_evidence": 272,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "4": {
+          "static_resolved": 78,
+          "runtime_deduction_extra": 2,
+          "reference_union": 80,
+          "inventory_objects": 441,
+          "inventory_without_this_reference_evidence": 361,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "5": {
+          "static_resolved": 77,
+          "runtime_deduction_extra": 2,
+          "reference_union": 79,
+          "inventory_objects": 479,
+          "inventory_without_this_reference_evidence": 400,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "6": {
+          "static_resolved": 94,
+          "runtime_deduction_extra": 2,
+          "reference_union": 96,
+          "inventory_objects": 446,
+          "inventory_without_this_reference_evidence": 350,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "7": {
+          "static_resolved": 95,
+          "runtime_deduction_extra": 2,
+          "reference_union": 97,
+          "inventory_objects": 530,
+          "inventory_without_this_reference_evidence": 433,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "8": {
+          "static_resolved": 109,
+          "runtime_deduction_extra": 2,
+          "reference_union": 111,
+          "inventory_objects": 508,
+          "inventory_without_this_reference_evidence": 397,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "9": {
+          "static_resolved": 105,
+          "runtime_deduction_extra": 2,
+          "reference_union": 107,
+          "inventory_objects": 427,
+          "inventory_without_this_reference_evidence": 320,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "10": {
+          "static_resolved": 112,
+          "runtime_deduction_extra": 2,
+          "reference_union": 114,
+          "inventory_objects": 409,
+          "inventory_without_this_reference_evidence": 295,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "11": {
+          "static_resolved": 102,
+          "runtime_deduction_extra": 2,
+          "reference_union": 104,
+          "inventory_objects": 390,
+          "inventory_without_this_reference_evidence": 286,
+          "unresolved_objects": [
+            "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657"
+          ],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        }
+      }
+    },
+    "Feed": {
+      "themes": 3,
+      "static_objects": 212,
+      "runtime_deduction_extra": 0,
+      "reference_union": 212,
+      "inventory_objects": 683,
+      "inventory_without_this_reference_evidence": 471,
+      "unresolved_objects": [],
+      "same_name_multiple_sprite_objects": 85,
+      "scenes": {
+        "1": {
+          "static_resolved": 93,
+          "runtime_deduction_extra": 0,
+          "reference_union": 93,
+          "inventory_objects": 344,
+          "inventory_without_this_reference_evidence": 251,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "2": {
+          "static_resolved": 85,
+          "runtime_deduction_extra": 0,
+          "reference_union": 85,
+          "inventory_objects": 377,
+          "inventory_without_this_reference_evidence": 292,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "3": {
+          "static_resolved": 93,
+          "runtime_deduction_extra": 0,
+          "reference_union": 93,
+          "inventory_objects": 378,
+          "inventory_without_this_reference_evidence": 285,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        }
+      }
+    },
+    "Wonders": {
+      "themes": 3,
+      "static_objects": 352,
+      "runtime_deduction_extra": 0,
+      "reference_union": 352,
+      "inventory_objects": 1081,
+      "inventory_without_this_reference_evidence": 729,
+      "unresolved_objects": [],
+      "same_name_multiple_sprite_objects": 160,
+      "scenes": {
+        "1": {
+          "static_resolved": 205,
+          "runtime_deduction_extra": 0,
+          "reference_union": 205,
+          "inventory_objects": 779,
+          "inventory_without_this_reference_evidence": 574,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "2": {
+          "static_resolved": 174,
+          "runtime_deduction_extra": 0,
+          "reference_union": 174,
+          "inventory_objects": 780,
+          "inventory_without_this_reference_evidence": 606,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        },
+        "3": {
+          "static_resolved": 159,
+          "runtime_deduction_extra": 0,
+          "reference_union": 159,
+          "inventory_objects": 796,
+          "inventory_without_this_reference_evidence": 637,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        }
+      }
+    },
+    "Adventure": {
+      "themes": 1,
+      "static_objects": 90,
+      "runtime_deduction_extra": 0,
+      "reference_union": 90,
+      "inventory_objects": 369,
+      "inventory_without_this_reference_evidence": 279,
+      "unresolved_objects": [],
+      "same_name_multiple_sprite_objects": 20,
+      "scenes": {
+        "1": {
+          "static_resolved": 90,
+          "runtime_deduction_extra": 0,
+          "reference_union": 90,
+          "inventory_objects": 369,
+          "inventory_without_this_reference_evidence": 279,
+          "unresolved_objects": [],
+          "reference_check": {
+            "missing": [],
+            "unsupported": []
+          },
+          "runtime_reference_check": {
+            "missing": [],
+            "unsupported": []
+          }
+        }
+      }
+    }
+  },
+  "source_hashes": {
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\complete\\Joy\\gallery-data.json": "d9eb982bd642c45eccc26d0f8317530084ad7fe7e7b44e261057f467689ee9cd",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\references\\Joy\\references.json": "be8de03ca7e90f7a5ff11e653b17ae59408927e40cbc274e82ead7ef60b813c3",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\complete\\Fantasy\\gallery-data.json": "1e812ca667a4be2305f8a872d95d604b7de009bc90ffcdc4c496d877944c8406",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\references\\Fantasy\\references.json": "6c6e2f1d94d2cb169c4601d9c9d6234d5ae3a07ca714551557f19d6d02cfc355",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\complete\\Feed\\gallery-data.json": "143ea956588ade752bf0b6fb73dc3370786b652325c107d9551216d5d3dff1d9",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\references\\Feed\\references.json": "f7db09f4c6a111edcd47fb27aeecb1ec8e1abb9ed19336d1c0b655917812f21f",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\complete\\Wonders\\gallery-data.json": "ad017a3f7ed479d1e3c06cf20e45dd47d78c141c4e6aa161894edb4b9b8e6b68",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\references\\Wonders\\references.json": "13a05cb4c00dd5feece410afa9c80e729bab3c2c4d799822b34be1ec92dd4ef9",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\complete\\Adventure\\gallery-data.json": "991e86c3202618bceacb397ce40e812af8fc355689b4edf662c056acfc64c14a",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\02-Art\\merge-albums\\references\\Adventure\\references.json": "41e32dec31585416d85926f80c3eb92e5d73fb48dc54c6fde544dc382cc82223",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeminiconfig.json": "2161948c8fff3c55752d72b7f73917b8be77126fc80e54ee99c742eb83a689c4",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeminiconfig.json": "3c37261cb9e0280b5cf6d938606dba227b236993620b0773456c44b7b39feccf",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeminiconfig_1.json": "09506ff4504f2a8b0aa96853b824fe15959d09a26891568a76ce6d82b589fef5",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeminiconfig_1.json": "8cf226cdda077ae071d747b359f8bb05aaec5dfc13cd10df991efd8eafe15f6b",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeaniconfig.json": "5ee764767010e750b7025af9d48830b779bf1f146d7355b8f9627665852a097d",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeaniconfig.json": "5ee764767010e750b7025af9d48830b779bf1f146d7355b8f9627665852a097d",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeaniconfig_1.json": "ac8d6976e853ee3a20b889586959c5f65f3722058b7ee92b22f7dfd2cb919ca5",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeaniconfig_1.json": "ac8d6976e853ee3a20b889586959c5f65f3722058b7ee92b22f7dfd2cb919ca5",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergefeedconfig.json": "92a8b53e278a79ef5b7efb91c9ea2137465bff7cae7abc44b344baf48e798875",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergefeedconfig.json": "92a8b53e278a79ef5b7efb91c9ea2137465bff7cae7abc44b344baf48e798875",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergefeedconfig_1.json": "f6d49b046ec39cdd7f89ce06ce3ae00b7a1eed5c87e63f994868bdb4136c643c",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergefeedconfig_1.json": "f6d49b046ec39cdd7f89ce06ce3ae00b7a1eed5c87e63f994868bdb4136c643c",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeconfig.json": "a33b7eeaf6adaf9fddb7d39262594a746173c54054a893df4e547fbf5ffc607c",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeconfig.json": "a33b7eeaf6adaf9fddb7d39262594a746173c54054a893df4e547fbf5ffc607c",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeconfig_1.json": "c6adb2bd8d56232ec6d1362fce60df9cce714a91a8a8213d952030c3ef9507a7",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeconfig_1.json": "c6adb2bd8d56232ec6d1362fce60df9cce714a91a8a8213d952030c3ef9507a7",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeconfig_2.json": "d446a8365c0c00f631c16fa69dda5b060554189f92c74c837d03f8acb702100e",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeconfig_2.json": "d446a8365c0c00f631c16fa69dda5b060554189f92c74c837d03f8acb702100e",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergeconfig_3.json": "2633b7c09340ecac007a80e702439f95fc6297a8bf65b4f08409019a3e5a146d",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergeconfig_3.json": "2633b7c09340ecac007a80e702439f95fc6297a8bf65b4f08409019a3e5a146d",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergedigconfig.json": "2a2fb6296cb93519db4952276879ca6979bfdff43682d36b2ce6bd3661c24e45",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergedigconfig.json": "2a2fb6296cb93519db4952276879ca6979bfdff43682d36b2ce6bd3661c24e45",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergedig2config.json": "95c044b72448b9f218ffbe58ed834079caee4fb72bc2188ff139fc201a21a3b6",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergedig2config.json": "95c044b72448b9f218ffbe58ed834079caee4fb72bc2188ff139fc201a21a3b6",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergepassconfig.json": "95a9d092a33e3cfc9b03d3979e5a9c7f4e645ef90be754378978ce9b7028a659",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergepassconfig.json": "95a9d092a33e3cfc9b03d3979e5a9c7f4e645ef90be754378978ce9b7028a659",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.3\\mergepassconfig_1.json": "cc93cac6cd2b4684ba98e9ab3f11ec4a9a45f972e9b0897479ffef7ff84112cd",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\2.7.4\\mergepassconfig_1.json": "cc93cac6cd2b4684ba98e9ab3f11ec4a9a45f972e9b0897479ffef7ff84112cd",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\compose_interface_previews.py": "28f884e84c68a0b7c087c5bf3f770bf0bf99a8ad781b7e8a64f0eaf4d6d41996",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\deduplicate_pass_previews.py": "0d89cdbc2fd37ac64b39461e86dad7a8ce64f92418f3fcefd1f17973e4c1fa94",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\run_v2_qa.py": "6661ac98615d38a53ec1d53d199c93eb1585fbd96078a596d8459030e342d3a9",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\album-v2.js": "7d8094982b490e413bea2bac89e6cd32f244e3d79a985b546f46cfac3a36cf62",
+    "06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\interface-previews.json": "24ce10e1aa0d0fb962ce544cc85bb62e8e5fee03c45125592a4d03dc8cfbd0c3",
+    "02-PROJECTS\\产品分析\\PiggyKingdom\\活动\\MergeJoy\\资源图册.html": "24203ba6accaf039eed085d7e3a2d8e0ddd75932ee5ba611578ad83aa926668e",
+    "02-PROJECTS\\产品分析\\PiggyKingdom\\活动\\MergeFantasy\\资源图册.html": "5e66f35704a2e4c296f58d4b81c14f021242fbe476f83a50560bf1f957192456",
+    "02-PROJECTS\\产品分析\\PiggyKingdom\\活动\\MergeFeed\\资源图册.html": "705cab2ee742ae69fcaada8314caf31219d70cdfbb750c78e8a61838c5378539",
+    "02-PROJECTS\\产品分析\\PiggyKingdom\\活动\\MergeWonders\\资源图册.html": "1a7a728de2478024388e96e32ad0666e855191db5fd30b4a58f1ba99518d3336",
+    "02-PROJECTS\\产品分析\\PiggyKingdom\\活动\\MergeAdventure\\资源图册.html": "c578ab70629d1c75d990f0e29c2a01d7c276426a1a0dce7bbe49a705073e606c"
+  },
+  "issues": [
+    {
+      "id": "preview-selection",
+      "status": "unverified",
+      "detail": "Interface compositor chooses same-name smallest Sprite, uses hand-drawn panels and representative pieces; does not preserve a per-view object/layer manifest."
+    },
+    {
+      "id": "joy-main-bp-entrance",
+      "status": "confirmed-mismatch",
+      "scenes": 30,
+      "detail": "Main preview requests BP task art; prefab entrance references use ui_mergepass_rukou_*."
+    },
+    {
+      "id": "runtime-version",
+      "status": "unverified",
+      "detail": "Progress runtime evidence is from 2.7.3; 2.7.4 package/config verified, complete method/state equivalence not established."
+    },
+    {
+      "id": "download-snapshot",
+      "status": "partial",
+      "detail": "Runtime progress additions are in gallery and Joy type ZIP supplement; original per-theme ZIPs/manifests remain pre-supplement snapshots."
+    },
+    {
+      "id": "missing-originals",
+      "status": "known-open",
+      "keys": [
+        "cab-2bc8afc7e816d097e6bc6814d082377f|-7855388436507449288",
+        "cab-572c65f010de0e3fd96467f9f41af41b|-4370722285536882657",
+        "cab-572c65f010de0e3fd96467f9f41af41b|581655820544654619"
+      ]
+    },
+    {
+      "id": "shared-spine-view",
+      "status": "confirmed-omission",
+      "types": {
+        "Joy": [
+          {
+            "key": "cab-36fba69ab174b8d0cd0f0bed23990ef8|-6672708349723385740",
+            "name": "mergepass_npc_Atlas"
+          }
+        ],
+        "Fantasy": [
+          {
+            "key": "cab-36fba69ab174b8d0cd0f0bed23990ef8|-6672708349723385740",
+            "name": "mergepass_npc_Atlas"
+          }
+        ],
+        "Feed": [
+          {
+            "key": "cab-36fba69ab174b8d0cd0f0bed23990ef8|-6672708349723385740",
+            "name": "mergepass_npc_Atlas"
+          }
+        ],
+        "Wonders": [
+          {
+            "key": "cab-36fba69ab174b8d0cd0f0bed23990ef8|-6672708349723385740",
+            "name": "mergepass_npc_Atlas"
+          }
+        ],
+        "Adventure": [
+          {
+            "key": "cab-36fba69ab174b8d0cd0f0bed23990ef8|-6672708349723385740",
+            "name": "mergepass_npc_Atlas"
+          },
+          {
+            "key": "cab-79d3d687a56702a60070b9c6f60b2b2b|-1412393780727532648",
+            "name": "Mergedig_End_Atlas"
+          }
+        ]
+      },
+      "detail": "Shared Spine data exists, but current sceneBody iterates atlas_ids only; shared_atlas_ids has no client view. Exported 82 sets do not equal 82 accessible assembled previews."
+    }
+  ],
+  "negative_controls": {
+    "known_baseline": {
+      "missing": [],
+      "unsupported": []
+    },
+    "remove_global_progress": {
+      "missing": [
+        "48bea5f1335064b3380e96914bef4b36|2"
+      ],
+      "unsupported": []
+    },
+    "add_unreferenced_object": {
+      "missing": [],
+      "unsupported": [
+        "fixture:unreferenced"
+      ]
+    },
+    "replace_same_name_object": {
+      "missing": [
+        "cab-41c85c6cb904b813038376facb6bf98e|-6217623636120871504"
+      ],
+      "unsupported": [
+        "fixture:same-name-wrong-object"
+      ]
+    }
+  },
+  "version_config_recheck": {
+    "mergeminiconfig": {
+      "equal": false,
+      "changed_top_level_keys": [
+        "scenes_new"
+      ],
+      "old_scenes": 28,
+      "new_scenes": 30,
+      "added_scene_ids": [
+        29,
+        30
+      ]
+    },
+    "mergeminiconfig_1": {
+      "equal": false,
+      "changed_top_level_keys": [
+        "scenes_new"
+      ],
+      "old_scenes": 28,
+      "new_scenes": 30,
+      "added_scene_ids": [
+        29,
+        30
+      ]
+    },
+    "mergeaniconfig": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergeaniconfig_1": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergefeedconfig": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergefeedconfig_1": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergeconfig": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergeconfig_1": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergeconfig_2": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergeconfig_3": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergedigconfig": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergedig2config": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergepassconfig": {
+      "equal": true,
+      "changed_top_level_keys": []
+    },
+    "mergepassconfig_1": {
+      "equal": true,
+      "changed_top_level_keys": []
+    }
+  },
+  "joy_main_bp_entrance": [
+    {
+      "scene": "1",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "2",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "3",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "4",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "5",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "6",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "7",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "8",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "9",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "10",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "11",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "12",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "13",
+      "prefab": "merge_pass_entrance_9",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_purple"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "14",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "15",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "16",
+      "prefab": "merge_pass_entrance_9",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_purple"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "17",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "18",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "19",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "20",
+      "prefab": "merge_pass_entrance_3",
+      "prefab_reference_names": [],
+      "compositor_requested_name": "img_mergepass_task_green",
+      "same_reference": false
+    },
+    {
+      "scene": "21",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "22",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "23",
+      "prefab": "merge_pass_entrance_2",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_blue"
+      ],
+      "compositor_requested_name": "img_mergepass_task_pink",
+      "same_reference": false
+    },
+    {
+      "scene": "24",
+      "prefab": "merge_pass_entrance_3",
+      "prefab_reference_names": [],
+      "compositor_requested_name": "img_mergepass_task_green",
+      "same_reference": false
+    },
+    {
+      "scene": "25",
+      "prefab": "merge_pass_entrance_3",
+      "prefab_reference_names": [],
+      "compositor_requested_name": "img_mergepass_task_green",
+      "same_reference": false
+    },
+    {
+      "scene": "26",
+      "prefab": "merge_pass_entrance_3",
+      "prefab_reference_names": [],
+      "compositor_requested_name": "img_mergepass_task_green",
+      "same_reference": false
+    },
+    {
+      "scene": "27",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "28",
+      "prefab": "merge_pass_entrance_9",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_purple"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    },
+    {
+      "scene": "29",
+      "prefab": "merge_pass_entrance_3",
+      "prefab_reference_names": [],
+      "compositor_requested_name": "img_mergepass_task_green",
+      "same_reference": false
+    },
+    {
+      "scene": "30",
+      "prefab": "merge_pass_entrance_4",
+      "prefab_reference_names": [
+        "ui_mergepass_rukou_green"
+      ],
+      "compositor_requested_name": "img_mergepass_task_purple",
+      "same_reference": false
+    }
+  ],
+  "download_snapshot_evidence": {
+    "Joy30_manifest_contains_global_green": false,
+    "Joy30_zip_global_green_entries": [],
+    "Joy_type_zip_global_green_entries": [
+      "runtime-progress-supplement/ui_common_schedule_green.png"
+    ]
+  },
+  "negative_controls_scope": "Proves these checks detect planted set errors only. Cannot detect undiscovered runtime dependencies, wrong geometry, state semantics, or errors shared with reference extraction.",
+  "counts": {
+    "raw_pointer_rows": 2655,
+    "raw_image_records": 2009,
+    "selected_unique_static_objects": 1989,
+    "selected_unique_inventory_objects": 7467,
+    "checked_reference_image_files": 2040,
+    "known_unique_missing_objects": 3
+  }
+}

@@ -39,6 +39,11 @@ Excalidraw/
 # Large XAPK/APK samples, decoded assets, media exports, and reverse-engineering outputs.
 /06-PRODUCT-ASSETS/
 
+# Piggy merge albums are delivered as self-contained HTML.
+# Guard against regenerated bulk exports appearing in the knowledge tree.
+/02-PROJECTS/产品分析/PiggyKingdom/assets/merge-complete-*/
+/02-PROJECTS/产品分析/PiggyKingdom/活动/Merge*/assets/reference-gallery/
+
 # Local Christmas MergeTwo source packages
 /02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/圣诞二合四版资源包.zip
 /02-PROJECTS/TileScape/参考/二合活动/圣诞换皮/29_小鼠礼物工坊_Simple.zip

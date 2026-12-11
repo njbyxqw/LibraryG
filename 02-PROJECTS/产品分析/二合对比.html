@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Piggy × TF · 二合研究台</title>
+<style>
+:root{--ink:#1a2b30;--muted:#52656a;--line:#dbe4e3;--paper:#f4f6f3;--teal:#08786e;--amber:#966214;--blue:#3762a5}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}a{color:var(--teal)}.wrap{max-width:1280px;margin:auto;padding:36px 32px}header{display:flex;justify-content:space-between;gap:24px;align-items:center}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--teal);font-weight:700}h1{font-size:38px;letter-spacing:-1px;margin:8px 0}h2{font-size:24px;margin:0 0 12px}h3{font-size:17px;margin:0 0 8px}p{margin:8px 0}.muted,small{color:var(--muted)}.meta{text-align:right;font-size:13px}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 24px;border-bottom:1px solid var(--line);padding-bottom:12px}button{border:1px solid var(--line);background:white;border-radius:7px;padding:9px 16px;color:var(--ink)}button[aria-selected=true],button.active{background:var(--ink);color:white;border-color:var(--ink)}button:hover{filter:brightness(.94)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d48d30;outline-offset:3px}.panel[hidden]{display:none}.lead{background:#e3efeb;padding:20px 24px;border-left:4px solid var(--teal);margin-bottom:24px}.lead strong{font-size:20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.box{min-width:0;overflow-x:auto;background:white;border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:24px}.tag{display:inline-block;font-size:12px;padding:3px 8px;border-radius:4px;background:#edf1f1;white-space:nowrap}.pig{color:var(--teal);background:#e4f1ed}.tf{color:var(--blue);background:#e9eff9}.pending{background:#fff1d9;color:#85550c}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th{font-size:12px;color:var(--muted);background:#f6f8f7;white-space:nowrap}th,td{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}td strong{white-space:nowrap}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#f8faf8}.num{font-variant-numeric:tabular-nums;font-weight:650}.note{font-size:13px;color:var(--muted);margin:12px 0 22px}.filters{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:15px}.filters label{margin-left:auto}select,input[type=number]{padding:8px;border:1px solid #b9c9c6;border-radius:5px;background:white;color:var(--ink)}details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600;padding:4px 0}details p{font-size:14px;color:var(--muted)}.barrow{display:grid;grid-template-columns:125px 1fr 105px;align-items:center;gap:12px;margin:17px 0;font-size:14px}.track{height:14px;background:#eef2f1;border-radius:4px;position:relative}.bar{height:100%;border-radius:4px;background:var(--teal)}.bar.tfbar{background:var(--blue)}.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-left:137px;margin-right:117px}.key{font-size:13px;color:var(--muted)}.key b{color:var(--teal)}.key i{color:var(--blue);font-style:normal}.range{position:absolute;top:0;height:14px;background:var(--blue);border-radius:3px}.faint{opacity:.25}.controls{display:grid;grid-template-columns:1fr 1fr;gap:16px}.controls label{display:flex;flex-direction:column;gap:5px;font-size:13px}.controls input{width:100%}.result{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.stat{background:#edf4f0;padding:18px}.stat b{display:block;font-size:32px;line-height:1.3}.formula{font-size:20px;font-weight:650;padding:18px 0}.stack{display:flex;height:24px;border-radius:5px;overflow:hidden}.stack span{background:var(--teal)}.stack span:nth-child(2){background:#8cb9a8}.stack span:nth-child(3){background:#d8b06c}.stack span:nth-child(4){background:#3762a5}footer{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;font-size:12px;color:var(--muted)}.print{background:transparent}.mobilehint{display:none}@media(max-width:760px){.wrap{padding:22px 16px}h1{font-size:29px}header{display:block}.meta{text-align:left;margin-top:12px}.grid{grid-template-columns:1fr}.box{padding:16px}.barrow{grid-template-columns:90px 1fr 80px;gap:8px;font-size:12px}.axis{margin-left:98px;margin-right:88px}.filters label{margin-left:0}.scroll table{min-width:700px}.mobilehint{display:block}.controls{gap:10px}.nav button{padding:8px 11px}.formula{font-size:17px}}@media print{body{background:white}.wrap{max-width:none;padding:0}.nav,.filters,.print,.controls,.presets{display:none!important}.panel[hidden]{display:block}.panel{break-before:page}.panel:first-of-type{break-before:auto}.box{break-inside:avoid}.scroll{overflow:visible}.scroll table{min-width:0}.meta{display:none}details p{display:block}.note{margin:8px 0}}
+</style></head><body><main class="wrap">
+<header><div><div class="eyebrow">PRODUCT RESEARCH / MERGE ECONOMY</div><h1>Piggy × TF 二合研究台</h1><p class="muted">十类玩法，一张对照表。先看结论，再看数值与证据。</p></div><div class="meta">Piggy 2.7.4 · TF 2.14.0<br>研究快照 · 2026.12.11<br><button class="print" onclick="window.print()">打印 / 存为 PDF</button></div></header>
+<nav class="nav" aria-label="报告章节"><button data-tab="overview" aria-selected="true">01 总览对比</button><button data-tab="economy" aria-selected="false">02 成本与 BP</button><button data-tab="variants" aria-selected="false">03 TF 全变体</button><button data-tab="design" aria-selected="false">04 Joy 200关方案</button><button data-tab="evidence" aria-selected="false">05 证据与缺口</button></nav>
+<section class="panel" id="overview"><div class="lead"><strong>最直接的对照是 Joy ↔ Cozy。</strong><p>Joy 用「预置 + 关卡代币 + BP」推进；TF 棋盘合成还要计入「混级宝箱 + 合成返还」。同是二合，不能套用同一套关数公式。</p></div>
+<div class="filters" id="productFilters"><button data-product="all" class="active" aria-pressed="true">全部 10 类</button><button data-product="Piggy" aria-pressed="false">Piggy 5 类</button><button data-product="TF" aria-pressed="false">TF 5 类</button><span id="familyCount" class="muted" aria-live="polite">显示 10 类</span></div><div class="box scroll"><table><thead><tr><th>产品 / 玩法</th><th>棋盘与终点</th><th>推进方式</th><th>完成关数</th><th>结论边界</th></tr></thead><tbody id="familyRows"></tbody></table></div><p class="note">关数 = 成功通关次数，不含失败重试。统一比较情景：尾数5为困难、9为超难，其余普通；TF自身的实际难度排列未验证。TF数字计入返还，未计覆盖与空间限制。</p>
+<div class="grid"><div class="box"><h3>可比较的完成成本</h3><p class="key"><b>■ Piggy：配置预算</b>　<i>■ TF：库存模型区间</i></p><div id="costBars"></div><div class="axis"><span>0</span><span>225</span><span>450关</span></div><p class="note">统一横轴0～450关。TF浅色段连接零点，深色段为变体范围；Joy为从第1关起的指定配置预算。玩法目标、假设不同，不作为难度排名。</p></div><div class="box"><h3>阅读这份比较时，抓住三件事</h3><details open><summary>① 主题数 ≠ 玩法数 ≠ 数值套数</summary><p>TF Land的15个变体复用4块棋盘；Multiple的19个变体对应9条路线。Piggy Feed的牛、鸡、猪表现也属于同一家族。</p></details><details open><summary>② 预置要看“可达”，不能只看总价值</summary><p>冰层、灰格、云区与跨板携带条件，会让理论库存和实际可用库存不同。</p></details><details open><summary>③ 不确定的关数保持空缺</summary><p>生产型、挖掘型和订单型还缺流程核算。表中“待核算”不是零成本，也不是没有玩法终点。</p></details></div></div></section>
+<section class="panel" id="economy" hidden><h2>资源不是同一种计量单位</h2><p class="muted">“一级等值”指折算成一级主链棋子的价值；它不总等于一次投放或一枚代币。</p><div class="grid" style="margin-top:20px"><div class="box"><h3>Piggy 的预置与生产</h3><div class="scroll"><table><thead><tr><th>玩法</th><th>终点纯成本</th><th>base / _1预置</th><th>单次生产</th></tr></thead><tbody><tr><td>Joy</td><td>2048</td><td>1501 / 1309</td><td>1代币 → 1一级棋子</td></tr><tr><td>Fantasy</td><td>2048</td><td>284 / 90</td><td>1 / 2 / 3 / 4一级等值</td></tr><tr><td>Feed</td><td>4096</td><td>572 / 500</td><td>1 / 3 / 6 / 8一级等值</td></tr><tr><td>Adventure</td><td>最终4096</td><td>五段直接预置2414</td><td>挖掘产出另算</td></tr><tr><td>Wonders</td><td>多链订单</td><td>不按单链相减</td><td>需要订单及箱池</td></tr></tbody></table></div><p class="note">Fantasy按已开土地数改变产量；Feed档位触发时点待核。Adventure预置未含挖掘产出，不能直接用4096−2414换算关数。</p></div><div class="box"><h3>Piggy 的 BP 资源总量</h3><table><thead><tr><th>玩法</th><th>免费</th><th>资源版付费额外</th><th>最高任务门槛</th></tr></thead><tbody><tr><td>Wonders</td><td>37</td><td>185</td><td>累计消耗250</td></tr><tr><td>Joy</td><td>50</td><td>200</td><td>合出11级</td></tr><tr><td>Fantasy</td><td>45</td><td>200</td><td>累计消耗300</td></tr><tr><td>Feed</td><td>34</td><td>144</td><td>累计消耗300</td></tr><tr><td>Adventure</td><td colspan="3">所查两张共用BP表无任务</td></tr></tbody></table><p class="note">付费数字仅指资源版 _1，base付费轨不能套用。只抵扣终点前能领取的奖励；Fantasy / Feed可能先完成主链，尚未领满BP。</p></div></div><div class="grid"><div class="box"><h3>TF 按难度发箱，不再乘1 / 3 / 5</h3><table><thead><tr><th>样本</th><th>普通 / 困难 / 超难</th><th>平均等值 / 关</th></tr></thead><tbody><tr><td>Cozy 12001/03/05</td><td>5 / 8 / 10</td><td>5.8</td></tr><tr><td>Cozy 12011/12/13</td><td>5 / 7 / 9</td><td>5.6</td></tr><tr><td>Land 12201/03/04</td><td>4 / 8 / 10</td><td>5.0</td></tr><tr><td>Land 12202</td><td>4 / 7 / 9</td><td>4.8</td></tr><tr><td>Multiple 12130～33</td><td>4 / 7 / 10</td><td>4.9</td></tr></tbody></table><p class="note">样本开场箱给4个一级棋子，模型计一次。新合成棋子的主链返还循环投入，预置高阶棋子不补发历史返还。未计付费礼包。</p></div><div class="box"><h3>Joy 指定配置的免费 / 付费预算</h3><p>12级终点2048 − 预置1309 − 开场2 − 免费BP50</p><div class="result"><div class="stat">免费剩余代币<b>687</b>从第1关起429关</div><div class="stat">资源版付费剩余代币<b>487</b>从第1关起305关</div></div><p class="note">从第60关开始分别需要430 / 306关。未计本地实验赠币；付费预算假定额外200资源全部可领取。</p><details><summary>查看纯二合成本</summary><p>1～14级依次：1、2、4、8、16、32、64、128、256、512、1024、2048、4096、8192。中间等级已含在终点成本内，不能逐级再相加。</p></details></div></div></section>
+<section class="panel" id="variants" hidden><h2>TF 全变体明细</h2><p class="muted">44条副本映射，43条完成库存模拟；Multiple 05的四块棋盘资源尚缺。</p><div class="filters" style="margin-top:20px"><label style="margin-left:0">玩法 <select id="variantType"><option value="all">全部44条</option><option value="cozy">Cozy · 10条</option><option value="land">Land · 15条</option><option value="multiple">Multiple · 19条</option></select></label><span id="variantCount" aria-live="polite"></span></div><div class="box scroll"><table><thead><tr><th>副本</th><th>棋盘ID</th><th>阶段目标</th><th>预置一级等值</th><th>含返还关数</th><th>不计返还*</th></tr></thead><tbody id="variantRows"></tbody></table></div><p class="note">* 不计返还列固定从第1关起；含返还范围枚举起始尾数1～0。所有预置在本阶段开始即视为可用、无限空间、主链库存可携带；不是实机成绩或保证上限。配置存在不代表当前账号正在开放。</p></section>
+<section class="panel" id="design" hidden><div class="lead"><strong>免费200关：预置增加352，免费BP增加15。</strong><p>保持关卡1 / 3 / 5币不变，把预置1309 → 1661，免费BP50 → 65。合计补足367一级等值。</p></div><div class="grid"><div class="box"><h3>建议方案的资源构成</h3><div class="formula">1661 + 65 + 2 + 320 = 2048</div><div class="stack" aria-label="预置1661、免费BP65、开场2、关卡320"><span style="width:81.1035%"></span><span style="width:3.1738%"></span><span style="width:.0977%"></span><span style="width:15.625%"></span></div><p class="note">预置1661 · 免费BP65 · 开场2 · 200关产出320</p><table><thead><tr><th>预置调整</th><th>增加等值</th></tr></thead><tbody><tr><td>1个7级 → 9级</td><td>+192</td></tr><tr><td>2个7级 → 8级</td><td>+128</td></tr><tr><td>2个5级 → 6级</td><td>+32</td></tr><tr><td>免费BP 50 → 65</td><td>+15</td></tr></tbody></table><p class="note">免费BP建议分档：1、1、2、2、4、5、8、10、14、18。方案未实施，需验证5个改动格的解冰路径、空间和奖励领取时点。</p></div><div class="box"><h3>Joy 预算试算</h3><p class="note">终点固定12级、开场2。输入均为一级等值；仅做守恒与关卡累计，不模拟解冰。</p><div class="presets filters"><button id="original">原配置</button><button id="suggested">200关建议</button></div><div class="controls"><label>预置价值<input id="preset" type="number" min="0" max="2048" value="1661"></label><label>免费BP<input id="freebp" type="number" min="0" max="2048" value="65"></label><label>付费额外资源<input id="paidbp" type="number" min="0" max="2048" value="200"></label><label>起始关卡<input id="start" type="number" min="1" max="100000" value="1"></label></div><div class="result" aria-live="polite"><div class="stat">免费所需关数<b id="freeWins">200</b><span id="freeNeed"></span></div><div class="stat">付费所需关数<b id="paidWins">76</b><span id="paidNeed"></span></div></div><p id="calcNote" class="note"></p><p class="note">在200关建议下：保留额外200资源，均值约75关，从第1关起实际76关；改成80资源约150关；改成128资源约120关。实际尾数会影响精确值。</p></div></div></section>
+<section class="panel" id="evidence" hidden><h2>哪些已确认，哪些还不能下结论</h2><div class="grid" style="margin-top:20px"><div class="box"><h3>已验证的部分</h3><details open><summary>实机：Joy代币与资源恢复</summary><p>备份后200代币冷启动保留；投放一次扣至199，HOME触发落盘，再次冷启动仍199且棋子保留。临时改本地门槛后已进入Joy，缺失棋盘包自动补回。联网可能恢复门槛，任意期次切换未验证。</p></details><details open><summary>静态：配置、资源与部分消费者</summary><p>Piggy五类主表、预置和两版BP；TF活动模板、副本映射、棋盘与宝箱引用；TF合成返还及跨板转存消费者。</p></details><details open><summary>模型：不是线上完成记录</summary><p>Cozy 78～120、Land 111～173、已取得Multiple路线99～183关。未计覆盖、空间、实际解锁顺序与礼包。Joy200关是配表建议，未改游戏。</p></details></div><div class="box"><h3>完成成本的明确缺口</h3><table><thead><tr><th>玩法</th><th>还需要什么</th></tr></thead><tbody><tr><td>Wonders</td><td>订单需求、箱池与heal阈值联算</td></tr><tr><td>Adventure</td><td>挖掘耐久、产出及阶段携带流程</td></tr><tr><td>Fantasy / Feed</td><td>生产档位时间线、BP终点前可领量</td></tr><tr><td>Multiple 05</td><td>棋盘12115～12118资源</td></tr><tr><td>Order</td><td>终期奖励目标、订单流、生成器能耗</td></tr><tr><td>Drop</td><td>掉落／合并消费者、结算发放与终点</td></tr></tbody></table></div></div><div class="box"><h3>来源与详细研究</h3><p>本页依据本地研究快照，未重新核验线上当前活动。当前账号排期、服务端分层和付费选表不能由静态配置独立确认。</p><p><a href="二合机制与完成成本对照-Piggy与TF.md">完整研究与来源记录</a> · <a href="../../06-PRODUCT-ASSETS/TileFamily/2.14.0/04-ReverseEngineering/merge-budget-20261211/all-variant-ranges.json">TF全变体原始计算结果</a> · <a href="PiggyKingdom/代码框架/本地Joy调研操作手册.md">Joy实验与回退手册</a></p><p class="note">网页的核心表格、交互和数据均包含在本文件，可离线查看；来源链接需保留知识库目录结构。</p></div></section>
+<footer>LibraryG · 产品分析　/　Piggy 2.7.4 & Tile Family 2.14.0　/　结论快照 2026-12-11<br>配置事实、库存模拟、设计方案与实机验证分开标注。</footer>
+</main><script id="variant-data" type="application/json">[
+  {
+    "dup": "cozy_merge_01",
+    "boards": [
+      "12001"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 80,
+    "maxWins": 80,
+    "noRefund": 154,
+    "presets": [
+      1157
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_03",
+    "boards": [
+      "12003"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 93,
+    "maxWins": 94,
+    "noRefund": 157,
+    "presets": [
+      1139
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_05",
+    "boards": [
+      "12005"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 113,
+    "maxWins": 114,
+    "noRefund": 159,
+    "presets": [
+      1123
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_02",
+    "boards": [
+      "12002"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 82,
+    "maxWins": 83,
+    "noRefund": 156,
+    "presets": [
+      1143
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_04",
+    "boards": [
+      "12004"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 95,
+    "maxWins": 96,
+    "noRefund": 159,
+    "presets": [
+      1125
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_06",
+    "boards": [
+      "12006"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 115,
+    "maxWins": 116,
+    "noRefund": 159,
+    "presets": [
+      1125
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_07",
+    "boards": [
+      "12011"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 78,
+    "maxWins": 79,
+    "noRefund": 161,
+    "presets": [
+      1143
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_08",
+    "boards": [
+      "12012"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 92,
+    "maxWins": 93,
+    "noRefund": 165,
+    "presets": [
+      1125
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_09",
+    "boards": [
+      "12013"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 120,
+    "maxWins": 120,
+    "noRefund": 173,
+    "presets": [
+      1077
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "cozy_merge_10",
+    "boards": [
+      "12014"
+    ],
+    "startLevel": "38",
+    "boxMatch": true,
+    "minWins": 93,
+    "maxWins": 94,
+    "noRefund": 157,
+    "presets": [
+      1139
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "multiple_merge_01",
+    "boards": [
+      "12101",
+      "12102",
+      "12103"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 111,
+    "maxWins": 112,
+    "noRefund": 159,
+    "presets": [
+      163,
+      506,
+      628
+    ],
+    "targets": [
+      9,
+      11,
+      12
+    ]
+  },
+  {
+    "dup": "multiple_merge_02",
+    "boards": [
+      "12104",
+      "12105",
+      "12106"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 99,
+    "maxWins": 100,
+    "noRefund": 159,
+    "presets": [
+      175,
+      500,
+      756
+    ],
+    "targets": [
+      9,
+      11,
+      12
+    ]
+  },
+  {
+    "dup": "multiple_merge_03",
+    "boards": [
+      "12107",
+      "12108",
+      "12109",
+      "12110"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 133,
+    "maxWins": 135,
+    "noRefund": 214,
+    "presets": [
+      175,
+      516,
+      756,
+      1600
+    ],
+    "targets": [
+      9,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "dup": "multiple_merge_04",
+    "boards": [
+      "12111",
+      "12112",
+      "12113",
+      "12114"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 159,
+    "maxWins": 160,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_05",
+    "boards": [
+      "12115",
+      "12116",
+      "12117",
+      "12118"
+    ],
+    "startLevel": "160",
+    "missing": [
+      "12115",
+      "12116",
+      "12117",
+      "12118"
+    ]
+  },
+  {
+    "dup": "multiple_merge_06",
+    "boards": [
+      "12119",
+      "12120",
+      "12121"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 111,
+    "maxWins": 112,
+    "noRefund": 159,
+    "presets": [
+      163,
+      506,
+      628
+    ],
+    "targets": [
+      9,
+      11,
+      12
+    ]
+  },
+  {
+    "dup": "multiple_merge_07",
+    "boards": [
+      "12122",
+      "12123",
+      "12124",
+      "12125"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 112,
+    "maxWins": 113,
+    "noRefund": 189,
+    "presets": [
+      175,
+      516,
+      876,
+      1600
+    ],
+    "targets": [
+      9,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "dup": "multiple_merge_08",
+    "boards": [
+      "12126",
+      "12127",
+      "12128",
+      "12129"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 159,
+    "maxWins": 160,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_09",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_10",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_11",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_12",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_13",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_14",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_15",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_16",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_17",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_18",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "multiple_merge_19",
+    "boards": [
+      "12130",
+      "12131",
+      "12132",
+      "12133"
+    ],
+    "startLevel": "160",
+    "boxMatch": true,
+    "minWins": 182,
+    "maxWins": 183,
+    "noRefund": 349,
+    "presets": [
+      347,
+      1154,
+      1548,
+      3436
+    ],
+    "targets": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "dup": "land_merge_01",
+    "boards": [
+      "12201"
+    ],
+    "startLevel": "160",
+    "minWins": 111,
+    "maxWins": 113,
+    "noRefund": 165,
+    "presets": [
+      1223
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "land_merge_02",
+    "boards": [
+      "12202"
+    ],
+    "startLevel": "160",
+    "minWins": 145,
+    "maxWins": 146,
+    "noRefund": 193,
+    "presets": [
+      1120
+    ],
+    "targets": [
+      12
+    ]
+  },
+  {
+    "dup": "land_merge_03",
+    "boards": [
+      "12203"
+    ],
+    "startLevel": "160",
+    "minWins": 172,
+    "maxWins": 173,
+    "noRefund": 254,
+    "presets": [
+      2826
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_04",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_05",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_06",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_07",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_08",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_09",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_10",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_11",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_12",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_13",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_14",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  },
+  {
+    "dup": "land_merge_15",
+    "boards": [
+      "12204"
+    ],
+    "startLevel": "160",
+    "minWins": 158,
+    "maxWins": 159,
+    "noRefund": 209,
+    "presets": [
+      3050
+    ],
+    "targets": [
+      13
+    ]
+  }
+]</script><script>
+const families=[
+['Piggy','Joy','6×8 · 12级','代币投放 → 解冰合成','免费429 / 付费305关','指定_1配置；从第1关起'],
+['Piggy','Wonders','7×9 · 订单 / 开灰格','多链订单 → heal → 开地','待核算','开完后仍有大师订单'],
+['Piggy','Adventure','5段 · 最终13级','挖掘 → 合成 → 转存换板','待核算','镐子不等于一级棋子'],
+['Piggy','Fantasy','7×12 · 主链12级','采集升档 + 动物副链','待核算','单次产量随开地变化'],
+['Piggy','Feed','7×14 · 主链13级','喂食 → 混级产出 → 开云','待核算','一级等值1 / 3 / 6 / 8'],
+['TF','Cozy','单棋盘 · 12级','难度宝箱 + 合成返还','78～120关','10变体；库存模型'],
+['TF','Land','分区解锁 · 12 / 13级','宝箱 + 开地 + 合成返还','111～173关','15变体 / 4棋盘；模型'],
+['TF','Multiple','3 / 4棋盘 · 12～14级','宝箱 + 返还 + 跨板携带','99～183关','19变体；缺1条路线'],
+['TF','Order','7×9 · 多链订单','能量 / 生成器 / 订单','待核算','结构确认；终期目标待核'],
+['TF','Drop','分组投放配置','物品 / 代币 / 生成器','待核算','结算与具体合并规则待核']];
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==b.dataset.tab)}));
+function showFamilies(type){const rows=families.filter(r=>type==='all'||r[0]===type);$('familyRows').innerHTML=rows.map(r=>`<tr><td><span class="tag ${r[0]==='TF'?'tf':'pig'}">${r[0]}</span> <strong>${r[1]}</strong></td><td>${r[2]}</td><td>${r[3]}</td><td><span class="${r[4]==='待核算'?'tag pending':'num'}">${r[4]}</span></td><td class="muted">${r[5]}</td></tr>`).join('');$('familyCount').textContent=`显示 ${rows.length} 类`}
+document.querySelectorAll('[data-product]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-product]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});showFamilies(b.dataset.product)}));showFamilies('all');
+$('costBars').innerHTML=[['Joy 免费',429,429],['Joy 资源版付费',305,305],['TF Cozy',78,120],['TF Land',111,173],['TF Multiple',99,183]].map(([n,lo,hi])=>`<div class="barrow"><span>${n}</span><div class="track" role="img" aria-label="${n} ${lo===hi?hi:lo+'至'+hi}关">${lo===hi?`<div class="bar" style="width:${hi/4.5}%"></div>`:`<div class="bar tfbar faint" style="width:${hi/4.5}%"></div><div class="range" style="left:${lo/4.5}%;width:${(hi-lo)/4.5}%"></div>`}</div><span class="num">${lo===hi?hi:lo+'～'+hi}关</span></div>`).join('');
+const variants=JSON.parse($('variant-data').textContent);
+function showVariants(){const v=$('variantType').value;const rows=variants.filter(r=>v==='all'||r.dup.startsWith(v));$('variantRows').innerHTML=rows.map(r=>`<tr><td>${r.dup}</td><td>${r.boards.join(' / ')}</td><td>${r.targets?r.targets.join(' → '):'待核'}</td><td>${r.presets?r.presets.join(' + '):'缺资源'}</td><td class="num">${r.minWins==null?'<span class="tag pending">不估算</span>':r.minWins===r.maxWins?r.minWins:r.minWins+'～'+r.maxWins}</td><td>${r.noRefund??'—'}</td></tr>`).join('');$('variantCount').textContent=`${rows.length} 条映射 · ${rows.filter(r=>r.minWins!=null).length} 条可算`}
+$('variantType').addEventListener('change',showVariants);showVariants();
+function wins(need,start){let n=0,sum=0;while(sum<need){const tail=(start+n)%10;sum+=tail===5?3:tail===9?5:1;n++}return n}
+function calculate(){const keys=['preset','freebp','paidbp','start'];if(keys.some(k=>!$(k).checkValidity()||$(k).value==='')){$('calcNote').textContent='请输入范围内的整数；起始关卡至少为1。';$('freeWins').textContent=$('paidWins').textContent='—';$('freeNeed').textContent=$('paidNeed').textContent='';return}const [pre,free,paid,start]=keys.map(k=>Number($(k).value));const need=Math.max(0,2048-pre-free-2),pn=Math.max(0,need-paid);$('freeWins').textContent=wins(need,start);$('paidWins').textContent=wins(pn,start);$('freeNeed').textContent=`还需 ${need} 代币`;$('paidNeed').textContent=`还需 ${pn} 代币`;$('calcNote').textContent='按尾数5给3币、尾数9给5币，其余1币逐关累计。假定全部填写的BP在终点前可领。'}
+['preset','freebp','paidbp','start'].forEach(k=>$(k).addEventListener('input',calculate));$('original').onclick=()=>{$('preset').value=1309;$('freebp').value=50;$('paidbp').value=200;calculate()};$('suggested').onclick=()=>{$('preset').value=1661;$('freebp').value=65;$('paidbp').value=200;calculate()};calculate();
+</script></body></html>

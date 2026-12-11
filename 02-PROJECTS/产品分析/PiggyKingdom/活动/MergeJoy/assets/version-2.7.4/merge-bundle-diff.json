@@ -1,0 +1,1672 @@
+[
+  {
+    "bundle": "merge_common_items",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_common_items",
+      "ver": 1,
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_common_items",
+      "ver": 1,
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_common_ui",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_common_ui",
+      "ver": 1,
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_common_ui",
+      "ver": 1,
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_element_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_element_1",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_element_1",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_element_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_element_2",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_element_2",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_entrance_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_entrance_1",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_entrance_1",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_entrance_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_entrance_2",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_entrance_2",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_entrance_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_entrance_3",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_entrance_3",
+      "ver": 1,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_map_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_map_1",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_map_1",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_map_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_map_2",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_map_2",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_scene_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_scene_1",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_scene_1",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_scene_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_scene_2",
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_scene_2",
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_ui_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_ui_1",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_ui_1",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_ui_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_ui_2",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_ui_2",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "merge_ui_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "merge_ui_3",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "merge_ui_3",
+      "ver": 4,
+      "group": "Merge",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_board_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_board_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_board_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_board_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_board_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_board_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_board_5",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_board_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_board_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_board_6",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_board_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_board_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_board_7",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_board_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_board_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_entrance_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_entrance_1",
+      "ver": 3,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_entrance_1",
+      "ver": 3,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_item_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_item_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_item_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_item_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_item_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_item_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_item_5",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_item_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_item_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_item_6",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_item_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_item_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_item_7",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_item_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_item_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_scene_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_scene_1",
+      "ver": 3,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_scene_1",
+      "ver": 3,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_ui_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_ui_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_ui_1",
+      "ver": 4,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_ui_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_ui_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_ui_4",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_ui_5",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_ui_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_ui_5",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_ui_6",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_ui_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_ui_6",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergeani_ui_7",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergeani_ui_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergeani_ui_7",
+      "ver": 1,
+      "group": "Mergeani",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergedig_board_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergedig_board_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergedig_board_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergedig_entrance_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergedig_entrance_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergedig_entrance_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergedig_item_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergedig_item_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergedig_item_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergedig_scene_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergedig_scene_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergedig_scene_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergedig_ui_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergedig_ui_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergedig_ui_1",
+      "ver": 2,
+      "group": "Mergedig2",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_board_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_board_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_board_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_entrance_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_entrance_1",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_entrance_1",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_entrance_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_entrance_2",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_entrance_2",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_entrance_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_entrance_3",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_entrance_3",
+      "ver": 1,
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_scene_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_scene_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_scene_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergefeed_ui_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergefeed_ui_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergefeed_ui_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergegfeed_item_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergegfeed_item_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergegfeed_item_1",
+      "group": "Mergefeed",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_1",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_1",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_10",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_10",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_10",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_11",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_11",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_11",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_12",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_12",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_12",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_13",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_13",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_13",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_14",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_14",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_14",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_15",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_15",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_15",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_16",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_16",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_16",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_17",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_17",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_17",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_18",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_18",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_18",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_19",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_19",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_19",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_2",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_2",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_20",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_20",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_20",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_21",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_21",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_21",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_22",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_22",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_22",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_3",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_3",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_4",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_4",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_5",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_5",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_5",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_6",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_6",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_6",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_7",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_7",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_7",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_8",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_8",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_8",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_board_9",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_board_9",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_board_9",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_entrance_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_entrance_1",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_entrance_1",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_entrance_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_entrance_2",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_entrance_2",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_entrance_25",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_entrance_25",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_entrance_25",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_entrance_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_entrance_3",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_entrance_3",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_entrance_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_entrance_4",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_entrance_4",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_1",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_1",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_1",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_10",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_10",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_10",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_11",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_11",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_11",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_12",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_12",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_12",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_13",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_13",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_13",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_14",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_14",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_14",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_15",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_15",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_15",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_16",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_16",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_16",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_17",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_17",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_17",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_18",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_18",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_18",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_19",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_19",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_19",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_2",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_2",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_2",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_20",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_20",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_20",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_21",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_21",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_21",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_22",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_22",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_22",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_3",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_3",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_4",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_4",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_5",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_5",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_5",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_6",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_6",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_6",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_7",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_7",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_7",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_8",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_8",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_8",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_item_9",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_item_9",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_item_9",
+      "ver": 1,
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_scene_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_scene_3",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_scene_3",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_scene_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_scene_4",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_scene_4",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_ui_3",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_ui_3",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_ui_3",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "mergemini_ui_4",
+    "status": "same",
+    "old": {
+      "bd_ty": "mergemini_ui_4",
+      "group": "Mergemini",
+      "check_remote": true
+    },
+    "new": {
+      "bd_ty": "mergemini_ui_4",
+      "group": "Mergemini",
+      "check_remote": true
+    }
+  },
+  {
+    "bundle": "ui_merge",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_merge",
+      "ver": 7,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeEleItem",
+        "MergeEndPanel",
+        "MergeExplainPanel",
+        "MergeGuidePanel",
+        "MergePanel",
+        "MergeShopPanel",
+        "MergeRankPanel"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_merge",
+      "ver": 7,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeEleItem",
+        "MergeEndPanel",
+        "MergeExplainPanel",
+        "MergeGuidePanel",
+        "MergePanel",
+        "MergeShopPanel",
+        "MergeRankPanel"
+      ]
+    }
+  },
+  {
+    "bundle": "ui_mergeani",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_mergeani",
+      "ver": 6,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeaniCollectionPanel",
+        "MergeaniEndPanel",
+        "MergeaniGamePanel",
+        "MergeaniGuidePanel"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_mergeani",
+      "ver": 6,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeaniCollectionPanel",
+        "MergeaniEndPanel",
+        "MergeaniGamePanel",
+        "MergeaniGuidePanel"
+      ]
+    }
+  },
+  {
+    "bundle": "ui_mergedig",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_mergedig",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergedigEndPanel",
+        "MergedigChainPanel",
+        "MergedigGuidePanel",
+        "MergedigGamePanel",
+        "MergedigNextStagePanel"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_mergedig",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergedigEndPanel",
+        "MergedigChainPanel",
+        "MergedigGuidePanel",
+        "MergedigGamePanel",
+        "MergedigNextStagePanel"
+      ]
+    }
+  },
+  {
+    "bundle": "ui_mergefeed",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_mergefeed",
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergefeedGamePanel",
+        "MergefeedGuidePanel",
+        "MergefeedEndPanel"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_mergefeed",
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergefeedGamePanel",
+        "MergefeedGuidePanel",
+        "MergefeedEndPanel"
+      ]
+    }
+  },
+  {
+    "bundle": "ui_mergemini",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_mergemini",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeminiEndPanel",
+        "MergeminiGuidePanel",
+        "MergeminiGamePanel"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_mergemini",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergeminiEndPanel",
+        "MergeminiGuidePanel",
+        "MergeminiGamePanel"
+      ]
+    }
+  },
+  {
+    "bundle": "ui_mergepass",
+    "status": "same",
+    "old": {
+      "bd_ty": "ui_mergepass",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergePassPanel",
+        "MergePassPanel_2",
+        "MergePassPanel_3",
+        "MergePassPanel_4",
+        "MergePassPanel_6",
+        "MergePassPanel_9"
+      ]
+    },
+    "new": {
+      "bd_ty": "ui_mergepass",
+      "ver": 1,
+      "check_remote": true,
+      "download_onstart": 1,
+      "pre_list": [
+        "MergePassPanel",
+        "MergePassPanel_2",
+        "MergePassPanel_3",
+        "MergePassPanel_4",
+        "MergePassPanel_6",
+        "MergePassPanel_9"
+      ]
+    }
+  }
+]

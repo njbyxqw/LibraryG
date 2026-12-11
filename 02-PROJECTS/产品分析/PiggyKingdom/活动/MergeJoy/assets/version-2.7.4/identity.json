@@ -1,0 +1,30 @@
+{
+  "xapk_sha256": "26f1c937b2b2d56a7b454f3f3bd6f7e61e1bba91456a451397dd14ed84313247",
+  "members": [
+    {
+      "name": "com.olleyo.piggy.king.free.apk",
+      "size": 40508403,
+      "sha256": "9a47c8721ff4d74e1d5bca5ce2f8a3419a4660f2ec78e9295d1d28dc0d5c3fe7"
+    },
+    {
+      "name": "icon.png",
+      "size": 48226,
+      "sha256": "b1de3f036c886340bf03380389455ff8914d126df8302cddee01993a6f55b62b"
+    },
+    {
+      "name": "UnityDataAssetPack.apk",
+      "size": 383867558,
+      "sha256": "2b2238cdfccfcdb19db375107c7c9909bc00283b43ba8c224bb913c3c71fe953"
+    },
+    {
+      "name": "config.arm64_v8a.apk",
+      "size": 56277457,
+      "sha256": "9010aa11306a9849ba30ffd30f8a8874a35189e29d34dfed45970a622066c894"
+    },
+    {
+      "name": "manifest.json",
+      "size": 3761,
+      "sha256": "bc5cea60479bb5b8f0dbdf602d6e99c5d36d2ccd057a241352e28c7ab37a6452"
+    }
+  ]
+}

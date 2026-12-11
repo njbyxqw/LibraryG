@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "input": "D:\\LibraryG\\06-PRODUCT-ASSETS\\PiggyKingdom\\2.7.4\\04-ReverseEngineering\\merge-diff-20261211\\package",
+  "historical_2.7.4_comparison": {
+    "base_changed_members_sha256_comparison": [
+      "AndroidManifest.xml"
+    ],
+    "asset_pack_identical": true
+  },
+  "tools": {
+    "UnityPy": "1.25.4",
+    "REA_JADX": "jadx-headless-mcp 0.7.1"
+  },
+  "rea_parent_evidence": "ev_b10b758deb3c3e03d621fd47bab4ad665685a000a3714c093424650165971cfa",
+  "rea_summary_evidence": "ev_d5d3284fb6151c429fd96a312b6c4964f122c59dd3b57f59be49ad5944e31399",
+  "objects": {
+    "CanvasRenderer": 102,
+    "Texture2D": 85,
+    "MonoScript": 59,
+    "MonoBehaviour": 156,
+    "RectTransform": 196,
+    "GameObject": 196,
+    "Sprite": 155,
+    "AssetBundle": 10,
+    "ParticleSystemRenderer": 34,
+    "AnimationClip": 16,
+    "Animator": 30,
+    "ParticleSystem": 34,
+    "AnimatorController": 4,
+    "Material": 4,
+    "SpriteAtlas": 2,
+    "Shader": 2,
+    "TextAsset": 4
+  },
+  "bundle_bytes": 4491757,
+  "schedule_variants_checked": 8,
+  "limitations": [
+    "CDN resources retrieved 2026-12-11, not embedded XAPK assets or a frozen 2.7.4 release snapshot",
+    "No device/online account sampling",
+    "Hot DLL differs between versions; methods not diffed; config equality does not prove identical executable behavior"
+  ]
+}

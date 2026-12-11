@@ -1,0 +1,183 @@
+[
+  {
+    "config": "activityplanconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "activityplanconfig_1",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "activityplanconfig_2",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "activityplanconfig_3",
+    "status": "added",
+    "changed_keys": [
+      "scheduleList"
+    ]
+  },
+  {
+    "config": "activityplanconfig_4",
+    "status": "added",
+    "changed_keys": [
+      "scheduleList"
+    ]
+  },
+  {
+    "config": "activitytemplateconfig",
+    "status": "changed",
+    "changed_keys": [
+      "templateList"
+    ]
+  },
+  {
+    "config": "activitytemplateconfig_1",
+    "status": "changed",
+    "changed_keys": [
+      "templateList"
+    ]
+  },
+  {
+    "config": "bundleconfig",
+    "status": "changed",
+    "changed_keys": [
+      "dms",
+      "info"
+    ]
+  },
+  {
+    "config": "bundlepatchconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "language_english",
+    "status": "changed",
+    "changed_keys": [
+      "",
+      "buildCostconfig1191",
+      "buildCostconfig1192",
+      "buildCostconfig1193",
+      "buildCostconfig1194",
+      "buildCostconfig1195",
+      "buildCostconfig1196",
+      "buildCostconfig1197",
+      "buildCostconfig1198",
+      "buildCostconfig1199",
+      "buildCostconfig1200",
+      "buildconfig107",
+      "memory_hint_farm_23",
+      "memory_hint_farm_25",
+      "memory_hint_farm_3",
+      "memory_hint_farm_49",
+      "memory_hint_forge_25",
+      "memory_hint_garden_17",
+      "memory_hint_hangar_6",
+      "memory_hint_manor_21",
+      "memory_hint_manor_38",
+      "memory_hint_readingroom_7",
+      "memory_hint_temple_15",
+      "memory_hint_temple_19",
+      "memory_hint_temple_22",
+      "memory_hint_temple_24",
+      "memory_hint_temple_39",
+      "memory_hint_temple_47",
+      "memory_hint_temple_8",
+      "memory_hint_terminal_10",
+      "memory_hint_terminal_3",
+      "memory_hint_terminal_4",
+      "memory_hint_terminal_40",
+      "mergeani_logbook_title2_2",
+      "social_follow_btn",
+      "social_follow_desc",
+      "social_follow_title",
+      "superbooster_buy_desc"
+    ]
+  },
+  {
+    "config": "mergeaniconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeaniconfig_1",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeconfig_1",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeconfig_2",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeconfig_3",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergedig2config",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergedigconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergefeedconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergefeedconfig_1",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergeminiconfig",
+    "status": "changed",
+    "changed_keys": [
+      "scenes_new"
+    ]
+  },
+  {
+    "config": "mergeminiconfig_1",
+    "status": "changed",
+    "changed_keys": [
+      "scenes_new"
+    ]
+  },
+  {
+    "config": "mergepassconfig",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "mergepassconfig_1",
+    "status": "same",
+    "changed_keys": []
+  },
+  {
+    "config": "remoteconfigaprelation",
+    "status": "changed",
+    "changed_keys": [
+      "list"
+    ]
+  }
+]

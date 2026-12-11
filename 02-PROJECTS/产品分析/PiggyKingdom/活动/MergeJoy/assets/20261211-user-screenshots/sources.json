@@ -1,0 +1,22 @@
+[
+  {
+    "file": "scene30-main.jpg",
+    "source": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\codex-clipboard-a302ce43-bd6d-4bc1-930b-97283eaddde0.jpg",
+    "provided": "2026-12-11",
+    "dimensions": [
+      581,
+      1278
+    ],
+    "sha256": "e66a13f3d78098431b8ab3749f9757e90c4d308a74fcba1390f2250d45890083"
+  },
+  {
+    "file": "scene30-top-detail.png",
+    "source": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\codex-clipboard-71632c22-452e-4be6-8a23-8ad9c04dd4ab.png",
+    "provided": "2026-12-11",
+    "dimensions": [
+      427,
+      273
+    ],
+    "sha256": "4c577b05728aa65ed5269f1049b41766eb4189f0ec5cc40bc92cf3be1df16d37"
+  }
+]

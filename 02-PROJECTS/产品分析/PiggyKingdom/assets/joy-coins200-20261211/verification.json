@@ -1,0 +1,35 @@
+{
+  "version": "2.7.4/204",
+  "instance": "product-analysis-1",
+  "delta": 200,
+  "before": 0,
+  "afterFirstColdStart": 200,
+  "afterOneSpawn": 199,
+  "afterColdRestart": 199,
+  "final": 199,
+  "consumedDelta": 1,
+  "newCellIndex": 3,
+  "newItemId": 10101,
+  "round": 53,
+  "sceneRow": 1030,
+  "finalAutoPLevel": 106,
+  "savedAfterAndroidHome": true,
+  "archives": [
+    {
+      "file": "external-before.tgz",
+      "members": 98,
+      "sha256": "2f9cf7ae81d4d8f0dfee1c20844b4b94b87de3fc3f5ed8a6f966715e3787e289"
+    },
+    {
+      "file": "private-before.tgz",
+      "members": 108,
+      "sha256": "be117ff0720d087557121c665900cf077d2177aba48afb18ea558af5b6ac3965"
+    }
+  ],
+  "result": "passed",
+  "limitations": [
+    "Local balance edit, not server grant",
+    "Joy entry required separate level106-to60 edits",
+    "One spawn only; no cross-round or multi-device guarantee"
+  ]
+}

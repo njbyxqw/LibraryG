@@ -1,0 +1,52 @@
+{
+  "bundles": [
+    {
+      "member": "assets/aa/Android/snap_art_merge_game_assets_assets_all_a8da5f9ba5639491b091e5f6bede885e.bundle",
+      "sha256": "170ccd1b79548fda22a7da18c6553f723dd3af896deef7e9484037ad994c60bb",
+      "cab": "CAB-a0790233ed3c418c5e5e0c220c1651ea",
+      "externals": [
+        "archive:/CAB-6336ffb619f7127f173f87bbd218b4b8/CAB-6336ffb619f7127f173f87bbd218b4b8",
+        "archive:/CAB-3af82c6318b4506c8d1dee25a6a3ac1a/CAB-3af82c6318b4506c8d1dee25a6a3ac1a",
+        "archive:/CAB-779b5f4cc1493c8b67b77877ac643a32/CAB-779b5f4cc1493c8b67b77877ac643a32",
+        "archive:/CAB-63e16bf85e556b6bddf8c7607fcb65da/CAB-63e16bf85e556b6bddf8c7607fcb65da",
+        "archive:/CAB-fc59e6da6d4495222cb1974ecad8ba04/CAB-fc59e6da6d4495222cb1974ecad8ba04"
+      ]
+    },
+    {
+      "member": "assets/aa/Android/snap_art_merge_game_assets_ref_assets_all_2833fa5adb9d001b9d1fa0aa694ebd87.bundle",
+      "sha256": "373594ee844d03167fbb8a79aed224af6ddca46d06aa49184db7dc3d373ebc6c",
+      "cab": "CAB-6336ffb619f7127f173f87bbd218b4b8",
+      "externals": [
+        "archive:/CAB-63e16bf85e556b6bddf8c7607fcb65da/CAB-63e16bf85e556b6bddf8c7607fcb65da",
+        "archive:/CAB-3af82c6318b4506c8d1dee25a6a3ac1a/CAB-3af82c6318b4506c8d1dee25a6a3ac1a",
+        "archive:/CAB-779b5f4cc1493c8b67b77877ac643a32/CAB-779b5f4cc1493c8b67b77877ac643a32",
+        "archive:/CAB-706e5f49b2b91e430bbc0f780c2a549d/CAB-706e5f49b2b91e430bbc0f780c2a549d",
+        "archive:/CAB-fad724cde95c785cc024d302fb382a88/CAB-fad724cde95c785cc024d302fb382a88",
+        "archive:/CAB-deafa114741f622e6a30e8183a3f2af5/CAB-deafa114741f622e6a30e8183a3f2af5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\01-Decoded\\split_UnityDataAssetPack.apk",
+      "sha256": "f3642162d7f36bb03bb0738c3ba2c260974464c0aaa274e12406e7617d210cc0"
+    },
+    {
+      "path": "06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\01-Decoded\\libil2cpp.so",
+      "sha256": "8ddf8b79c051479526c9e37f13e3fd04c6ac0b72205a5f17c1f6a8b67e72ae17"
+    },
+    {
+      "path": "06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\decoded\\InitConfig\\RemoteCSV\\Config\\config_server_activity.csv",
+      "sha256": "400243afb12f32431c33f9bb25f2c1906bdf9597701ef3009ebb6b303fb8791e"
+    },
+    {
+      "path": "06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\decoded\\InitConfig\\RemoteCSV\\Config\\config_server_activity_dup.csv",
+      "sha256": "b3d2f0bd3a544a2cd10e15ea5d6247e32983ec063370d909f3c6bed2500e6b67"
+    },
+    {
+      "path": "06-PRODUCT-ASSETS\\TileFamily\\2.14.0\\05-Runtime\\20261127-level120\\decoded\\InitConfig\\RemoteCSV\\Config\\config_server_activity_pve_reward.csv",
+      "sha256": "9a584fc89531a019d8c4957f277f0e60422f178f425934025abba551f331d28e"
+    }
+  ],
+  "model": "Inventory simulation; all covered items accessible; 8 normal/1 hard/1 superhard per ten wins; no paid extras; not runtime validation"
+}

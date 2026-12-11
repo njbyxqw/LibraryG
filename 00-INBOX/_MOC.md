@@ -17,6 +17,9 @@ tags: [INBOX, LibraryG, MOC]
 
 | 任务卡 | 状态 | 下一步 | 关联 |
 |---|---|---|---|
+| [[00-INBOX/2026-12-11 - AI产物形式自动选择方案]] | 方案（暂缓） | 等用户主动重提；不自动安装或实施 | 按用途选形式，MD／网页为偏好而非限制 |
+| [[00-INBOX/2026-12-11 - AI产物可靠性与交付验收流程]] | 方案（暂缓） | 等用户主动重提；先评估完整样板与检查有效性试验 | 图册返工复盘、人工介入与GitHub实践参考 |
+| [[00-INBOX/2026-12-10-Slice执行总表\|Slice 首轮执行总表]] | 待办 | 独立执行对话并行领取 01、02、03 | [[02-PROJECTS/Slice/开发方案\|总设计]] |
 | [[00-INBOX/2026-12-01 - LG对话命名与INBOX定期巡检]] | 方案（暂缓） | 待用户主动重提，目前按需使用命名技能 | [[02-PROJECTS/Agent/Skills/name-project-chats/SKILL]] |
 | [[00-INBOX/2026-10-16 - WorkBuddy MT MagicBox状态审查|WorkBuddy MT MagicBox 状态审查]] | 待派发 | 派到 WorkBuddy MT `meatloaf_client`；返回后由 Codex 验收 | [[00-INBOX/2026-10-16 - TileMatch障碍里牌状态梳理派发与进度|障碍梳理父任务]] |
 | [[00-INBOX/2026-10-16 - WorkBuddy MT Flip-JokerFlip状态审查|WorkBuddy MT Flip-JokerFlip 状态审查]] | 完成（有修正验收） | 下一组需另建任务卡；本轮不自动连续派发 | [[00-INBOX/2026-10-16 - TileMatch障碍里牌状态梳理派发与进度|障碍梳理父任务]] |

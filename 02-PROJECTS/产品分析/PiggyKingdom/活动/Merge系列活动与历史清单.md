@@ -10,6 +10,8 @@ tags: [产品分析, PiggyKingdom, Merge, 活动]
 
 # Piggy Kingdom Merge 系列活动与历史清单
 
+**独立全期画册入口：** [Joy](MergeJoy/资源图册.html) · [Fantasy](MergeFantasy/资源图册.html) · [Feed](MergeFeed/资源图册.html) · [Wonders](MergeWonders/资源图册.html) · [Adventure](MergeAdventure/资源图册.html)。12/11按用户指定Docs模板重整，46个当前主题逐期列位，实际界面、直接引用图片和尺寸分列；缺项留空。统计与补图边界见[[02-PROJECTS/产品分析/PiggyKingdom/活动/二合资源图册索引]]，下方旧对照台保留历史状态。
+
 在 Android `2.7.3 / 203` 包内，活动模板和默认排期共同收录了 **5 个 Merge 玩法入口**。Merge Joy 对应 `mergemini`，Merge Fantasy 对应 `mergeani`，各有自己的棋盘和主题轮次。Milk Farm、Chick Feast、Piggy Spa 则是同一个喂养活动在不同场景使用的三种标题。公开资料还留下了 2024 年的水下 Merge Wonders，以及 2026 年的 Labor Day Woodland Merge 宣传卡。
 
 ## 五种活动的基础玩法
@@ -29,6 +31,8 @@ tags: [产品分析, PiggyKingdom, Merge, 活动]
 ## 玩法与主题库存
 
 ### 跨活动期次与资源图册
+
+2.7.4包内增量和场景29／30实物见[[02-PROJECTS/产品分析/PiggyKingdom/活动/MergeJoy/资源与版本改动-2.7.4|二合资源与版本改动]]（12/11复核）。相对2.7.3没有新增独立二合玩法，Joy的`scenes_new`由28增至30；场景30为圣诞冬日动物素材。本次两主题10包、155张Sprite在该报告独立交付，尚未重建下方历史对照台的37／46统计。
 
 [按活动、轮次与场景查界面和资源](二合界面对照台.html#atlas)。2.7.4 主配置选用的场景数组共 46 行。用场景行的地图、物件、UI、入口和场景编号对照归档主题包，37 行至少有一个对应包实物。整页实拍、主题包内预制体及玩法级共用界面分列。包内组件按层级展示，尺寸标为 Unity 局部尺寸差；图像单列 Sprite Rect，Joy 原图册另有导出像素和 PPU。配置列明的轮次只用于索引。
 

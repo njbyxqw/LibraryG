@@ -1,0 +1,88 @@
+{
+  "task": "SLICE-03",
+  "date_shanghai": "2026-12-10",
+  "captured_at": "2026-12-10T18:42:56.1246563+08:00",
+  "scope": "Read-only inventory of Unity Assets plus ProjectVersion and package manifest; no runtime validation; no reference asset extraction",
+  "unity_version": "6000.3.29f1 (96d2fe17529c)",
+  "files": [
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Editor/WorkshopBuild.cs",
+      "bytes": 1310,
+      "sha256": "A3149F950B9C554CAAF176B3F0CB69B0DFB2E6A86D50CA0386FE6DAB9FC5EBFC"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Resources/Paper.shader",
+      "bytes": 510,
+      "sha256": "5F05CD634E354616B5CB6978A7BC94855673D4E1AEC8250D68B387FB55CD1AE2"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Resources/WorkshopLevels.json",
+      "bytes": 3338,
+      "sha256": "9797A6A18680AB433D78E07DD82C00B00373BC2C7C3E7D15B1104971EF1DE1EC"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scenes/Workshop.unity",
+      "bytes": 791,
+      "sha256": "4EE8453B0DE1E5ED0F9F76975ACB16A498A7E6E7CB10676596A16E8A31307D6B"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/ConvexCut.cs",
+      "bytes": 2802,
+      "sha256": "BA97663FFE2BB0D9DA0B7A700256EDF3E6A357C99F43B7E69B6E22DBB3891DC0"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/OwnedMesh.cs",
+      "bytes": 191,
+      "sha256": "1C934FD229C6CFDEF84AECBB3001277C339404E830F32500B707C39A72A6A1F2"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/Receiver.cs",
+      "bytes": 306,
+      "sha256": "42EC346E2F25154E8DFB25E15C6864DA0184F15D6260D53FB041420003C91BF3"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/Sheet.cs",
+      "bytes": 1280,
+      "sha256": "520C585D1619890304E9AA80ED95E60356A73F59E7DD33A6014954BC68FFEAA6"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/Workshop.cs",
+      "bytes": 9057,
+      "sha256": "8E96D5C2EA372F455A59C0FC7E19A337C8E891DEDBBFA3ABCCC9804DEA9FE0AC"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/WorkshopArt.cs",
+      "bytes": 1581,
+      "sha256": "FAD39579573F06F9A9FD53E97A8FD65E67A7A959DE2C1D8DDAD7ECD1688F5802"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Assets/Scripts/WorkshopLevel.cs",
+      "bytes": 642,
+      "sha256": "52F6D243DCC393A9411169B9D97D642B94142A41EFC5D8D5F0AB84C7BB4095C7"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/ProjectSettings/ProjectVersion.txt",
+      "bytes": 85,
+      "sha256": "F598DAD8210F2CA73FAAC42741FEE7AA259E75D979BA2E8515195C24A320E61A"
+    },
+    {
+      "path": "D:/workspace/Slice/Unity/Packages/manifest.json",
+      "bytes": 307,
+      "sha256": "F6569EBAF68834AAF5C5D0CC04501B9C9B4B714DBE5E3A6742CAABA63744E3E5"
+    }
+  ],
+  "feedback_search_patterns": [
+    "AudioSource",
+    "AudioClip",
+    "PlayOneShot",
+    "Handheld.Vibrate",
+    "Haptic",
+    "ParticleSystem",
+    "TrailRenderer",
+    "OnCollisionEnter2D",
+    "Animator"
+  ],
+  "feedback_search_matches": [],
+  "reference_art_files": [],
+  "reference_audio_files": []
+}
