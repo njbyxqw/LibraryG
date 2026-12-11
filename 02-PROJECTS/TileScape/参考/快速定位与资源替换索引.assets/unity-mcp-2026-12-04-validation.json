@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "project": "/Users/dean/TileScape-worktrees/feat-merge",
+  "unityVersion": "6000.3.29f1",
+  "pipelineVersion": "1.0.0",
+  "cliVersion": "1.0.1",
+  "mcpConfig": {
+    "file": "/Users/dean/.codex/config.toml",
+    "server": "unity",
+    "command": "/Users/dean/.unity/bin/unity",
+    "args": [
+      "mcp",
+      "--tool-groups",
+      "--project-path",
+      "/Users/dean/TileScape-worktrees/feat-merge"
+    ]
+  },
+  "protocol": "2024-11-05",
+  "toolsCount": 42,
+  "prefabRead": {
+    "asset": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Prefab/UIActMergeTwoMainPanel.prefab",
+    "root": "UIActMergeTwoMainPanel",
+    "transforms": 224,
+    "images": 122,
+    "imagesWithSprite": 112,
+    "rootSize": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "directChildren": [
+      "HeaderBackdrop",
+      "Background",
+      "Root",
+      "NewElementFlight",
+      "StageSlideInputBlocker"
+    ]
+  },
+  "prefabLayoutRoundTrip": {
+    "source": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Prefab/UIActMergeTwoMainPanel.prefab",
+    "copy": "Assets/__CodexMcpSmoke_20261204_a8c7/UIActMergeTwoMainPanel.prefab",
+    "beforeWidth": 0.0,
+    "savedWidth": 1.0,
+    "transforms": 224,
+    "images": 122,
+    "sourceLayoutUnchanged": true,
+    "openScenesUnchanged": true
+  },
+  "finalChecks": {
+    "prefab_and_meta_unchanged": true,
+    "temporary_asset_folder_removed": true,
+    "temporary_folder_meta_removed": true,
+    "config_only_added_unity_entry": true
+  },
+  "consoleAfter": {
+    "entries": [],
+    "cursor": 7718,
+    "session": "f7ac6fa71dd342ada69a959b3f6b15cf",
+    "returned": 0,
+    "dropped": false,
+    "reset": false,
+    "counts": {
+      "error": 3,
+      "warn": 703,
+      "log": 1294
+    },
+    "groundTruth": {
+      "sampledUtc": "2026-12-04T07:16:43.779852Z",
+      "ageMs": 13,
+      "compilationFailed": false,
+      "compiling": false,
+      "consoleErrors": 0,
+      "consoleWarnings": 0,
+      "consoleLogs": 0,
+      "seeded": true
+    }
+  },
+  "editorAfter": {
+    "status": "ready",
+    "compiling": false,
+    "domainReloadInProgress": false,
+    "codeLoadCount": 22,
+    "autoRefresh": "enabled",
+    "playMode": "stopped",
+    "runInBackground": true,
+    "lastHeartbeat": "2026-12-04T07:16:43.918387Z",
+    "projectPath": "/Users/dean/TileScape-worktrees/feat-merge",
+    "unityVersion": "6000.3.29f1",
+    "role": "main",
+    "instanceName": "Main Editor"
+  },
+  "sourceFileSHA256": {
+    "/Users/dean/TileScape-worktrees/feat-merge/Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Prefab/UIActMergeTwoMainPanel.prefab": "1dda0b79d0a06cce09369f42907941d7a03cbf118eeffaf1e40d6e703df40b00",
+    "/Users/dean/TileScape-worktrees/feat-merge/Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Prefab/UIActMergeTwoMainPanel.prefab.meta": "ef1109c4cb43883c4d5ce2ea7de1124aa9cfcadb2b53a27b269f3dbcfda6ee2d"
+  },
+  "visualScope": {
+    "captureCallSucceeded": true,
+    "gameViewWasFlatBlue": true,
+    "gameplayStarted": false,
+    "prefabVisualAcceptance": false
+  },
+  "desktopLoad": {
+    "codexMcpGetEnabled": true,
+    "currentConversationToolsLoaded": false,
+    "manualStep": "Settings > MCP servers > unity > Restart",
+    "reason": "Computer Use forbids operating com.openai.codex; no desktop reload tool available."
+  },
+  "evaluation": "MCP protocol, discovery, asset lookup, prefab copy, layout save/read and cleanup passed. Suitable for scoped editor operations; desktop reload and future visual/gameplay work remain separate."
+}

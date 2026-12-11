@@ -1,0 +1,926 @@
+[
+  {
+    "source": "04_棋盘主链棋子/icona_01.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_01.png",
+    "source_id": "-1008821408574341265",
+    "png": [
+      86,
+      83
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      50,
+      50
+    ],
+    "guid": "3e27dd8ecb0cedc4d9cd2ac7cf745c12",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_02.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_02.png",
+    "source_id": "-2079202202225929951",
+    "png": [
+      107,
+      103
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      39,
+      40
+    ],
+    "guid": "1ecfcc2937101d341abc3ec14e729940",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_03.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_03.png",
+    "source_id": "-7634444482205360237",
+    "png": [
+      117,
+      109
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      35,
+      37
+    ],
+    "guid": "164638919e12b9e449b1be10c2cd12be",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_04.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_04.png",
+    "source_id": "6871002111415822936",
+    "png": [
+      111,
+      120
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      37,
+      30
+    ],
+    "guid": "7a6c7c5da519778448c97d504d77e26b",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_05.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_05.png",
+    "source_id": "-409736944380424333",
+    "png": [
+      117,
+      126
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      31,
+      27
+    ],
+    "guid": "f9f99e59ce21d7141bb674146f79d707",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_06.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_06.png",
+    "source_id": "9118663701414010667",
+    "png": [
+      127,
+      133
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      29,
+      25
+    ],
+    "guid": "2d95a4028c058234c93aa1a4ba8f6eef",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_07.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_07.png",
+    "source_id": "2919822877683247940",
+    "png": [
+      130,
+      124
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      25,
+      29
+    ],
+    "guid": "c2afd7dd3dcd34e43b66ef2630e92512",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_08.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_08.png",
+    "source_id": "3551808418665737630",
+    "png": [
+      130,
+      129
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      27,
+      27
+    ],
+    "guid": "9ad1f22f248e37f4ebf694a3c8f1d809",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_09.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_09.png",
+    "source_id": "8013890351436318495",
+    "png": [
+      149,
+      139
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      19,
+      21
+    ],
+    "guid": "557a7da4a02d0ac4cb44b6265657fdea",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_10.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_10.png",
+    "source_id": "4182366125858437218",
+    "png": [
+      161,
+      156
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      11,
+      12
+    ],
+    "guid": "c57de1de6e24a4741a8f1236c5b37b0b",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_11.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_11.png",
+    "source_id": "7982479237423681513",
+    "png": [
+      162,
+      166
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      13,
+      7
+    ],
+    "guid": "c43f06a7c8cb6e546a778fe9b70fa471",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "04_棋盘主链棋子/icona_12.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Items/MainChain/MainChain_12.png",
+    "source_id": "-6566753263192570692",
+    "png": [
+      157,
+      165
+    ],
+    "logical": [
+      182,
+      182
+    ],
+    "offset": [
+      16,
+      9
+    ],
+    "guid": "abe0de1ce43ef2a4cb3b0b9599a21e6c",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_coin_1.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Diamond/icon_d01.png",
+    "source_id": "-9184745406309744046",
+    "png": [
+      105,
+      114
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      31,
+      30
+    ],
+    "guid": "370b28afbcdaa1442a5372625451e16d",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_cap_1.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Gift/icon_c01.png",
+    "source_id": "-3547154456718105265",
+    "png": [
+      117,
+      112
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      25,
+      21
+    ],
+    "guid": "fb00e90412a226d4d85d8c9599f28dd0",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_coin_2.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Diamond/icon_d02.png",
+    "source_id": "-6529386094016230250",
+    "png": [
+      132,
+      125
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      17,
+      28
+    ],
+    "guid": "5364f05f4767de84987a68b38209ce32",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_cap_2.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Gift/icon_c02.png",
+    "source_id": "-8945405795350268853",
+    "png": [
+      122,
+      122
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      22,
+      19
+    ],
+    "guid": "668b6f3dd57766b4aaf728909b942652",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_coin_3.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Diamond/icon_d03.png",
+    "source_id": "-8115992745121001727",
+    "png": [
+      131,
+      138
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      18,
+      14
+    ],
+    "guid": "a5dd184d205491a41a9507cec1415db8",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_cap_3.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Gift/icon_c03.png",
+    "source_id": "-5877431751335558401",
+    "png": [
+      125,
+      134
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      21,
+      14
+    ],
+    "guid": "2fa03e82453a0af44b513b414bfc041b",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_coin_4.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Diamond/icon_d04.png",
+    "source_id": "-2889866879701187697",
+    "png": [
+      134,
+      145
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      16,
+      16
+    ],
+    "guid": "590dc904b35eba8449cf40d920e3b77e",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_cap_4.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Gift/icon_c04.png",
+    "source_id": "-1401514870654363237",
+    "png": [
+      132,
+      153
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      17,
+      3
+    ],
+    "guid": "ce99a59c214c7d643a6c1a647f282ff6",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_coin_5.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Diamond/icon_d05.png",
+    "source_id": "-301109189898897414",
+    "png": [
+      152,
+      148
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      7,
+      12
+    ],
+    "guid": "4c669a480684808449f431c0166ae473",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "07_棋盘奖励棋子/merge_item_cap_5.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/LuckyBox/icon_f01.png",
+    "source_id": "1380169023163774833",
+    "png": [
+      136,
+      162
+    ],
+    "logical": [
+      166,
+      166
+    ],
+    "offset": [
+      15,
+      1
+    ],
+    "guid": "ad15b3ef9b873cd40af7df0b864fe8bc",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "05_棋盘覆盖物/全盖_10000.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Element/Cover/icon_X03.png",
+    "source_id": "4347711934237386144",
+    "png": [
+      152,
+      150
+    ],
+    "logical": [
+      152,
+      150
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "29abb2b930449e04ca2bf38d1abed7dc",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "05_棋盘覆盖物/半盖_11000.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Effect/Glass/Glass.png",
+    "source_id": "-570037154973989690",
+    "png": [
+      152,
+      67
+    ],
+    "logical": [
+      152,
+      150
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "ddb43ffdc6c094371b1ba1f3151d0de0",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "03_棋盘底纹与边框/棋盘边框.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Map/Texture/Frame.png",
+    "source_id": "-5984815373948040492",
+    "png": [
+      57,
+      66
+    ],
+    "logical": [
+      72,
+      70
+    ],
+    "offset": [
+      8,
+      0
+    ],
+    "guid": "52c6277d133dd4209bd5a906ae4205c6",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "03_棋盘底纹与边框/棋格底纹.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Tile/Tile_1_01.png",
+    "crop": [
+      0,
+      0,
+      143,
+      143
+    ],
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "03_棋盘底纹与边框/棋格底纹.png",
+    "target": "Assets/Game/MergeTwo/Res/Common/Tile/Tile_1_02.png",
+    "crop": [
+      143,
+      0,
+      286,
+      143
+    ],
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/后景.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_window.png",
+    "source_id": "6753057443491015021",
+    "png": [
+      985,
+      628
+    ],
+    "logical": [
+      985,
+      628
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "3c18d35b50bf5db0a8e3730bd464fcdd",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/标题飘带.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_ribbon.png",
+    "source_id": "6212919585441586120",
+    "png": [
+      806,
+      239
+    ],
+    "logical": [
+      806,
+      239
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "8477f449b1665886b0ba8daebd60dfdf",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/前景台面.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_counter.png",
+    "source_id": "-1878061217531169902",
+    "png": [
+      1024,
+      270
+    ],
+    "logical": [
+      1024,
+      270
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "ea480c69ad2f5fc4a03c4778bbc991a3",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/台面道具_左.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_left.png",
+    "source_id": "1969247578284742985",
+    "png": [
+      215,
+      209
+    ],
+    "logical": [
+      215,
+      209
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "6a0ba76809b6552794c82a00139fad69",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/台面道具_右.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_right.png",
+    "source_id": "6082733021454106852",
+    "png": [
+      163,
+      103
+    ],
+    "logical": [
+      163,
+      103
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "1c56afb63c26518dbf4134977d8dbbab",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "02_主窗场景与外框/主窗外框.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_panel.png",
+    "source_id": "-6445270310066212473",
+    "png": [
+      761,
+      1018
+    ],
+    "logical": [
+      761,
+      1024
+    ],
+    "offset": [
+      0,
+      6
+    ],
+    "guid": "1526405044ec5f49bbe35a9bb170d4b3",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "08_底部待投放气泡/ui_mergemini_bubbles.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_bubble.png",
+    "source_id": "6904203331674374101",
+    "png": [
+      237,
+      231
+    ],
+    "logical": [
+      240,
+      240
+    ],
+    "offset": [
+      2,
+      0
+    ],
+    "guid": "1bd64fb4f7fb59d39aaa20244e8ba920",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "08_底部待投放气泡/ui_prompt_red.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_badge.png",
+    "source_id": "-5321144526894181280",
+    "png": [
+      68,
+      68
+    ],
+    "logical": [
+      68,
+      68
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "385046a5b04d5f3c9554922867de8633",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "10_结算窗与共用操作按钮/btn_close.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_close.png",
+    "source_id": "-550802830002470462",
+    "png": [
+      204,
+      208
+    ],
+    "logical": [
+      204,
+      208
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "89f321c2090356beba74ecd5f278865d",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "10_结算窗与共用操作按钮/btn_goldbase.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_playbase.png",
+    "source_id": "-6325153308138958253",
+    "png": [
+      240,
+      255
+    ],
+    "logical": [
+      240,
+      260
+    ],
+    "offset": [
+      0,
+      3
+    ],
+    "guid": "67b5daf57a1a521fab7641a997b172f7",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "10_结算窗与共用操作按钮/btn_green.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_play.png",
+    "source_id": "1654327420004697362",
+    "png": [
+      182,
+      198
+    ],
+    "logical": [
+      182,
+      198
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "edceb41cd0ee53bb9dbde8187dd38317",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "06_棋子选中与满级标记/ui_merge_xuanzhong1.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_select1.png",
+    "source_id": "-5187328048435847363",
+    "png": [
+      55,
+      55
+    ],
+    "logical": [
+      55,
+      55
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "5775f42a9279526596101af5ae27ac53",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "06_棋子选中与满级标记/ui_merge_xuanzhong2.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_select2.png",
+    "source_id": "-7002091046814007251",
+    "png": [
+      55,
+      55
+    ],
+    "logical": [
+      55,
+      55
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "0ec6cce75689564b8f7961fa6eb833b5",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "09_帮助页步骤插图/mining_guide_4.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_help1.png",
+    "source_id": "1880750619455663",
+    "png": [
+      298,
+      306
+    ],
+    "logical": [
+      300,
+      306
+    ],
+    "offset": [
+      1,
+      0
+    ],
+    "guid": "dfd9eb9a9b705b88964a58ca082a6f6c",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "09_帮助页步骤插图/ui_albums_shuoming3.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_help4a.png",
+    "source_id": "-5336781505824436146",
+    "png": [
+      212,
+      96
+    ],
+    "logical": [
+      212,
+      96
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "06671f25e9d656c6a78ba39f5e4060ee",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "09_帮助页步骤插图/ui_albums_shuoming4.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Gameplay/Res/TextureSingle/Workshop29_help4b.png",
+    "source_id": "6352263963139115622",
+    "png": [
+      506,
+      204
+    ],
+    "logical": [
+      506,
+      204
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "457d7ec145565c3288182b96fe4f1440",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "01_首页活动入口/mergemini_entrance_item_1.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Entry/Texture/EntryItem.png",
+    "source_id": "-6549950514833580143",
+    "png": [
+      106,
+      137
+    ],
+    "logical": [
+      114,
+      137
+    ],
+    "offset": [
+      3,
+      0
+    ],
+    "guid": "4fa0e70f4a40b4574b361f87c0bc451b",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "01_首页活动入口/mergemini_entrance_item_2.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Entry/Texture/EntryIcon.png",
+    "source_id": "-7630583106613325934",
+    "png": [
+      193,
+      182
+    ],
+    "logical": [
+      193,
+      182
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "a6d971c2148734ca4b6c786b615e1a1a",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "01_首页活动入口/ui_l_inlet_mergemini1.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Entry/Texture/EntryDisc.png",
+    "source_id": "618964588662112144",
+    "png": [
+      217,
+      225
+    ],
+    "logical": [
+      220,
+      240
+    ],
+    "offset": [
+      0,
+      6
+    ],
+    "guid": "e7606418376f24bdf8b5a41a9f79deb8",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  },
+  {
+    "source": "01_首页活动入口/ui_l_inlet_mergemini2.png",
+    "target": "Assets/Module/Activity/MergeTwo/ResDLC/Common/Entry/Texture/EntryCaption.png",
+    "source_id": "225345015669131168",
+    "png": [
+      218,
+      104
+    ],
+    "logical": [
+      218,
+      104
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "guid": "9ec543dcac92048c19d5896788ebebdb",
+    "status": "已写入当前工程",
+    "baseline": "feat-merge@aba561c40"
+  }
+]
